@@ -204,7 +204,7 @@ function renderPass(fk,pk,ck,ok){
   if(cnt.M>=2){down='ws';third='M';}
   else if(cnt.W&&!cnt.S){down='ws';third='W';}
   else if(cnt.S&&!cnt.W){down='s';third='S';}
-  else if(cnt.S&&cnt.W){down='ws';third='W';warns.push('Blitzers on both edges – assumed wS comes down weak');}
+  else if(cnt.S&&cnt.W){down='s';third='S';}  // both edges: keep Sm in the box – $ comes down strong, W plays the weak third
   else if(cnt.M===1){down='ws';third='M';}
   const T3={S:-17.7,M:0,W:17.7};
   for(const [cb,x] of [['fc',-17.7],['bc',17.7]]) if(!rush[cb])zone[cb]=['deep3',x,17]; else warns.push(`${R[cb][1]} rushes – deep ⅓ open`);
