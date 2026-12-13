@@ -160,15 +160,17 @@ function renderPass(fk,pk,ck,ok){
   // replacement
   const cov=Object.keys(T), rushing=cov.filter(id=>rush[id]);
   if(rushing.length>2)warns.push(`3 Match allows max 5 rushers – ${rushing.length+3} are coming`);
-  const ilbs=['sm','w'];
+  const ilbs=['sm','w']; let safetyDown=null;
   for(const id of rushing){
    if(ilbs.includes(id)){const o=ilbs.find(x=>x!==id&&!rush[x]); if(o){zone[o]=['middle',0,9];delete matchOf[o];}}
-   else{ const safeties=['ws','s'].filter(x=>!rush[x]&&zone[x]&&zone[x][0]!=='deep3');
-     const pool=safeties;
-     const rep=pool.sort((a,b)=>Math.abs(T[a][1]-T[id][1])-Math.abs(T[b][1]-T[id][1]))[0];
-     if(rep){ if(zone[rep][0]==='deepmid')warns.push(`${R[rep][1]} leaves the deep middle to replace ${R[id][1]}`);
-       zone[rep]=T[id].slice(0,3); if(matchOf[id])matchOf[rep]=matchOf[id]; else delete matchOf[rep]; }
-     else warns.push(`Nobody replaces ${R[id][1]}`); }
+   else{ if(safetyDown){warns.push(`Only one safety can come down – nobody replaces ${R[id][1]}`);}
+     else{ const safeties=['ws','s'].filter(x=>!rush[x]&&zone[x]&&zone[x][0]!=='deep3');
+      const rep=safeties.sort((a,b)=>Math.abs(T[a][1]-T[id][1])-Math.abs(T[b][1]-T[id][1]))[0];
+      if(rep){ safetyDown=rep;
+        if(zone[rep][0]==='deepmid'){ const other=['ws','s'].find(x=>x!==rep&&!rush[x]&&zone[x]);
+          if(other){zone[other]=['deepmid',0,17];delete matchOf[other];} else warns.push(`${R[rep][1]} leaves the deep middle – nobody rotates back`); }
+        zone[rep]=T[id].slice(0,3); if(matchOf[id])matchOf[rep]=matchOf[id]; else delete matchOf[rep]; }
+      else warns.push(`Nobody replaces ${R[id][1]}`); } }
    delete zone[id]; delete matchOf[id]; }
  } else {
  if(ok!=='2x2')warns.push(`${CV.name} is only drawn for 2x2 so far`);

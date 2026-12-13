@@ -70,7 +70,7 @@ window.PB = {
                   "OLBs (Sn, Bl): inside-out – carry their receiver while he goes vertical or outside; pass him off when he breaks inside",
                   "ILBs (Sm, W): pass off everything going outside or across – carry only their man (mostly #3: RB / TE) when he goes vertical",
                   "CBs: outside-in · Safeties: outside-in, verticals first; if nothing is vertical, crossers",
-                  "4-man rush: the safety in vicinity replaces the blitzer and takes his assignment · 5-man rush: remaining ILB takes the whole middle",
+                  "4-man rush: the safety in vicinity replaces the blitzer and takes his assignment – only one safety can come down; if wS comes down, $ rotates to the deep middle · 5-man rush: remaining ILB takes the whole middle",
                   "Alignment: same rules as 1/0 · OLBs split the distance between their receiver and the next line player · vs TE: 7 technique",
                   "$ plays the strong curl, wS the deep middle (all formations)","Primary read missing → next read (e.g. Bl vs 3x1: RB if he swings out, otherwise #1)"] },
   zombie:{ name:"Z (Zombie)", group:"Drop 8", notion:"https://app.notion.com/p/43444ee9fcb381b2a390d8837a54fc67", rush:["e","mt","t"],
