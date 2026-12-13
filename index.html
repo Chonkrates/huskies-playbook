@@ -113,8 +113,8 @@ function render(fk,pk,ck){
 }
 
 // ---------- PASS VIEW (coverage layer, compact field) ----------
-const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],cf:[11,7],lane:[17.8,23],deep2z:[8.9,10],deepmidz:[17.8,10],under:[6,7],middle:[16,7],robber:[10,6],bloption:[6.5,4.2],flat:[9,7],curl:[7.5,7],hook:[8,7]};
-const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',cf:'CURL / FLAT',lane:'LANE · MAN #1',deep2z:'DEEP ½',deepmidz:'DEEP',under:'UNDER',middle:'MIDDLE',robber:'ROBBER',bloption:'BLOOD OPTION',flat:'FLAT',curl:'CURL',hook:'HOOK'};
+const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],under3:[17.6,7],cf:[11,7],lane:[17.8,23],deep2z:[8.9,10],deepmidz:[17.8,10],under:[6,7],middle:[16,7],robber:[10,6],bloption:[6.5,4.2],flat:[9,7],curl:[7.5,7],hook:[8,7]};
+const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',under3:'UNDER ⅓',cf:'CURL / FLAT',lane:'LANE · MAN #1',deep2z:'DEEP ½',deepmidz:'DEEP',under:'UNDER',middle:'MIDDLE',robber:'ROBBER',bloption:'BLOOD OPTION',flat:'FLAT',curl:'CURL',hook:'HOOK'};
 function renderPass(fk,pk,ck,ok){
  const F=PB.fronts[fk],P=PB.pressures[pk],CV=PB.coverages[ck],R=Object.assign({},PB.roster,PB.dbs),warns=[];
  const sg=STR==='L'?1:-1;  // data: x<0 = strong side; screen left when strength L
@@ -189,30 +189,32 @@ function renderPass(fk,pk,ck,ok){
   const U=['sn','sm','w','bl'].filter(x=>!rush[x]).map(id=>[id,P_[id][0]]);
   if(sp&&!rush[sp])U.push([sp,(spin==='S'?-30:30)*sg]);
   U.sort((a,b)=>a[1]-b[1]);
-  const SL={4:[['flat',-15,8.5],['hook',-5,9],['hook',5,9],['flat',15,8.5]],3:[['flat',-15,8.5],['middle',0,9],['flat',15,8.5]],
+  const SL={4:[['flat',-15,8.5],['curl',-6.5,9],['curl',6.5,9],['flat',15,8.5]],3:[['flat',-15,8.5],['middle',0,9],['flat',15,8.5]],
             5:[['flat',-16,8.5],['curl',-8,9],['hook',0,9],['curl',8,9],['flat',16,8.5]],2:[['cf',-9,8.5],['cf',9,8.5]],1:[['middle',0,9]]}[U.length]||[];
   const scr=SL.map(z=>[z[0],z[1]*sg,z[2]]).sort((a,b)=>a[1]-b[1]);
   U.forEach(([id],i)=>{const z=scr[i]; if(z)zone[id]=[z[0],z[1]*sg,z[2]];});
   if(U.length<4)warns.push(`Only ${U.length} underneath – zones widened`);
+  const nR=Object.keys(rush).length; if(nR!==4)warns.push(`3R only works with 4 rushers – ${nR} are coming`);
   for(const id of Object.keys(P_)) if(!rush[id]&&!zone[id]&&!['e','mt','t'].includes(id)) warns.push(`${R[id][1]} has no zone`);
  } else if(CV.family==='bandit'){
-  const left=Object.keys(P_).filter(id=>!rush[id]);
-  if(left.length<6)warns.push(`Only ${left.length} pass defenders – Bandit needs 6`);
-  const used=new Set(), take=id=>{used.add(id);return id;}, free=id=>left.includes(id)&&!used.has(id);
-  for(const [cb,x] of [['fc',-17.7],['bc',17.7]]) if(free(cb))zone[take(cb)]=['deep3',x,17]; else warns.push(`${R[cb][1]} rushes – deep ⅓ open`);
-  const Z6=[['deepmid',0,17],['cf',-13,8.5],['middle',0,9],['cf',13,8.5]];
-  const cand=left.filter(free).filter(id=>!['e','mt','t'].includes(id));
-  const D=(id,z)=>Math.hypot(P_[id][0]-z[1]*sg,(P_[id][1]-z[2])*0.8)+((z[0]==='deepmid'&&!['s','ws'].includes(id))?80:0);
-  let best=null;
-  const perm=(rest,zs,acc,cost)=>{ if(!zs.length){ if(!best||cost<best[1])best=[acc.slice(),cost]; return; }
-    const z=zs[0]; for(const id of rest){ perm(rest.filter(x=>x!==id),zs.slice(1),acc.concat([[id,z]]),cost+D(id,z)); }
-    if(rest.length<zs.length) perm(rest,zs.slice(1),acc,cost+999); };
-  perm(cand.slice(0,7),Z6,[],0);
-  if(best)for(const [id,z] of best[0]){zone[take(id)]=z.slice();}
-  for(const z of Z6)if(!best||!best[0].some(p=>p[1]===z))warns.push(`${ZL[z[0]]} is open`);
-  const extra=left.filter(free);
-  if(extra.length){ warns.push(`Bandit is built for 6 pass defenders – ${extra.length} extra`);
-    for(const id of extra){ if(id==='bl')zone.bl=['bloption',P_.bl[0]*sg,5.6]; else if(['sm','w'].includes(id)&&!Object.values(man).includes('qb'))man[id]='qb'; else zone[id]=['robber',0,6]; } }
+  const nR=Object.keys(rush).length; if(nR!==5)warns.push(`Bandit is for exactly 5 rushers – ${nR} are coming`);
+  const side={sn:'S',sm:'M',w:'M',bl:'W'}; const cnt={S:0,M:0,W:0};
+  for(const id in side)if(rush[id])cnt[side[id]]++;
+  let down=null,third=null;
+  if(cnt.M>=2){down='ws';third='M';}
+  else if(cnt.W&&!cnt.S){down='ws';third='W';}
+  else if(cnt.S&&!cnt.W){down='s';third='S';}
+  else if(cnt.S&&cnt.W){down='ws';third='W';warns.push('Blitzers on both edges – assumed wS comes down weak');}
+  else if(cnt.M===1){down='ws';third='M';}
+  const T3={S:-17.7,M:0,W:17.7};
+  for(const [cb,x] of [['fc',-17.7],['bc',17.7]]) if(!rush[cb])zone[cb]=['deep3',x,17]; else warns.push(`${R[cb][1]} rushes – deep ⅓ open`);
+  const up=down==='ws'?'s':'ws'; if(!rush[up])zone[up]=['deepmid',0,17];
+  const open3=['S','M','W'];
+  if(down&&!rush[down]){zone[down]=['under3',T3[third],8.5]; open3.splice(open3.indexOf(third),1);}
+  const rest=Object.keys(P_).filter(id=>!rush[id]&&!zone[id]&&!['e','mt','t'].includes(id)).sort((a,b)=>P_[a][0]-P_[b][0]);
+  const thirds=open3.map(k=>T3[k]*sg).sort((a,b)=>a-b);
+  rest.forEach((id,i)=>{ if(i<thirds.length)zone[id]=['under3',thirds[i]*sg,8.5]; else if(id==='bl')zone.bl=['bloption',P_.bl[0]*sg,5.6]; else zone[id]=['robber',0,6]; });
+  for(let i=rest.length;i<thirds.length;i++)warns.push('An underneath third is open');
  } else if(CV.family==='zombie'){
   const L=8.88; // lane = outside third
   for(const [cb,k,sd] of [['fc','1S',-1],['bc','1W',1]]){ if(rush[cb]){warns.push(`${R[cb][1]} rushes – his lane (#1) is open`);continue;}
