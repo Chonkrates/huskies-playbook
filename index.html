@@ -113,8 +113,8 @@ function render(fk,pk,ck){
 }
 
 // ---------- PASS VIEW (coverage layer, compact field) ----------
-const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],robber:[10,6],bloption:[6.5,4.2],flat:[9,7],curl:[7.5,7],hook:[8,7]};
-const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',robber:'ROBBER',bloption:'BLOOD OPTION',flat:'FLAT',curl:'CURL',hook:'HOOK'};
+const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],middle:[16,7],robber:[10,6],bloption:[6.5,4.2],flat:[9,7],curl:[7.5,7],hook:[8,7]};
+const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',middle:'MIDDLE',robber:'ROBBER',bloption:'BLOOD OPTION',flat:'FLAT',curl:'CURL',hook:'HOOK'};
 function renderPass(fk,pk,ck,ok){
  const F=PB.fronts[fk],P=PB.pressures[pk],CV=PB.coverages[ck],R=Object.assign({},PB.roster,PB.dbs),warns=[];
  const sg=STR==='L'?1:-1;  // data: x<0 = strong side; screen left when strength L
@@ -134,7 +134,7 @@ function renderPass(fk,pk,ck,ok){
  else for(const id of (CV.rush||["e","mt","t"]))rush[id]={x:P_[id][0]+(Math.abs(P_[id][0])<5?0:-Math.sign(P_[id][0])*0.5)};
  const FO=PB.formations[ok],OFF={qb:[0,-5,'QB']};
  for(const k in FO.el)OFF[k]=FO.el[k];
- const zone={},man={},extra={};
+ const zone={},man={},extra={},matchOf={};
  let covName=CV.name,group=CV.group;
  if(CV.family==='man'){
   const MR=PB.manRules,used=new Set(Object.keys(rush)),avail=id=>P_[id]&&!used.has(id);
@@ -147,6 +147,28 @@ function renderPass(fk,pk,ck,ok){
   for(const id of MR.robber.filter(avail)){used.add(id);zone[id]=['robber',0,9];}
   if(avail('bl')){used.add('bl');zone['bl']=['bloption',P_.bl[0]*sg,5.6];}
   covName=d1?'1':'0'; if(ck==='1'&&!d1)warns.push('Only 5 remain in coverage → this is Cover 0'); if(ck==='0'&&d1)warns.push(`${remain} remain – Cover 0 needs 6 rushers; the extra plays deep (Cover 1)`);
+ } else if(CV.family==='match'){
+  const T=CV.byForm[ok]; for(const id in T)zone[id]=T[id].slice(0,3);
+  for(const id in T)if(T[id][3]&&FO.el[T[id][3]])matchOf[id]=T[id][3];
+  // alignment: OLBs split the distance between their receiver and the next line player; vs TE the Sn plays 7 tech
+  const emol=FO.te?-6.3:-4.2;
+  for(const id of ['sn','bl']){const k=matchOf[id];if(!k||rush[id])continue;const rx=FO.el[k][0];
+   if(k==='TE'){P_[id]=[(-5.9)*sg,1];continue;}
+   const line=rx<0?emol:4.2; P_[id]=[((rx+line)/2)*sg,4];}
+  if(matchOf.s&&!rush.s&&(ok==='3x1'||ok==='empty'))P_.s=[(FO.el['2S'][0]+2.5)*sg,7.5];
+  // replacement
+  const cov=Object.keys(T), rushing=cov.filter(id=>rush[id]);
+  if(rushing.length>2)warns.push(`3 Match allows max 5 rushers – ${rushing.length+3} are coming`);
+  const ilbs=['sm','w'];
+  for(const id of rushing){
+   if(ilbs.includes(id)){const o=ilbs.find(x=>x!==id&&!rush[x]); if(o){zone[o]=['middle',0,9];delete matchOf[o];}}
+   else{ const safeties=['ws','s'].filter(x=>!rush[x]&&zone[x]&&zone[x][0]!=='deep3');
+     const under=safeties.filter(x=>zone[x][0]!=='deepmid'); const pool=under.length?under:safeties;
+     const rep=pool.sort((a,b)=>Math.abs(T[a][1]-T[id][1])-Math.abs(T[b][1]-T[id][1]))[0];
+     if(rep){ if(zone[rep][0]==='deepmid')warns.push(`${R[rep][1]} leaves the deep middle to replace ${R[id][1]}`);
+       zone[rep]=T[id].slice(0,3); if(matchOf[id])matchOf[rep]=matchOf[id]; else delete matchOf[rep]; }
+     else warns.push(`Nobody replaces ${R[id][1]}`); }
+   delete zone[id]; delete matchOf[id]; }
  } else {
  if(ok!=='2x2')warns.push(`${CV.name} is only drawn for 2x2 so far`);
  for(const id in CV.zone){ if(rush[id]){warns.push(`${R[id][1]} rushes – his ${ZL[CV.zone[id][0]]} zone is open`);continue;} zone[id]=CV.zone[id]; }
@@ -171,7 +193,7 @@ function renderPass(fk,pk,ck,ok){
  for(const id in zone){const [zt,zx0,zy]=zone[id],zx=zx0*sg,col=LV[R[id][2]],[zw,zh]=ZS[zt];
   let x0=Math.max(mx(zx-zw/2),mx(-26.6)),x1=Math.min(mx(zx+zw/2),mx(26.6)); const y0=my(zy-zh/2),y1=my(zy+zh/2);
   o.push(`<rect x="${x0+2}" y="${y0}" width="${x1-x0-4}" height="${y1-y0}" rx="14" fill="${col}" fill-opacity=".13" stroke="${col}" stroke-opacity=".45" stroke-width="1.5"/>`);
-  const lt=ZL[zt],lw=lt.length*7.2+16,cz=(x0+x1)/2;
+  const lt=ZL[zt]+(matchOf[id]?' · '+FO.el[matchOf[id]][2]:''),lw=lt.length*7.2+16,cz=(x0+x1)/2;
   o.push(`<rect x="${cz-lw/2}" y="${y1-22}" width="${lw}" height="17" rx="8.5" fill="${col}" fill-opacity=".9"/><text x="${cz}" y="${y1-9.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${lt}</text>`);}
  // offense
  for(const x of [-4.2,-2.1,0,2.1,4.2])o.push(`<circle cx="${mx(x)}" cy="${my(-1)}" r="${x?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
@@ -187,6 +209,8 @@ function renderPass(fk,pk,ck,ok){
   o.push(`<line x1="${A[0]}" y1="${A[1]}" x2="${bb[0]}" y2="${bb[1]}" stroke="${col}" stroke-width="3.2" stroke-linecap="round"/><polygon points="${hp}" fill="${col}"/>`);}
  for(const id in man){const [x,y]=P_[id],col=LV[R[id][2]],[rx,ry]=OFF[man[id]],RX=mx(rx*sg),RY=my(ry),Xx=mx(x),Yy=my(y)-14,a=Math.atan2(RY-Yy,RX-Xx);
   o.push(`<line x1="${Xx}" y1="${Yy}" x2="${RX-Math.cos(a)*16}" y2="${RY-Math.sin(a)*16}" stroke="${col}" stroke-width="2.6" stroke-linecap="round"/><circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3"/>`);}
+ for(const id in matchOf){const k=matchOf[id];if(!FO.el[k]||!zone[id])continue;const col=LV[R[id][2]],RX=mx(FO.el[k][0]*sg),RY=my(FO.el[k][1]);
+  o.push(`<circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3" stroke-dasharray="4 3"/>`);}
  for(const [x,y,c,n] of seqs)o.push(`<circle cx="${x}" cy="${y}" r="9.5" fill="${c}" stroke="${RING}" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">${n}</text>`);
  // chips + name pills (pushed down on overlap)
  const pills=Object.keys(P_).map(id=>{const tw=R[id][1].length*7.04+12;const x=mx(P_[id][0]);return {id,l:x-tw/2,r:x+tw/2,y:my(P_[id][1])+19,dy:0};}).sort((a,b)=>a.y-b.y||a.l-b.l);
@@ -202,7 +226,8 @@ function renderPass(fk,pk,ck,ok){
  o.push(`<line x1="${lx}" x2="${lx+16}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3"/><polygon points="${lx+24},${cy} ${lx+15},${cy-5} ${lx+15},${cy+5}" fill="${G}"/>`+lab(lx+30,'Post snap'));lx+=104;
  o.push(`<line x1="${lx}" x2="${lx+16}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3" stroke-dasharray="5 4"/><polygon points="${lx+24},${cy} ${lx+15},${cy-5} ${lx+15},${cy+5}" fill="${G}"/>`+lab(lx+30,'Delayed'));lx+=94;
  o.push(`<line x1="${lx}" x2="${lx+14}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3"/><rect x="${lx+16}" y="${cy-8}" width="20" height="16" rx="5" fill="${G}" fill-opacity=".18" stroke="${G}" stroke-opacity=".6"/>`+lab(lx+42,'Zone'));lx+=86;
- o.push(`<line x1="${lx}" x2="${lx+14}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="2.6"/><circle cx="${lx+24}" cy="${cy}" r="8" fill="none" stroke="${G}" stroke-width="2.6"/>`+lab(lx+38,'Man'));
+ if(Object.keys(matchOf).length)o.push(`<circle cx="${lx+8}" cy="${cy}" r="8" fill="none" stroke="${G}" stroke-width="2.6" stroke-dasharray="3 2.5"/>`+lab(lx+22,'Match'));
+ else o.push(`<line x1="${lx}" x2="${lx+14}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="2.6"/><circle cx="${lx+24}" cy="${cy}" r="8" fill="none" stroke="${G}" stroke-width="2.6"/>`+lab(lx+38,'Man'));
  return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name};
 }
 const $=id=>document.getElementById(id);
