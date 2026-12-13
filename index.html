@@ -110,19 +110,97 @@ function render(fk,pk,ck){
  o.push(`<line x1="${lx}" x2="${lx+20}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="2" stroke-dasharray="5 4"/><path d="M${lx+22} ${cy-5} L${lx+32} ${cy+5} M${lx+32} ${cy-5} L${lx+22} ${cy+5}" stroke="${G}" stroke-width="2" stroke-linecap="round"/>`+lab(lx+40,'Run Fit'));
  return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name};
 }
+
+// ---------- PASS VIEW (coverage layer, compact field) ----------
+const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],flat:[9,7],curl:[7.5,7],hook:[8,7]};
+const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',flat:'FLAT',curl:'CURL',hook:'HOOK'};
+function renderPass(fk,pk,ck){
+ const F=PB.fronts[fk],P=PB.pressures[pk],CV=PB.coverages[ck],R=Object.assign({},PB.roster,PB.dbs),warns=[];
+ const sg=STR==='L'?1:-1;  // data: x<0 = strong side; screen left when strength L
+ const CX=360,LOSY=170,S=17,W=720;
+ const mx=x=>{const a=Math.abs(x),v=a<=7?30*a:210+7.4*(a-7);return CX+Math.sign(x)*v;};
+ const my=y=>LOSY+y*S;
+ const H=Math.round(my(24)+60);
+ const DEPTH={dl:1,edge:1.9,lb:3.9};
+ // positions (yards, screen-signed)
+ const P_={};
+ for(const id in F.pos){const [t,r]=F.pos[id];const xpx=X(t);const y=typeof r==='number'?(r<200?1.9:2.2):DEPTH[r];P_[id]=[(xpx-C)/30,y];}
+ for(const id in PB.dbAlign){const [x,y]=PB.dbAlign[id];P_[id]=[x*sg,y];}
+ // rushers & their targets
+ const hasP=P.rush&&Object.keys(P.rush).length; const b=build(fk,pk,ck);
+ const rush={};
+ if(hasP){ for(const id of ['e','mt','t'])rush[id]={x:P_[id][0]}; for(const m of b.moves)rush[m.id]={x:(m.g.x-C)/30,seq:m.seq,delayed:m.delayed}; }
+ else for(const id of CV.rush)rush[id]={x:P_[id][0]+(Math.abs(P_[id][0])<5?0:-Math.sign(P_[id][0])*0.5)};
+ const zone={},man={};
+ for(const id in CV.zone){ if(rush[id]){warns.push(`${R[id][1]} rushes – his ${ZL[CV.zone[id][0]]} zone is open`);continue;} zone[id]=CV.zone[id]; }
+ for(const id in CV.man){ if(rush[id]){warns.push(`${R[id][1]} rushes – his man (${CV.man[id]==='rb'?'RB':PB.offense[CV.man[id]][2]}) is uncovered`);continue;} man[id]=CV.man[id]; }
+ const idle=Object.keys(P_).filter(id=>!rush[id]&&!zone[id]&&!man[id]);
+ for(const id of idle)warns.push(`${R[id][1]} has no assignment in this combination`);
+ const name=[F.name,hasP?P.name:null,CV.name].filter(Boolean).join(' · ');
+ const o=[];
+ const nw=Math.max(94,name.length*14.5+28);
+ o.push(`<rect x="12" y="12" width="${nw}" height="34" rx="8" fill="${PILL}"/><text x="${12+nw/2}" y="36" text-anchor="middle" font-size="20" font-weight="900" fill="#fff" letter-spacing="3">${name.toUpperCase()}</text>`);
+ let tx=30+nw; const tags=[['ALIGN',F.name],['COV',CV.group],['RUSH',String(Object.keys(rush).length)]];
+ for(const [a,bb] of tags){const w=a.length*7.6+bb.length*7.4+30; if(tx+w>W-12)break;
+  o.push(`<rect x="${tx}" y="17" width="${w}" height="24" rx="12" fill="none" stroke="rgba(140,140,140,.55)"/><text x="${tx+12}" y="33" font-size="10" font-weight="700" fill="${G}" letter-spacing="1">${a}</text><text x="${tx+12+a.length*7.6+6}" y="33" font-size="12" font-weight="700" fill="${G}">${bb}</text>`); tx+=w+8;}
+ if(CV.draft&&tx+64<W-12){o.push(`<rect x="${tx}" y="17" width="64" height="24" rx="12" fill="#F59E0B" fill-opacity=".18"/><text x="${tx+32}" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#D98A00">DRAFT</text>`);}
+ // field
+ for(let yd=-5;yd<25;yd+=5){o.push(`<line x1="${mx(-26.6)}" x2="${mx(26.6)}" y1="${my(yd)}" y2="${my(yd)}" stroke="rgba(140,140,140,${yd%10===0?.22:.12})" stroke-width="1.2"/>`); if(yd>0)o.push(`<text x="${mx(-26.6)+4}" y="${my(yd)-4}" font-size="10" font-weight="600" fill="${G}">${yd}</text>`);}
+ for(const sd of [-26.65,26.65])o.push(`<line x1="${mx(sd)}" x2="${mx(sd)}" y1="${my(-8)}" y2="${my(23)}" stroke="rgba(140,140,140,.45)" stroke-width="2"/>`);
+ o.push(`<line x1="${mx(-26.6)}" x2="${mx(26.6)}" y1="${LOSY}" y2="${LOSY}" stroke="rgba(140,140,140,.6)" stroke-width="1.4" stroke-dasharray="2 4"/>`);
+ // zones
+ for(const id in zone){const [zt,zx0,zy]=zone[id],zx=zx0*sg,col=LV[R[id][2]],[zw,zh]=ZS[zt];
+  let x0=Math.max(mx(zx-zw/2),mx(-26.6)),x1=Math.min(mx(zx+zw/2),mx(26.6)); const y0=my(zy-zh/2),y1=my(zy+zh/2);
+  o.push(`<rect x="${x0+2}" y="${y0}" width="${x1-x0-4}" height="${y1-y0}" rx="14" fill="${col}" fill-opacity=".13" stroke="${col}" stroke-opacity=".45" stroke-width="1.5"/>`);
+  const lt=ZL[zt],lw=lt.length*7.2+16,cz=(x0+x1)/2;
+  o.push(`<rect x="${cz-lw/2}" y="${y1-22}" width="${lw}" height="17" rx="8.5" fill="${col}" fill-opacity=".9"/><text x="${cz}" y="${y1-9.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${lt}</text>`);}
+ // offense
+ for(const x of [-4.2,-2.1,0,2.1,4.2])o.push(`<circle cx="${mx(x)}" cy="${my(-1)}" r="${x?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
+ for(const k in PB.offense){const [x,y,l]=PB.offense[k],Xx=mx(x*sg),Yy=my(y);o.push(`<circle cx="${Xx}" cy="${Yy}" r="10" fill="none" stroke="${G}" stroke-width="2"/><text x="${Xx}" y="${Yy-15}" text-anchor="middle" font-size="10.5" font-weight="800" fill="${G}">${l}</text>`);}
+ // rush arrows
+ const seqs=[];
+ for(const id in rush){const [x,y]=P_[id],r=rush[id],col=LV[R[id][2]],A=[mx(x),my(y)-14],T=[mx(r.x),my(-2.6)];
+  const pts=r.delayed?[A,[mx(r.x+(STR==='L'?1:-1)*0.8),my(0.2)],T]:[A,T];
+  const [hp,bb]=head(pts[pts.length-2],pts[pts.length-1],13);const line=pts.slice(0,-1).concat([bb]);
+  o.push(`<polyline points="${pl(line)}" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"${r.delayed?' stroke-dasharray="7 5"':''}/><polygon points="${hp}" fill="${col}"/>`);
+  if(r.seq)seqs.push([T[0],T[1]-14,col,r.seq]);}
+ for(const id in zone){const [x,y]=P_[id],col=LV[R[id][2]],[zt,zx0,zy]=zone[id],A=[mx(x),my(y)+14],T=[mx(zx0*sg),my(zy-1.5)];const [hp,bb]=head(A,T,13);
+  o.push(`<line x1="${A[0]}" y1="${A[1]}" x2="${bb[0]}" y2="${bb[1]}" stroke="${col}" stroke-width="3.2" stroke-linecap="round"/><polygon points="${hp}" fill="${col}"/>`);}
+ for(const id in man){const [x,y]=P_[id],col=LV[R[id][2]],[rx,ry]=PB.offense[man[id]],RX=mx(rx*sg),RY=my(ry),Xx=mx(x),Yy=my(y)-14,a=Math.atan2(RY-Yy,RX-Xx);
+  o.push(`<line x1="${Xx}" y1="${Yy}" x2="${RX-Math.cos(a)*16}" y2="${RY-Math.sin(a)*16}" stroke="${col}" stroke-width="2.6" stroke-linecap="round"/><circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3"/>`);}
+ for(const [x,y,c,n] of seqs)o.push(`<circle cx="${x}" cy="${y}" r="9.5" fill="${c}" stroke="${RING}" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">${n}</text>`);
+ // chips + name pills (pushed down on overlap)
+ const pills=Object.keys(P_).map(id=>{const tw=R[id][1].length*7.04+12;const x=mx(P_[id][0]);return {id,l:x-tw/2,r:x+tw/2,y:my(P_[id][1])+19,dy:0};}).sort((a,b)=>a.y-b.y||a.l-b.l);
+ for(let i=0;i<pills.length;i++)for(let j=i+1;j<pills.length;j++){const a=pills[i],c=pills[j];if(Math.abs(a.y-c.y)<14&&c.l<a.r+3&&a.l<c.r+3){const lo=a.y<=c.y?c:a;if(!lo.dy){lo.dy=18;lo.y+=18;}}}
+ const dy={};pills.forEach(p=>dy[p.id]=p.dy);
+ for(const id in P_){const [l,nm,lv]=R[id],Xx=mx(P_[id][0]),Yy=my(P_[id][1]),w=(l.length>1?28:24)*Z,hh=24*Z,tw=nm.length*7.04+12,py=Yy+hh/2+4+dy[id];
+  o.push(`<rect x="${Xx-w/2}" y="${Yy-hh/2}" width="${w}" height="${hh}" rx="7" fill="${LV[lv]}" stroke="${RING}" stroke-width="2"/><text x="${Xx}" y="${Yy+5.4}" text-anchor="middle" font-size="14.4" font-weight="900" fill="#fff">${l}</text>`);
+  o.push(`<rect x="${Xx-tw/2}" y="${py}" width="${tw}" height="17" rx="8.5" fill="${PILL}"/><text x="${Xx}" y="${py+12}" text-anchor="middle" font-size="10.2" font-weight="800" fill="#F4F5F6" letter-spacing=".3">${nm.toUpperCase()}</text>`);}
+ // legend
+ const fy=H-44,cy=fy+22;o.push(`<line x1="12" x2="${W-12}" y1="${fy}" y2="${fy}" stroke="rgba(140,140,140,.55)"/>`);
+ let lx=18;const lab=(x,t)=>`<text x="${x}" y="${cy+4}" font-size="12" font-weight="700" fill="${G}">${t}</text>`;
+ for(const [lv,t] of [['dl','DL'],['lb','LB'],['edge','Edge'],['db','DB']]){o.push(`<rect x="${lx}" y="${cy-6}" width="12" height="12" rx="3" fill="${LV[lv]}"/>`+lab(lx+17,t));lx+=t.length*8+30;}
+ o.push(`<line x1="${lx}" x2="${lx+16}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3"/><polygon points="${lx+24},${cy} ${lx+15},${cy-5} ${lx+15},${cy+5}" fill="${G}"/>`+lab(lx+30,'Post snap'));lx+=104;
+ o.push(`<line x1="${lx}" x2="${lx+16}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3" stroke-dasharray="5 4"/><polygon points="${lx+24},${cy} ${lx+15},${cy-5} ${lx+15},${cy+5}" fill="${G}"/>`+lab(lx+30,'Delayed'));lx+=94;
+ o.push(`<line x1="${lx}" x2="${lx+14}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3"/><rect x="${lx+16}" y="${cy-8}" width="20" height="16" rx="5" fill="${G}" fill-opacity=".18" stroke="${G}" stroke-opacity=".6"/>`+lab(lx+42,'Zone'));lx+=86;
+ o.push(`<line x1="${lx}" x2="${lx+14}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="2.6"/><circle cx="${lx+24}" cy="${cy}" r="8" fill="none" stroke="${G}" stroke-width="2.6"/>`+lab(lx+38,'Man'));
+ return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name};
+}
 const $=id=>document.getElementById(id);
 function fill(sel,obj){sel.innerHTML=Object.entries(obj).map(([k,v])=>`<option value="${k}">${v.name}</option>`).join('');}
 fill($('f'),PB.fronts);fill($('p'),PB.pressures);fill($('c'),PB.coverages);
 const q=new URLSearchParams(location.search);
 for(const k of ['f','p','c','s'])if(q.get(k)&&[...$(k).options].some(o=>o.value===q.get(k)))$(k).value=q.get(k);
 function update(){
- STR=$('s').value; const f=$('f').value,p=$('p').value,c=$('c').value; const r=render(f,p,c);
+ STR=$('s').value; const f=$('f').value,p=$('p').value,c=$('c').value; const r=(c!=='none')?renderPass(f,p,c):render(f,p,c);
  $('out').innerHTML=r.svg;
  $('warn').style.display=r.warns.length?'block':'none'; $('warn').textContent=r.warns.join(' · ');
  const F=PB.fronts[f],P=PB.pressures[p];
- $('call').innerHTML=`Call: ${F.name}${P.rush&&Object.keys(P.rush).length?' · '+P.name:''} · ${$('s').options[$('s').selectedIndex].text} strength`;
+ const CV=PB.coverages[c];
+ $('call').innerHTML=`Call: ${F.name}${P.rush&&Object.keys(P.rush).length?' · '+P.name:''}${c!=='none'?' · '+CV.name:''} · ${$('s').options[$('s').selectedIndex].text} strength · ${c!=='none'?'pass view':'run fits'}`;
  let n='';
  if(P.notes)n+=`<div><h3>${P.name} · ${P.type}</h3><ul>${P.notes.map(x=>`<li>${x}</li>`).join('')}</ul>${P.notion?`<a href="${P.notion}" target="_blank" rel="noopener">Open call card in Notion</a>`:''}</div>`;
+ if(c!=='none'&&CV.notes)n+=`<div><h3>${CV.name} · Coverage</h3><ul>${CV.notes.map(x=>`<li>${x}</li>`).join('')}</ul><a href="${CV.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  if(F.notion)n+=`<div><h3>${F.name} · ${F.type}</h3><a href="${F.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  $('notes').innerHTML=n;
  history.replaceState(null,'','?'+new URLSearchParams({f,p,c,s:STR}).toString());

@@ -30,5 +30,21 @@ window.PB = {
                     "E must attack outside shoulder of OG (*E may cheat with alignment)","Bl attacks inside shoulder of OT",
                     "W: delay, give Bl enough time","Sm has to scrape and secure C gap / edge"] }
  },
- coverages: { none:{ name:"— coverage layer in design —" } }
+ // Coverages (compact view). Yards: x < 0 = strong side, y = depth from LOS. rush = default rushers when no stunt/blitz is called.
+ dbs: { fc:["FC","Field Corner","db"], bc:["BC","Boundary Corner","db"], s:["$","$ting","db"], ws:["wS","Weak Safety","db"] },
+ dbAlign: { fc:[-16.5,4.3], bc:[16.3,4.3], s:[-10.5,7.6], ws:[9.8,7.6] },
+ offense: { r1s:[-17.2,-0.8,"#1"], r2s:[-11.4,-1.9,"#2"], r2w:[10.7,-1.9,"#2"], r1w:[16.9,-0.8,"#1"], qb:[0,-5,"QB"], rb:[1.6,-5,"RB"] },
+ coverages: {
+  none:  { name:"— none (run fits) —" },
+  "1":   { name:"1", group:"Man", draft:true, notion:"https://app.notion.com/p/43444ee9fcb38126a1a9e25309ab8c59", rush:["e","mt","t","sn","bl"],
+           man:{ fc:"r1s", bc:"r1w", s:"r2s", w:"r2w", sm:"rb" }, zone:{ ws:["deepmid",0,17] },
+           notes:["Man coverage: 1 “extra” guy in coverage","5 defenders can be involved in the blitz scheme; with blitz peel / spy up to 6 rushers","DRAFT: assignments not in the scan – to be confirmed"] },
+  "3m":  { name:"3 (Match)", group:"Match", notion:"https://app.notion.com/p/43444ee9fcb381baa433cc9428ba2e50", rush:["e","mt","t"], man:{},
+           zone:{ fc:["deep3",-17.7,17], s:["deepmid",0,17], bc:["deep3",17.7,17], sn:["flat",-17.8,8.5], sm:["curl",-9.3,9], w:["hook",0,9], ws:["curl",8.6,9], bl:["flat",17.8,8.5] },
+           notes:["3 deep zones + 4–5 underneath zones","CBs read #1 to #2, strong side CB sinks to deep ⅓","Apex reads #2 to #1, flats defender","Safeties: deep middle or outside underneath","3-man stunt / blitz: 5 underneath · 4-man: 4 underneath"] },
+  zombie:{ name:"Z (Zombie)", group:"Drop 8", notion:"https://app.notion.com/p/43444ee9fcb381b2a390d8837a54fc67", rush:["e","mt","t"],
+           man:{ fc:"r1s", bc:"r1w" },
+           zone:{ sn:["flat",-18.5,9.5], sm:["hook",-1,9.5], w:["curl",8,9.5], bl:["flat",18.5,9.5], s:["deep2",-13.3,18], ws:["deep2",13.3,18] },
+           notes:["Mix of zone and man: CBs play man, rest plays zone","Primarily a “Drop 8” coverage, but not exclusively","Gives up the quick pass to RB or flats"] }
+ }
 };
