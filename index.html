@@ -16,6 +16,11 @@ svg{width:100%;height:auto;display:block}
 .notes{display:grid;gap:10px;margin-top:10px;font-size:14px;line-height:1.45}
 .notes h3{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .notes ul{margin:0;padding-left:18px}
+.job{display:none;margin-top:8px;padding:10px 12px;border-radius:10px;border:1px solid rgba(140,140,140,.45);font-size:15px;line-height:1.45}
+.job h3{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.job ul{margin:0;padding-left:18px}
+.hint{font-size:12px;margin:4px 0 0}
+#out [data-p]{cursor:pointer}
 .warn{font-size:13px;font-weight:600;padding:8px 10px;border-radius:8px;background:rgba(245,158,11,.15);color:#B26A00;display:none}
 @media (max-width:700px){.pick{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body><div class="wrap">
@@ -29,6 +34,7 @@ svg{width:100%;height:auto;display:block}
 <div id="call"></div>
 <div id="warn" class="warn"></div>
 <div id="out"></div>
+<div id="job" class="job"></div>
 <div class="notes" id="notes"></div>
 </div>
 <script src="data.js"></script>
@@ -46,6 +52,8 @@ function gaps(){ // available gaps: A,B,C both sides, D on strength (TE) side
   const g=[]; for(const sd of ['S','W']) for(const k of ['A','B','C','D']){ if(k==='D'&&sd==='W')continue; g.push({id:sd+k,x:X(sd+k)}); } return g; }
 function head(p,q,size=14.4,w=.55){const a=Math.atan2(q[1]-p[1],q[0]-p[0]),bx=q[0]-size*Math.cos(a),by=q[1]-size*Math.sin(a),px=-Math.sin(a)*size*w,py=Math.cos(a)*size*w;
  return [`${q[0]},${q[1]} ${bx+px},${by+py} ${bx-px},${by-py}`,[bx,by]];}
+const TG=(id,s)=>s.replace(/<(rect|text|line|polyline|polygon|circle|path) /g,`<$1 data-p="${id}" `);
+const GN=g=>({S:'strong',W:'weak',L:'left',R:'right'}[g[0]]||'')+' '+g[1]+' gap';
 const pl=pts=>pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
 function build(fk,pk,ck){
  const F=PB.fronts[fk],P=PB.pressures[pk],R=PB.roster,GA=gaps(),warns=[];
@@ -86,21 +94,21 @@ function render(fk,pk,ck){
  for(const off of [-128,-64,0,64,128])s.push(`<circle cx="${C+off}" cy="${OLY-2}" r="${off?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
  const tex=C+side('S')*187; s.push(`<circle cx="${tex}" cy="${OLY-2}" r="10" fill="#3B82F6" fill-opacity=".3" stroke="#3B82F6" stroke-width="2"/>`);
  for(const id in fit){const p=pl_[id],g=fit[id],a=[p.x,p.y-15],b=[g.x,OLY];
-  s.push(`<polyline points="${pl([a,b])}" fill="none" stroke="${G}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/><path d="M${b[0]-5} ${b[1]-5} L${b[0]+5} ${b[1]+5} M${b[0]+5} ${b[1]-5} L${b[0]-5} ${b[1]+5}" stroke="${G}" stroke-width="2.2" stroke-linecap="round"/>`);}
+  s.push(TG(id,`<polyline points="${pl([a,b])}" fill="none" stroke="${G}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/><path d="M${b[0]-5} ${b[1]-5} L${b[0]+5} ${b[1]+5} M${b[0]+5} ${b[1]-5} L${b[0]-5} ${b[1]+5}" stroke="${G}" stroke-width="2.2" stroke-linecap="round"/>`));}
  const seqs=[];
  for(const m of moves){const p=pl_[m.id],col=LV[R[m.id][2]],a=[p.x,p.y-15];
   const pts=m.delayed?[a,[m.g.x+side('W')*14,OLY+6],[m.g.x,50]]:[a,[m.g.x,58]];
   const [hp,bb]=head(pts[pts.length-2],pts[pts.length-1]); const line=pts.slice(0,-1).concat([bb]);
-  s.push(`<polyline points="${pl(line)}" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"${m.delayed?' stroke-dasharray="7 5"':''}/><polygon points="${hp}" fill="${col}"/>`);
-  if(m.seq){const e=pts[pts.length-1],q=pts[pts.length-2],an=Math.atan2(e[1]-q[1],e[0]-q[0]);seqs.push([e[0]+Math.cos(an)*14,e[1]+Math.sin(an)*14,col,m.seq]);}}
- for(const [x,y,c,n] of seqs)s.push(`<circle cx="${x}" cy="${y}" r="9.5" fill="${c}" stroke="${RING}" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">${n}</text>`);
+  s.push(TG(m.id,`<polyline points="${pl(line)}" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"${m.delayed?' stroke-dasharray="7 5"':''}/><polygon points="${hp}" fill="${col}"/>`));
+  if(m.seq){const e=pts[pts.length-1],q=pts[pts.length-2],an=Math.atan2(e[1]-q[1],e[0]-q[0]);seqs.push([e[0]+Math.cos(an)*14,e[1]+Math.sin(an)*14,col,m.seq,m.id]);}}
+ for(const [x,y,c,n,id] of seqs)s.push(TG(id,`<circle cx="${x}" cy="${y}" r="9.5" fill="${c}" stroke="${RING}" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">${n}</text>`));
  // chips + pills with overlap push-down
  const pills=Object.keys(pl_).map(id=>{const p=pl_[id],tw=R[id][1].length*6.9*Z+12;return {id,l:p.x-tw/2,r:p.x+tw/2,y:p.y+12*Z+5,dy:0};}).sort((a,b)=>a.y-b.y||a.l-b.l);
  for(let i=0;i<pills.length;i++)for(let j=i+1;j<pills.length;j++){const a=pills[i],b=pills[j];if(Math.abs(a.y-b.y)<10&&b.l<a.r+4&&a.l<b.r+4){const lo=(a.r-a.l)<(b.r-b.l)?a:b;if(!lo.dy){lo.dy=22;lo.y+=22;}}}
  const dy={};pills.forEach(p=>dy[p.id]=p.dy);
  for(const id in pl_){const p=pl_[id],[l,nm,lv]=R[id],w=(l.length>1?28:24)*Z,hh=24*Z,tw=nm.length*6.9*Z+12,py=p.y+12*Z+5+dy[id];
-  s.push(`<rect x="${p.x-w/2}" y="${p.y-hh/2}" width="${w}" height="${hh}" rx="${6*Z}" fill="${LV[lv]}" stroke="${RING}" stroke-width="2"/><text x="${p.x}" y="${p.y+4.5*Z}" text-anchor="middle" font-size="${12*Z}" font-weight="900" fill="#fff">${l}</text>`);
-  s.push(`<rect x="${p.x-tw/2}" y="${py}" width="${tw}" height="${17*Z}" rx="${8.5*Z}" fill="${PILL}"/><text x="${p.x}" y="${py+12*Z}" text-anchor="middle" font-size="${10*Z}" font-weight="800" fill="#F4F5F6" letter-spacing=".4">${nm.toUpperCase()}</text>`);}
+  s.push(TG(id,`<rect class="chip" x="${p.x-w/2}" y="${p.y-hh/2}" width="${w}" height="${hh}" rx="${6*Z}" fill="${LV[lv]}" stroke="${RING}" stroke-width="2"/><text x="${p.x}" y="${p.y+4.5*Z}" text-anchor="middle" font-size="${12*Z}" font-weight="900" fill="#fff">${l}</text>`));
+  s.push(TG(id,`<rect x="${p.x-tw/2}" y="${py}" width="${tw}" height="${17*Z}" rx="${8.5*Z}" fill="${PILL}"/><text x="${p.x}" y="${py+12*Z}" text-anchor="middle" font-size="${10*Z}" font-weight="800" fill="#F4F5F6" letter-spacing=".4">${nm.toUpperCase()}</text>`));}
  o.push(`<g transform="translate(0,40)">${s.join('')}</g>`);
  const fy=H-44,cy=fy+22; o.push(`<line x1="12" x2="708" y1="${fy}" y2="${fy}" stroke="rgba(140,140,140,.55)"/>`);
  let lx=24; const lab=(x,t)=>`<text x="${x}" y="${cy+4}" font-size="12" font-weight="700" fill="${G}">${t}</text>`;
@@ -109,7 +117,11 @@ function render(fk,pk,ck){
  o.push(`<line x1="${lx}" x2="${lx+18}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3"/><polygon points="${lx+26},${cy} ${lx+17},${cy-5} ${lx+17},${cy+5}" fill="${G}"/>`+lab(lx+32,'Post snap'));lx+=112;
  o.push(`<line x1="${lx}" x2="${lx+18}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3" stroke-dasharray="5 4"/><polygon points="${lx+26},${cy} ${lx+17},${cy-5} ${lx+17},${cy+5}" fill="${G}"/><circle cx="${lx+38}" cy="${cy}" r="7.5" fill="${G}"/><text x="${lx+38}" y="${cy+3.5}" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fff">2</text>`+lab(lx+50,'Delayed'));lx+=118;
  o.push(`<line x1="${lx}" x2="${lx+20}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="2" stroke-dasharray="5 4"/><path d="M${lx+22} ${cy-5} L${lx+32} ${cy+5} M${lx+32} ${cy-5} L${lx+22} ${cy+5}" stroke="${G}" stroke-width="2" stroke-linecap="round"/>`+lab(lx+40,'Run Fit'));
- return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name};
+ const jobs={}; const TN=t=>t==='0'?'0 technique':(t.slice(1)+' technique '+(t[0]==='S'?'strong':'weak')+' side');
+ for(const id in F.pos){const t=F.pos[id][0]; jobs[id]=[`Align: ${TN(t)}`];}
+ for(const m of moves){const n=m.seq?` ${'①②③'[m.seq-1]}`:''; jobs[m.id].push(m.delayed?`Delayed${n}: attack the ${GN(m.g.id)} – go only after ① has moved`:`Post snap${n}: attack the ${GN(m.g.id)}`);}
+ for(const id in fit)jobs[id].push(`Run fit: ${GN(fit[id].id)}`);
+ return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name,jobs};
 }
 
 // ---------- PASS VIEW (coverage layer, compact field) ----------
@@ -250,9 +262,9 @@ function renderPass(fk,pk,ck,ok){
  // zones
  for(const id in zone){const [zt,zx0,zy,zw0,zh0]=zone[id],zx=zx0*sg,col=LV[R[id][2]],[zw,zh]=zw0?[zw0,zh0]:ZS[zt];
   let x0=Math.max(mx(zx-zw/2),mx(-26.6)),x1=Math.min(mx(zx+zw/2),mx(26.6)); const y0=my(zy-zh/2),y1=my(zy+zh/2);
-  o.push(`<rect x="${x0+2}" y="${y0}" width="${x1-x0-4}" height="${y1-y0}" rx="14" fill="${col}" fill-opacity=".13" stroke="${col}" stroke-opacity=".45" stroke-width="1.5"/>`);
+  o.push(TG(id,`<rect x="${x0+2}" y="${y0}" width="${x1-x0-4}" height="${y1-y0}" rx="14" fill="${col}" fill-opacity=".13" stroke="${col}" stroke-opacity=".45" stroke-width="1.5"/>`));
   const lt=ZL[zt]+(matchOf[id]?' · '+((typeof via!=='undefined'&&via[id])||FO.el[matchOf[id]][2]):''),lw=lt.length*7.2+16,cz=(x0+x1)/2;
-  o.push(`<rect x="${cz-lw/2}" y="${y1-22}" width="${lw}" height="17" rx="8.5" fill="${col}" fill-opacity=".9"/><text x="${cz}" y="${y1-9.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${lt}</text>`);}
+  o.push(TG(id,`<rect x="${cz-lw/2}" y="${y1-22}" width="${lw}" height="17" rx="8.5" fill="${col}" fill-opacity=".9"/><text x="${cz}" y="${y1-9.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${lt}</text>`));}
  // offense
  for(const x of [-4.2,-2.1,0,2.1,4.2])o.push(`<circle cx="${mx(x)}" cy="${my(-1)}" r="${x?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
  for(const k in OFF){const [x,y,l]=OFF[k],Xx=mx(x*sg),Yy=my(y);o.push(`<circle cx="${Xx}" cy="${Yy}" r="10" fill="none" stroke="${G}" stroke-width="2"/><text x="${Xx}" y="${Yy-15}" text-anchor="middle" font-size="10.5" font-weight="800" fill="${G}">${l}</text>`);}
@@ -261,23 +273,23 @@ function renderPass(fk,pk,ck,ok){
  for(const id in rush){const [x,y]=P_[id],r=rush[id],col=LV[R[id][2]],A=[mx(x),my(y)-14],T=[mx(r.x),my(-2.6)];
   const pts=r.delayed?[A,[mx(r.x+(STR==='L'?1:-1)*0.8),my(0.2)],T]:[A,T];
   const [hp,bb]=head(pts[pts.length-2],pts[pts.length-1],13);const line=pts.slice(0,-1).concat([bb]);
-  o.push(`<polyline points="${pl(line)}" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"${r.delayed?' stroke-dasharray="7 5"':''}/><polygon points="${hp}" fill="${col}"/>`);
-  if(r.seq)seqs.push([T[0],T[1]-14,col,r.seq]);
-  if(r.green)o.push(`<rect x="${T[0]-38}" y="${T[1]-30}" width="76" height="17" rx="8.5" fill="${col}"/><text x="${T[0]}" y="${T[1]-17.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".4">GREEN DOG</text>`);}
+  o.push(TG(id,`<polyline points="${pl(line)}" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"${r.delayed?' stroke-dasharray="7 5"':''}/><polygon points="${hp}" fill="${col}"/>`));
+  if(r.seq)seqs.push([T[0],T[1]-14,col,r.seq,id]);
+  if(r.green)o.push(TG(id,`<rect x="${T[0]-38}" y="${T[1]-30}" width="76" height="17" rx="8.5" fill="${col}"/><text x="${T[0]}" y="${T[1]-17.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".4">GREEN DOG</text>`));}
  for(const id in zone){if(zone[id][0]==='lane')continue;const [x,y]=P_[id],col=LV[R[id][2]],[zt,zx0,zy]=zone[id],A=[mx(x),my(y)+14],T=[mx(zx0*sg),my(zy-1.5)];const [hp,bb]=head(A,T,13);
-  o.push(`<line x1="${A[0]}" y1="${A[1]}" x2="${bb[0]}" y2="${bb[1]}" stroke="${col}" stroke-width="3.2" stroke-linecap="round"/><polygon points="${hp}" fill="${col}"/>`);}
+  o.push(TG(id,`<line x1="${A[0]}" y1="${A[1]}" x2="${bb[0]}" y2="${bb[1]}" stroke="${col}" stroke-width="3.2" stroke-linecap="round"/><polygon points="${hp}" fill="${col}"/>`));}
  for(const id in man){const [x,y]=P_[id],col=LV[R[id][2]],[rx,ry]=OFF[man[id]],RX=mx(rx*sg),RY=my(ry),Xx=mx(x),Yy=my(y)-14,a=Math.atan2(RY-Yy,RX-Xx);
-  o.push(`<line x1="${Xx}" y1="${Yy}" x2="${RX-Math.cos(a)*16}" y2="${RY-Math.sin(a)*16}" stroke="${col}" stroke-width="2.6" stroke-linecap="round"/><circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3"/>`);}
+  o.push(TG(id,`<line x1="${Xx}" y1="${Yy}" x2="${RX-Math.cos(a)*16}" y2="${RY-Math.sin(a)*16}" stroke="${col}" stroke-width="2.6" stroke-linecap="round"/><circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3"/>`));}
  for(const id in matchOf){const k=matchOf[id];if(!FO.el[k]||!zone[id])continue;const col=LV[R[id][2]],RX=mx(FO.el[k][0]*sg),RY=my(FO.el[k][1]);
-  o.push(`<circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3" stroke-dasharray="4 3"/>`);}
- for(const [x,y,c,n] of seqs)o.push(`<circle cx="${x}" cy="${y}" r="9.5" fill="${c}" stroke="${RING}" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">${n}</text>`);
+  o.push(TG(id,`<circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3" stroke-dasharray="4 3"/>`));}
+ for(const [x,y,c,n,id] of seqs)o.push(TG(id,`<circle cx="${x}" cy="${y}" r="9.5" fill="${c}" stroke="${RING}" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">${n}</text>`));
  // chips + name pills (pushed down on overlap)
  const pills=Object.keys(P_).map(id=>{const tw=R[id][1].length*7.04+12;const x=mx(P_[id][0]);return {id,l:x-tw/2,r:x+tw/2,y:my(P_[id][1])+19,dy:0};}).sort((a,b)=>a.y-b.y||a.l-b.l);
  for(let i=0;i<pills.length;i++)for(let j=i+1;j<pills.length;j++){const a=pills[i],c=pills[j];if(Math.abs(a.y-c.y)<14&&c.l<a.r+3&&a.l<c.r+3){const lo=a.y<=c.y?c:a;if(!lo.dy){lo.dy=18;lo.y+=18;}}}
  const dy={};pills.forEach(p=>dy[p.id]=p.dy);
  for(const id in P_){const [l,nm,lv]=R[id],Xx=mx(P_[id][0]),Yy=my(P_[id][1]),w=(l.length>1?28:24)*Z,hh=24*Z,tw=nm.length*7.04+12,py=Yy+hh/2+4+dy[id];
-  o.push(`<rect x="${Xx-w/2}" y="${Yy-hh/2}" width="${w}" height="${hh}" rx="7" fill="${LV[lv]}" stroke="${RING}" stroke-width="2"/><text x="${Xx}" y="${Yy+5.4}" text-anchor="middle" font-size="14.4" font-weight="900" fill="#fff">${l}</text>`);
-  o.push(`<rect x="${Xx-tw/2}" y="${py}" width="${tw}" height="17" rx="8.5" fill="${PILL}"/><text x="${Xx}" y="${py+12}" text-anchor="middle" font-size="10.2" font-weight="800" fill="#F4F5F6" letter-spacing=".3">${nm.toUpperCase()}</text>`);}
+  o.push(TG(id,`<rect class="chip" x="${Xx-w/2}" y="${Yy-hh/2}" width="${w}" height="${hh}" rx="7" fill="${LV[lv]}" stroke="${RING}" stroke-width="2"/><text x="${Xx}" y="${Yy+5.4}" text-anchor="middle" font-size="14.4" font-weight="900" fill="#fff">${l}</text>`));
+  o.push(TG(id,`<rect x="${Xx-tw/2}" y="${py}" width="${tw}" height="17" rx="8.5" fill="${PILL}"/><text x="${Xx}" y="${py+12}" text-anchor="middle" font-size="10.2" font-weight="800" fill="#F4F5F6" letter-spacing=".3">${nm.toUpperCase()}</text>`));}
  // legend
  const fy=H-44,cy=fy+22;o.push(`<line x1="12" x2="${W-12}" y1="${fy}" y2="${fy}" stroke="rgba(140,140,140,.55)"/>`);
  let lx=18;const lab=(x,t)=>`<text x="${x}" y="${cy+4}" font-size="12" font-weight="700" fill="${G}">${t}</text>`;
@@ -287,7 +299,21 @@ function renderPass(fk,pk,ck,ok){
  o.push(`<line x1="${lx}" x2="${lx+14}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="3"/><rect x="${lx+16}" y="${cy-8}" width="20" height="16" rx="5" fill="${G}" fill-opacity=".18" stroke="${G}" stroke-opacity=".6"/>`+lab(lx+42,'Zone'));lx+=86;
  if(Object.keys(matchOf).length)o.push(`<circle cx="${lx+8}" cy="${cy}" r="8" fill="none" stroke="${G}" stroke-width="2.6" stroke-dasharray="3 2.5"/>`+lab(lx+22,'Match'));
  else o.push(`<line x1="${lx}" x2="${lx+14}" y1="${cy}" y2="${cy}" stroke="${G}" stroke-width="2.6"/><circle cx="${lx+24}" cy="${cy}" r="8" fill="none" stroke="${G}" stroke-width="2.6"/>`+lab(lx+38,'Man'));
- return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name};
+ const jobs={}, fam=CV.family, gname={}; for(const m of b.moves)gname[m.id]=m.g.id;
+ const role=id=>({sn:'olb',bl:'olb',sm:'ilb',w:'ilb',fc:'cb',bc:'cb',s:'saf',ws:'saf'})[id];
+ const TECH={match:{olb:'Inside-out: carry him vertical or outside, pass him off when he breaks inside',ilb:'Pass off everything going outside or across – carry your man only when he goes vertical',cb:'Outside-in',saf:'Outside-in, verticals first – if nothing is vertical, crossers'},
+  zombie:{cb:'Man on #1 inside your lane, flat to deep',saf:'Deep half – horizontally only up to the lanes',olb:'Zone drop – your share of the underneath area',ilb:'Zone drop – your share of the underneath area'}};
+ for(const id in P_){const J=[];
+  if(rush[id]){const g=gname[id]; J.push(rush[id].green?'Green Dog: rush if your back stays in to block':(rush[id].delayed?'Delayed rush':'Post snap rush')+(g?` – attack the ${GN(g)}`:''));}
+  if(zone[id]){const [zt]=zone[id]; const k=matchOf[id];
+   if(zt==='bloption')J.push('Blood option: blitz, support on your side or freelance');
+   else if(zt==='robber')J.push('Robber: no bound assignment – read the QB, rob what comes into your area');
+   else J.push(`Zone: ${ZL[zt]}`+(k?` · match ${(via[id]||FO.el[k][2])}`:''));}
+  if(man[id])J.push(man[id]==='qb'?'Spy the QB':`Man on ${FO.el[man[id]]?FO.el[man[id]][2]:man[id]} (${man[id].includes('S')?'strong':man[id].includes('W')?'weak':'backfield'})`);
+  const t=TECH[fam]&&TECH[fam][role(id)]; if(t&&!rush[id]&&zone[id]&&!['bloption','robber'].includes(zone[id][0]))J.push(t);
+  if(fam==='man'&&zone[id]&&zone[id][0]==='deepss')J.push('Deep support, sideline to sideline – the last line');
+  if(!J.length)J.push('No assignment in this combination'); jobs[id]=J;}
+ return {svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name,jobs};
 }
 const $=id=>document.getElementById(id);
 function fill(sel,obj){sel.innerHTML=Object.entries(obj).map(([k,v])=>`<option value="${k}">${v.name}</option>`).join('');}
@@ -296,7 +322,7 @@ const q=new URLSearchParams(location.search);
 for(const k of ['f','p','c','o','s'])if(q.get(k)&&[...$(k).options].some(o=>o.value===q.get(k)))$(k).value=q.get(k);
 function update(){
  STR=$('s').value; const f=$('f').value,p=$('p').value,c=$('c').value; const r=(c!=='none')?renderPass(f,p,c,$('o').value):render(f,p,c);
- $('out').innerHTML=r.svg;
+ $('out').innerHTML=r.svg; LAST=r; applySel();
  $('warn').style.display=r.warns.length?'block':'none'; $('warn').textContent=r.warns.join(' · ');
  const F=PB.fronts[f],P=PB.pressures[p];
  const CV=PB.coverages[c];
@@ -306,8 +332,20 @@ function update(){
  if(c!=='none'&&CV.notes)n+=`<div><h3>${CV.name} · Coverage</h3><ul>${CV.notes.map(x=>`<li>${x}</li>`).join('')}</ul><a href="${CV.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  if(F.notion)n+=`<div><h3>${F.name} · ${F.type}</h3><a href="${F.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  $('notes').innerHTML=n;
- history.replaceState(null,'','?'+new URLSearchParams({f,p,c,o:$('o').value,s:STR}).toString());
+ const qp={f,p,c,o:$('o').value,s:STR}; if(SEL)qp.me=SEL; history.replaceState(null,'','?'+new URLSearchParams(qp).toString());
 }
+
+let SEL=null,LAST=null; const qme=new URLSearchParams(location.search).get('me'); if(qme)SEL=qme;
+function applySel(){
+ const svg=$('out').querySelector('svg'); const R=Object.assign({},PB.roster,PB.dbs);
+ const ok=SEL&&LAST&&LAST.jobs&&LAST.jobs[SEL];
+ svg.querySelectorAll('[data-p]').forEach(e=>{e.style.opacity=(!ok||e.dataset.p===SEL)?'':'0.15';});
+ const box=$('job');
+ if(!ok){box.style.display='none';return;}
+ box.style.display='block';
+ box.innerHTML=`<h3>${R[SEL][1]} · ${R[SEL][0]}</h3><ul>${LAST.jobs[SEL].map(x=>`<li>${x}</li>`).join('')}</ul><p class="hint">Tap him again or tap the field to see everyone.</p>`;
+}
+$('out').addEventListener('click',e=>{const t=e.target.closest('[data-p]'); const id=t?t.dataset.p:null; SEL=(id&&id!==SEL)?id:null; update();});
 for(const k of ['f','p','c','o','s'])$(k).addEventListener('change',update);
 update();
 </script></body></html>
