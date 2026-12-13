@@ -73,9 +73,10 @@ window.PB = {
                   "4-man rush: the safety in vicinity replaces the blitzer and takes his assignment – only one safety can come down; if wS comes down, $ rotates to the deep middle · 5-man rush: remaining ILB takes the whole middle",
                   "Alignment: same rules as 1/0 · OLBs split the distance between their receiver and the next line player · vs TE: 7 technique",
                   "$ plays the strong curl, wS the deep middle (all formations)","Primary read missing → next read (e.g. Bl vs 3x1: RB if he swings out, otherwise #1)"] },
-  zombie:{ name:"Z (Zombie)", group:"Drop 8", notion:"https://app.notion.com/p/43444ee9fcb381b2a390d8837a54fc67", rush:["e","mt","t"],
-           man:{ fc:"r1s", bc:"r1w" },
-           zone:{ sn:["flat",-18.5,9.5], sm:["hook",-1,9.5], w:["curl",8,9.5], bl:["flat",18.5,9.5], s:["deep2",-13.3,18], ws:["deep2",13.3,18] },
-           notes:["Mix of zone and man: CBs play man, rest plays zone","Primarily a “Drop 8” coverage, but not exclusively","Gives up the quick pass to RB or flats"] }
+  zombie:{ name:"Z (Zombie)", family:"zombie", group:"Drop 8", notion:"https://app.notion.com/p/43444ee9fcb381b2a390d8837a54fc67",
+           notes:["FC and BC play man on their #1 – drawn as a lane from flat to deep (outside ⅓), which shrinks the field for the rest",
+                  "Safeties play deep halves, horizontally only up to the lanes",
+                  "Everyone left underneath plays a conventional zone drop – the area between the lanes is split into as many zones as there are players",
+                  "Send as many rushers as you want and still play zone – with 6 rushers one player covers the whole underneath area"] }
  }
 };

@@ -113,8 +113,8 @@ function render(fk,pk,ck){
 }
 
 // ---------- PASS VIEW (coverage layer, compact field) ----------
-const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],middle:[16,7],robber:[10,6],bloption:[6.5,4.2],flat:[9,7],curl:[7.5,7],hook:[8,7]};
-const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',middle:'MIDDLE',robber:'ROBBER',bloption:'BLOOD OPTION',flat:'FLAT',curl:'CURL',hook:'HOOK'};
+const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],lane:[17.8,23],deep2z:[8.9,10],deepmidz:[17.8,10],under:[6,7],middle:[16,7],robber:[10,6],bloption:[6.5,4.2],flat:[9,7],curl:[7.5,7],hook:[8,7]};
+const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',lane:'LANE · MAN #1',deep2z:'DEEP ½',deepmidz:'DEEP',under:'UNDER',middle:'MIDDLE',robber:'ROBBER',bloption:'BLOOD OPTION',flat:'FLAT',curl:'CURL',hook:'HOOK'};
 function renderPass(fk,pk,ck,ok){
  const F=PB.fronts[fk],P=PB.pressures[pk],CV=PB.coverages[ck],R=Object.assign({},PB.roster,PB.dbs),warns=[];
  const sg=STR==='L'?1:-1;  // data: x<0 = strong side; screen left when strength L
@@ -172,6 +172,18 @@ function renderPass(fk,pk,ck,ok){
         zone[rep]=T[id].slice(0,3); if(matchOf[id])matchOf[rep]=matchOf[id]; else delete matchOf[rep]; }
       else warns.push(`Nobody replaces ${R[id][1]}`); } }
    delete zone[id]; delete matchOf[id]; }
+ } else if(CV.family==='zombie'){
+  const L=8.88; // lane = outside third
+  for(const [cb,k,sd] of [['fc','1S',-1],['bc','1W',1]]){ if(rush[cb]){warns.push(`${R[cb][1]} rushes – his lane (#1) is open`);continue;}
+   zone[cb]=['lane',sd*(26.65+L)/2,11.5,26.65-L,23]; if(FO.el[k])man[cb]=k; }
+  const saf=['s','ws'].filter(x=>!rush[x]);
+  if(saf.length===2){zone.s=['deep2z',-L/2,17.5,L,10];zone.ws=['deep2z',L/2,17.5,L,10];}
+  else if(saf.length===1){zone[saf[0]]=['deepmidz',0,17.5,2*L,10];warns.push('One safety rushes – the other plays the whole deep area between the lanes');}
+  else warns.push('No deep safety');
+  const under=Object.keys(P_).filter(id=>!rush[id]&&!zone[id]&&!man[id]).sort((a,b)=>P_[a][0]-P_[b][0]);
+  if(!under.length)warns.push('Nobody left underneath');
+  const w=2*L/Math.max(under.length,1);
+  under.forEach((id,i)=>{const sx=-L+w*(i+.5); zone[id]=['under',sx*sg,7.5,w,7];});
  } else {
  if(ok!=='2x2')warns.push(`${CV.name} is only drawn for 2x2 so far`);
  for(const id in CV.zone){ if(rush[id]){warns.push(`${R[id][1]} rushes – his ${ZL[CV.zone[id][0]]} zone is open`);continue;} zone[id]=CV.zone[id]; }
@@ -193,7 +205,7 @@ function renderPass(fk,pk,ck,ok){
  for(const sd of [-26.65,26.65])o.push(`<line x1="${mx(sd)}" x2="${mx(sd)}" y1="${my(-8)}" y2="${my(23)}" stroke="rgba(140,140,140,.45)" stroke-width="2"/>`);
  o.push(`<line x1="${mx(-26.6)}" x2="${mx(26.6)}" y1="${LOSY}" y2="${LOSY}" stroke="rgba(140,140,140,.6)" stroke-width="1.4" stroke-dasharray="2 4"/>`);
  // zones
- for(const id in zone){const [zt,zx0,zy]=zone[id],zx=zx0*sg,col=LV[R[id][2]],[zw,zh]=ZS[zt];
+ for(const id in zone){const [zt,zx0,zy,zw0,zh0]=zone[id],zx=zx0*sg,col=LV[R[id][2]],[zw,zh]=zw0?[zw0,zh0]:ZS[zt];
   let x0=Math.max(mx(zx-zw/2),mx(-26.6)),x1=Math.min(mx(zx+zw/2),mx(26.6)); const y0=my(zy-zh/2),y1=my(zy+zh/2);
   o.push(`<rect x="${x0+2}" y="${y0}" width="${x1-x0-4}" height="${y1-y0}" rx="14" fill="${col}" fill-opacity=".13" stroke="${col}" stroke-opacity=".45" stroke-width="1.5"/>`);
   const lt=ZL[zt]+(matchOf[id]?' · '+((typeof via!=='undefined'&&via[id])||FO.el[matchOf[id]][2]):''),lw=lt.length*7.2+16,cz=(x0+x1)/2;
@@ -208,7 +220,7 @@ function renderPass(fk,pk,ck,ok){
   const [hp,bb]=head(pts[pts.length-2],pts[pts.length-1],13);const line=pts.slice(0,-1).concat([bb]);
   o.push(`<polyline points="${pl(line)}" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"${r.delayed?' stroke-dasharray="7 5"':''}/><polygon points="${hp}" fill="${col}"/>`);
   if(r.seq)seqs.push([T[0],T[1]-14,col,r.seq]);}
- for(const id in zone){const [x,y]=P_[id],col=LV[R[id][2]],[zt,zx0,zy]=zone[id],A=[mx(x),my(y)+14],T=[mx(zx0*sg),my(zy-1.5)];const [hp,bb]=head(A,T,13);
+ for(const id in zone){if(zone[id][0]==='lane')continue;const [x,y]=P_[id],col=LV[R[id][2]],[zt,zx0,zy]=zone[id],A=[mx(x),my(y)+14],T=[mx(zx0*sg),my(zy-1.5)];const [hp,bb]=head(A,T,13);
   o.push(`<line x1="${A[0]}" y1="${A[1]}" x2="${bb[0]}" y2="${bb[1]}" stroke="${col}" stroke-width="3.2" stroke-linecap="round"/><polygon points="${hp}" fill="${col}"/>`);}
  for(const id in man){const [x,y]=P_[id],col=LV[R[id][2]],[rx,ry]=OFF[man[id]],RX=mx(rx*sg),RY=my(ry),Xx=mx(x),Yy=my(y)-14,a=Math.atan2(RY-Yy,RX-Xx);
   o.push(`<line x1="${Xx}" y1="${Yy}" x2="${RX-Math.cos(a)*16}" y2="${RY-Math.sin(a)*16}" stroke="${col}" stroke-width="2.6" stroke-linecap="round"/><circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3"/>`);}
