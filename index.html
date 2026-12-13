@@ -113,8 +113,8 @@ function render(fk,pk,ck){
 }
 
 // ---------- PASS VIEW (coverage layer, compact field) ----------
-const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],robber:[10,6],flat:[9,7],curl:[7.5,7],hook:[8,7]};
-const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',robber:'ROBBER',flat:'FLAT',curl:'CURL',hook:'HOOK'};
+const ZS={deep3:[17.6,10],deep2:[26.6,10],deepmid:[12,10],deepss:[53.2,7],robber:[10,6],bloption:[6.5,4.2],flat:[9,7],curl:[7.5,7],hook:[8,7]};
+const ZL={deep3:'DEEP ⅓',deep2:'DEEP ½',deepmid:'DEEP MIDDLE',deepss:'DEEP · SIDELINE TO SIDELINE',robber:'ROBBER',bloption:'BLOOD OPTION',flat:'FLAT',curl:'CURL',hook:'HOOK'};
 function renderPass(fk,pk,ck,ok){
  const F=PB.fronts[fk],P=PB.pressures[pk],CV=PB.coverages[ck],R=Object.assign({},PB.roster,PB.dbs),warns=[];
  const sg=STR==='L'?1:-1;  // data: x<0 = strong side; screen left when strength L
@@ -145,6 +145,7 @@ function renderPass(fk,pk,ck,ok){
   const d1=MR.deep.find(avail); if(d1){used.add(d1);zone[d1]=['deepss',0,16];}
   const sp=MR.spy.find(avail); if(sp){used.add(sp);man[sp]='qb';}
   for(const id of MR.robber.filter(avail)){used.add(id);zone[id]=['robber',0,9];}
+  if(avail('bl')){used.add('bl');zone['bl']=['bloption',P_.bl[0]*sg,5.6];}
   covName=d1?'1':'0'; if(ck==='1'&&!d1)warns.push('Only 5 remain in coverage → this is Cover 0'); if(ck==='0'&&d1)warns.push(`${remain} remain – Cover 0 needs 6 rushers; the extra plays deep (Cover 1)`);
  } else {
  if(ok!=='2x2')warns.push(`${CV.name} is only drawn for 2x2 so far`);

@@ -46,14 +46,15 @@ window.PB = {
   order:["1S","1W","3S","TE","2S","2W","RB"],
   pref:{ "1S":["fc","sn","s"], "1W":["bc","ws","bl"], "3S":["sn","s"], "TE":["sn","sm","s"], "2S":["sn","s"], "2S3":["s","sn"],
          "2W":["ws","s","bl"], "RB":["w","sm","bl","sn"] },
-  deep:["ws","s"], spy:["sm","w","bl","sn"], robber:["sm","w","bl","sn","s","ws"]
+  deep:["ws","s"], spy:["sm","w","sn"], robber:["sm","w","sn","s","ws"]  // Bl never robbers: as extra he has the Blood option (blitz / support his side / freelance)
  },
  coverages: {
   none:  { name:"— none (run fits) —" },
   "1":   { name:"1", family:"man", group:"Man", notion:"https://app.notion.com/p/43444ee9fcb38126a1a9e25309ab8c59",
            notes:["Man coverage, works with any stunt / blitz","5 eligibles in man; 1st extra = deep support (sideline to sideline), 2nd extra = QB spy, more = Robber",
                   "Sn is the primary pass adjuster (#2 strong, #3 in trips); Bl secondary – a safety takes weak #2 if available",
-                  "Free safety: usually wS · Replacement: rule of least resistance, LBs stay in the box"] },
+                  "Free safety: usually wS · Replacement: rule of least resistance, LBs stay in the box",
+                  "Blood option (Bl as extra): blitz, support on his side or freelance – Bl never plays Robber"] },
   "0":   { name:"0", family:"man", group:"Man", notion:"https://app.notion.com/p/43444ee9fcb381999341e0649e7e1000",
            notes:["Man coverage, only the 5 skill players are covered – no deep help","Mandatory when only 5 defenders remain (6 rushers)"] },
   "3m":  { name:"3 (Match)", group:"Match", notion:"https://app.notion.com/p/43444ee9fcb381baa433cc9428ba2e50", rush:["e","mt","t"], man:{},
