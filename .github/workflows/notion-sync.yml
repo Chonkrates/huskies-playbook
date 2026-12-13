@@ -1,0 +1,20 @@
+name: Notion sync
+# Redraws every call from data.js and updates the diagrams on the Notion call cards.
+on:
+  push:
+    branches: [main]
+    paths: ['data.js', 'engine.js', 'scripts/**']
+  workflow_dispatch: {}
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Sync diagrams to Notion
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          if [ -z "$NOTION_TOKEN" ]; then echo "NOTION_TOKEN secret is not set – skipping"; exit 0; fi
+          node scripts/notion-sync.mjs

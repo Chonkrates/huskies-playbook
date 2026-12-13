@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Huskies Defence – Call matrix</title>
+<meta name="claude:search" content="Compatibility matrix for an American football defence playbook: every stunt or blitz against every coverage, marked allowed, warning or not allowed by the playbook rules, with a link to each play.">
+<style>
+:root{color-scheme:light dark;--g:#8C9198}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:15px/1.45 Inter,"Segoe UI",system-ui,sans-serif;color:var(--g);background:transparent}
+.wrap{max-width:980px;margin:0 auto;padding:12px}
+h1{font-size:22px;margin:4px 0 2px;color:inherit}
+p{margin:4px 0 10px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+label{display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+select{font:600 15px/1.2 inherit;padding:10px 8px;border-radius:10px;border:1px solid rgba(140,140,140,.55);background:rgba(140,140,140,.10);color:inherit;min-height:44px}
+.scroll{overflow-x:auto;border:1px solid rgba(140,140,140,.35);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid rgba(140,140,140,.25);text-align:center;white-space:nowrap}
+th{font-size:12px;letter-spacing:.04em}
+th:first-child,td:first-child{text-align:left}
+td a{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:44px;min-height:36px;border-radius:8px;text-decoration:none;font-weight:800;color:inherit}
+.ok{background:rgba(34,197,94,.16);color:#16A34A}
+.warn{background:rgba(245,158,11,.18);color:#C27C00}
+.no{background:rgba(229,72,77,.15);color:#D93A40}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:10px 0}
+.key span{display:inline-flex;gap:6px;align-items:center}
+.key i{display:inline-block;width:14px;height:14px;border-radius:4px}
+small{font-size:12px}
+a.back{color:inherit}
+</style></head><body><div class="wrap">
+<h1>Call matrix</h1>
+<p>Every stunt / blitz against every coverage, checked with the playbook rules. Tap a cell to open the play in the Play Maker; hover or long-press for the reasons. <a class="back" href="./">← Play Maker</a></p>
+<div class="pick">
+ <label>Front / Tag<select id="f"></select></label>
+ <label>Formation<select id="o"></select></label>
+ <label>Strength<select id="s"><option value="L">Left</option><option value="R">Right</option></select></label>
+</div>
+<div class="key"><span><i class="ok"></i>Allowed</span><span><i class="warn"></i>Works with warnings</span><span><i class="no"></i>Not allowed (rush count / rule broken)</span><small>Number = rushers</small></div>
+<div class="scroll"><table id="m"></table></div>
+</div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const fill=(el,o)=>el.innerHTML=Object.entries(o).map(([k,v])=>`<option value="${k}">${v.name}</option>`).join('');
+fill($('f'),PB.fronts); fill($('o'),PB.formations);
+const HARD=/only works with|is for exactly|allows max|needs 6|needs both safeties|Only 5 remain|uncovered|lane .* is open|deep ⅓ open|No deep safety/;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function draw(){
+ STR=$('s').value; const f=$('f').value,o=$('o').value;
+ const covs=Object.keys(PB.coverages).filter(k=>k!=='none'), prs=Object.keys(PB.pressures);
+ let t=`<thead><tr><th>Stunt / Blitz</th>${covs.map(c=>`<th>${esc(PB.coverages[c].name)}</th>`).join('')}</tr></thead><tbody>`;
+ for(const p of prs){
+  t+=`<tr><td>${esc(PB.pressures[p].name)}${PB.pressures[p].type?` <small>${esc(PB.pressures[p].type)}</small>`:''}</td>`;
+  for(const c of covs){
+   let r; try{ r=renderPass(f,p,c,o); }catch(e){ r={warns:['error: '+e.message],svg:''}; }
+   const n=r.rushN||'';
+   const cls=!r.warns.length?'ok':(r.warns.some(w=>HARD.test(w))?'no':'warn');
+   const sym=cls==='ok'?'✓':cls==='warn'?'!':'✕';
+   const q=new URLSearchParams({f,p,c,o,s:STR}).toString();
+   const why=r.warns.length?r.warns.join(' · '):'No conflicts';
+   t+=`<td><a class="${cls}" href="./?${q}" title="${esc(why)}" aria-label="${esc(PB.pressures[p].name+' with '+PB.coverages[c].name+': '+why)}">${sym}${n?` <small>${n}</small>`:''}</a></td>`;
+  }
+  t+='</tr>';
+ }
+ $('m').innerHTML=t+'</tbody>';
+}
+for(const k of ['f','o','s'])$(k).addEventListener('change',draw);
+draw();
+}
+</script></body></html>
