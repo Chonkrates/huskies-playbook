@@ -34,11 +34,28 @@ window.PB = {
  dbs: { fc:["FC","Field Corner","db"], bc:["BC","Boundary Corner","db"], s:["$","$ting","db"], ws:["wS","Weak Safety","db"] },
  dbAlign: { fc:[-16.5,4.3], bc:[16.3,4.3], s:[-10.5,7.6], ws:[9.8,7.6] },
  offense: { r1s:[-17.2,-0.8,"#1"], r2s:[-11.4,-1.9,"#2"], r2w:[10.7,-1.9,"#2"], r1w:[16.9,-0.8,"#1"], qb:[0,-5,"QB"], rb:[1.6,-5,"RB"] },
+ // Formations: eligible keys = 1S 2S 3S 1W 2W TE RB (x<0 = strong side). QB always at [0,-5].
+ formations: {
+  "2x2":  { name:"2x2", el:{ "1S":[-17.2,-0.8,"#1"], "2S":[-11.4,-1.9,"#2"], "2W":[10.7,-1.9,"#2"], "1W":[16.9,-0.8,"#1"], RB:[1.6,-5,"RB"] } },
+  "3x1":  { name:"3x1", el:{ "1S":[-18.2,-0.8,"#1"], "2S":[-13,-1.9,"#2"], "3S":[-8.2,-1.9,"#3"], "1W":[16.9,-0.8,"#1"], RB:[1.6,-5,"RB"] } },
+  "te":   { name:"2x1 + TE", te:true, el:{ "1S":[-17.2,-0.8,"#1"], TE:[-6.3,-0.8,"TE"], "2W":[10.7,-1.9,"#2"], "1W":[16.9,-0.8,"#1"], RB:[1.6,-5,"RB"] } },
+  "empty":{ name:"Empty 3x2", el:{ "1S":[-18.2,-0.8,"#1"], "2S":[-13,-1.9,"#2"], "3S":[-8.2,-1.9,"#3"], "2W":[10.7,-1.9,"#2"], "1W":[16.9,-0.8,"#1"] } }
+ },
+ // Man family (0 / 1): preference lists, rule of least resistance; LBs stay in the box (RB / spy only).
+ manRules: {
+  order:["1S","1W","3S","TE","2S","2W","RB"],
+  pref:{ "1S":["fc","sn","s"], "1W":["bc","ws","bl"], "3S":["sn","s"], "TE":["sn","sm","s"], "2S":["sn","s"], "2S3":["s","sn"],
+         "2W":["ws","s","bl"], "RB":["w","sm","bl","sn"] },
+  deep:["ws","s"], spy:["sm","w","bl","sn"], robber:["sm","w","bl","sn","s","ws"]
+ },
  coverages: {
   none:  { name:"— none (run fits) —" },
-  "1":   { name:"1", group:"Man", draft:true, notion:"https://app.notion.com/p/43444ee9fcb38126a1a9e25309ab8c59", rush:["e","mt","t","sn","bl"],
-           man:{ fc:"r1s", bc:"r1w", s:"r2s", w:"r2w", sm:"rb" }, zone:{ ws:["deepmid",0,17] },
-           notes:["Man coverage: 1 “extra” guy in coverage","5 defenders can be involved in the blitz scheme; with blitz peel / spy up to 6 rushers","DRAFT: assignments not in the scan – to be confirmed"] },
+  "1":   { name:"1", family:"man", group:"Man", notion:"https://app.notion.com/p/43444ee9fcb38126a1a9e25309ab8c59",
+           notes:["Man coverage, works with any stunt / blitz","5 eligibles in man; 1st extra = deep support (sideline to sideline), 2nd extra = QB spy, more = Robber",
+                  "Sn is the primary pass adjuster (#2 strong, #3 in trips); Bl secondary – a safety takes weak #2 if available",
+                  "Free safety: usually wS · Replacement: rule of least resistance, LBs stay in the box"] },
+  "0":   { name:"0", family:"man", group:"Man", notion:"https://app.notion.com/p/43444ee9fcb381999341e0649e7e1000",
+           notes:["Man coverage, only the 5 skill players are covered – no deep help","Mandatory when only 5 defenders remain (6 rushers)"] },
   "3m":  { name:"3 (Match)", group:"Match", notion:"https://app.notion.com/p/43444ee9fcb381baa433cc9428ba2e50", rush:["e","mt","t"], man:{},
            zone:{ fc:["deep3",-17.7,17], s:["deepmid",0,17], bc:["deep3",17.7,17], sn:["flat",-17.8,8.5], sm:["curl",-9.3,9], w:["hook",0,9], ws:["curl",8.6,9], bl:["flat",17.8,8.5] },
            notes:["3 deep zones + 4–5 underneath zones","CBs read #1 to #2, strong side CB sinks to deep ⅓","Apex reads #2 to #1, flats defender","Safeties: deep middle or outside underneath","3-man stunt / blitz: 5 underneath · 4-man: 4 underneath"] },
