@@ -1,20 +1,38 @@
 name: Notion sync
-# Redraws every call from data.js and updates the diagrams on the Notion call cards.
+# 1. Applies the text edits waiting in text-queue/ and clears them.  2. Redraws every call and updates the diagrams on the call cards.
 on:
   push:
     branches: [main]
-    paths: ['data.js', 'engine.js', 'scripts/**']
+    paths: ['data.js', 'engine.js', 'scripts/**', 'text-queue/*.json']
   workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: notion-sync }
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Sync diagrams to Notion
+      - name: Apply text edits to Notion
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
         run: |
-          if [ -z "$NOTION_TOKEN" ]; then echo "NOTION_TOKEN secret is not set – skipping"; exit 0; fi
+          if [ -z "$NOTION_TOKEN" ]; then echo "::warning::NOTION_TOKEN secret is not set – skipping"; exit 0; fi
+          node scripts/notion-text.mjs
+      - name: Clear applied text edits
+        if: ${{ !cancelled() }}
+        run: |
+          git add -A text-queue
+          git diff --cached --quiet && exit 0
+          git config user.name "huskies-playbook bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Text edits published to Notion"
+          git pull --rebase origin main && git push
+      - name: Sync diagrams to Notion
+        if: ${{ !cancelled() }}
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          if [ -z "$NOTION_TOKEN" ]; then echo "::warning::NOTION_TOKEN secret is not set – skipping"; exit 0; fi
           node scripts/notion-sync.mjs

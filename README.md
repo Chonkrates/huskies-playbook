@@ -15,11 +15,19 @@ Live: https://chonkrates.github.io/huskies-playbook/  ·  Link a combination wit
 - `scripts/notion-sync.mjs` + `.github/workflows/notion-sync.yml` – redraw every call and update its Notion call card
 
 ## Notion sync – one-time setup
-1. notion.so/my-integrations → *New integration* (internal, workspace of the playbook) → copy the **Internal Integration Secret**.
-2. In Notion, open *Huskies Defense – 8-3 Psycho Attack* → `•••` → *Connections* → add the integration (gives it access to all call cards below).
-3. GitHub → this repo → *Settings → Secrets and variables → Actions → New repository secret*: name `NOTION_TOKEN`, value = the secret.
-4. *Actions → Notion sync → Run workflow* once. After that it runs by itself on every change to `data.js` or `engine.js`.
+1. notion.so/developers/tokens → *New token* (personal access token: edits are credited to the person who creates it) → allow reading, creating and updating content → copy it. It expires after 1 year at the latest.
+2. GitHub → this repo → *Settings → Secrets and variables → Actions → New repository secret*: name `NOTION_TOKEN`, value = the token.
+3. *Actions → Notion sync → Run workflow* once. After that it runs by itself on every change to `data.js`, `engine.js` or `text-queue/`.
 
+To show a bot name instead, use the secret of an internal integration and add it to the playbook home page under `•••` → *Connections*.
+
+## Text edits
+Add a file to `text-queue/`, e.g. `king-notes.json`:
+`{"page":"<Notion page link>","edits":[{"find":"exact text, once on the page","replace":"new text"}]}`
+`scripts/notion-text.mjs` applies each file completely or not at all, then the file is removed. A file that fails stays in the queue and the run turns red. The queue is public, like the rest of this repo.
+It edits text on existing pages; new pages and database properties are not covered.
+
+## Diagrams
 What it does per call card: replaces the Play Maker diagrams (and a single old scan); pages with several scan slides keep them as reference.
 Unchanged calls are skipped (a short hash in the image caption). Test locally without Notion: `DRY_RUN=1 node scripts/notion-sync.mjs` → `sync-out/`.
 
