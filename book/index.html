@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Huskies Defence – Playbook</title>
+<link rel="manifest" href="../manifest.webmanifest"><link rel="apple-touch-icon" href="../icons/icon-180.png"><link rel="icon" href="../icons/icon-192.png">
+<meta name="theme-color" content="#17181B">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17181B);--ink:light-dark(#26272B,#ECEDEF);--mute:light-dark(#676C74,#A0A5AD);--line:light-dark(#D9DBDF,#3A3C42);--soft:light-dark(#F2F3F4,#222429);--red:light-dark(#C9343A,#FF7378)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;background:#17181B;color:#fff;padding:8px 12px}
+header>div,main{max-width:760px;margin:auto}
+header>div{display:flex;gap:8px;align-items:center}
+header a,header button{color:#fff;background:#303238;border:0;border-radius:10px;min-height:44px;padding:0 14px;font-size:14px;font-weight:700;line-height:44px;font-family:inherit;text-decoration:none;cursor:pointer;white-space:nowrap}
+header input{flex:1;height:44px;border:0;border-radius:10px;padding:0 12px;font-size:16px;font-family:inherit;background:#fff;color:#26272B}
+main{padding:14px 12px 60px}
+#off{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;background:var(--soft);border-radius:12px;padding:10px 12px;margin-bottom:14px;font-size:14px}
+#off span{flex:1 1 200px}#off button{min-height:44px;border:0;border-radius:10px;background:#C9343A;color:#fff;font-size:14px;font-weight:700;font-family:inherit;padding:0 16px;cursor:pointer}
+#off progress{width:100%;accent-color:#C9343A}
+h1{font-size:28px;line-height:1.15;margin:6px 0 10px}h2{font-size:23px;line-height:1.2;margin:28px 0 8px}h3{font-size:20px;margin:24px 0 8px}h4{font-size:17px;margin:18px 0 6px}
+p{margin:8px 0}a{color:var(--red)}hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+summary{cursor:pointer;padding:6px 0}summary>*{display:inline}
+figure{margin:14px 0}figure img{display:block;width:100%;height:auto;border-radius:8px}figcaption{font-size:14px;color:var(--mute);margin-top:4px}
+aside{display:flex;gap:10px;border-radius:10px;padding:10px 12px;margin:12px 0;background:var(--soft)}aside p:first-child{margin-top:0}aside>div{flex:1}
+.tb{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}th{background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 18px}
+.pg,.row{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 2px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:650}
+.row small,.tags{font-weight:500;color:var(--mute);font-size:14px}.row small{margin-left:auto;text-align:right}
+.watch{display:inline-block;background:#C9343A;color:#fff;border-radius:10px;padding:11px 16px;font-weight:700;text-decoration:none;margin:6px 0}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}label{font-size:13px;color:var(--mute)}select{width:100%;min-height:44px;font-size:16px;font-weight:600;font-family:inherit;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:inherit;padding:0 8px}
+.c-gray{color:var(--mute)}.c-red{color:var(--red)}.c-blue{color:light-dark(#1E63B5,#7DB4F5)}.c-green{color:light-dark(#27734A,#6FCB98)}.c-orange,.c-brown,.c-yellow{color:light-dark(#9A5B0B,#F0B45E)}.c-purple,.c-pink{color:light-dark(#7B3FA0,#CFA0EC)}
+.c-red_background{background:light-dark(#FBE7E8,#46262A)}.c-yellow_background{background:light-dark(#FCF3D7,#423920)}.c-blue_background{background:light-dark(#E5F0FB,#20344A)}.c-green_background{background:light-dark(#E5F4EB,#21402F)}.c-orange_background,.c-brown_background{background:light-dark(#FBEBDD,#46331F)}.c-purple_background,.c-pink_background{background:light-dark(#F2E9F8,#3A2A46)}
+:focus-visible{outline:3px solid #0EA5E9;outline-offset:2px}
+</style></head><body>
+<header><div><button id="back" aria-label="Back">←</button><a href="#home">Home</a><input id="q" type="search" placeholder="Search calls and pages" aria-label="Search calls and pages"></div></header>
+<main><div id="off" hidden><span id="msg" role="status"></span><button id="save">Save offline</button></div><article id="a">Loading…</article></main>
+<script src="../data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let B; const F={}, rowOf={}, text={}, plays={};
+const store=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v);}catch{}};
+// calls the Play Maker can draw: Notion page id -> link that starts the animation
+for(const [g,k] of [['fronts','f'],['pressures','p'],['coverages','c']])for(const n in PB[g]){const c=PB[g][n],m=(c.notion||'').match(/([0-9a-f]{32})$/);if(!m)continue;
+  const e=(c.examples||[])[0]||[],q=k==='f'?{f:n,c:'none'}:k==='p'?{f:e[0]||'base',p:n,c:'none',s:e[1]||'L'}:{f:e[0]||'base',p:e[1]||'none',c:n,o:e[2]||'2x2',s:e[3]||'L'}; plays[m[1]]='../?'+new URLSearchParams({...q,play:1});}
+const link=id=>`#${id}`, row=r=>`<a class="row" href="${link(r.id)}">${esc(r.props.Call||B.pages[r.id]?.title)}<small>${esc([r.props.Type,r.props.Install&&'Install '+r.props.Install].filter(Boolean).join(' · '))}</small></a>`;
+function fix(){ // links between pages stay inside the offline copy
+  $('a').querySelectorAll('[data-db],[data-page]').forEach(a=>{const id=a.dataset.db||a.dataset.page;if(a.dataset.db||B.pages[id]||B.dbs[id])a.href=link(id);
+    if(a.classList.contains('pg')&&B.pages[id])a.textContent=[B.pages[id].icon,B.pages[id].title].filter(Boolean).join(' ');});
+}
+function db(id){const d=B.dbs[id],f=F[id]||(F[id]={}),opt=(k)=>[...new Set(d.rows.map(r=>r.props[k]).filter(Boolean))],list=d.rows.filter(r=>['Type','Install'].every(k=>!f[k]||r.props[k]===f[k]));
+  const R=['I','II','III','IV','V','VI','VII','VIII','IX','X'];
+  $('a').innerHTML=`<h1>${esc(d.title)}</h1><div class="pick">${['Type','Install'].map(k=>`<label>${k}<select data-k="${k}"><option value="">All</option>${(k==='Install'?opt(k).sort((a,b)=>R.indexOf(a)-R.indexOf(b)):opt(k)).map(v=>`<option${f[k]===v?' selected':''}>${esc(v)}</option>`).join('')}</select></label>`).join('')}</div><p class="tags">${list.length} calls</p>${list.map(row).join('')}`;
+  $('a').querySelectorAll('select').forEach(s=>s.onchange=()=>{f[s.dataset.k]=s.value;db(id);});}
+function show(top=true){
+  if(!B)return; const h=location.hash.slice(1),id=!h||h==='home'?B.home:h,s=$('q').value.trim().toLowerCase();
+  if(s){const w=s.split(/\s+/),hit=Object.keys(B.pages).filter(i=>w.every(x=>text[i].includes(x))).sort((a,b)=>B.pages[b].title.toLowerCase().includes(s)-B.pages[a].title.toLowerCase().includes(s)||(rowOf[a]?.props.Order??0)-(rowOf[b]?.props.Order??0));
+    $('a').innerHTML=`<p class="tags">${hit.length} found</p>`+hit.map(i=>row(rowOf[i]||{id:i,props:{}})).join('');return;}
+  if(B.dbs[id])db(id);
+  else{const p=B.pages[id]; if(!p){$('a').innerHTML='<h1>Page not found</h1><p>It may have been removed. <a href="#home">Go to the playbook home</a></p>';return;}
+    const r=rowOf[id]?.props;
+    $('a').innerHTML=`<h1>${esc([p.icon,p.title].filter(Boolean).join(' '))}</h1>${r?`<p class="tags">${esc([r.Type,r.Group,r.Install&&'Install '+r.Install,r.Rushers&&r.Rushers+' rushers',r.Pages].filter(Boolean).join(' · '))}</p>`:''}${plays[id]?`<a class="watch" href="${esc(plays[id])}">Watch it move</a>`:''}${p.html}`;fix();}
+  document.title=(B.pages[id]||B.dbs[id]).title+' – Huskies Defence'; if(top)scrollTo(0,0);
+}
+const mb=n=>(n/1e6).toFixed(n<1e7?1:0)+' MB', url=n=>new URL('img/'+n,location.href.split('#')[0]).href;
+async function missing(){const c=await caches.open('huskies-img'),have=new Set((await c.keys()).map(r=>r.url));return {c,have,todo:B.files.filter(f=>!have.has(url(f[0])))};}
+async function status(){
+  if(!('caches' in self)||!B.files)return; const {todo}=await missing(),n=todo.reduce((a,f)=>a+f[1],0); $('off').hidden=false; $('save').hidden=!todo.length;
+  const day=new Date(B.updated).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+  $('msg').textContent=todo.length?`Images are not saved on this phone yet (${mb(n)}).`:`Saved offline. Playbook from ${day}.`;
+  if(todo.length&&store('huskies-offline')&&navigator.onLine)save();   // saved once: later changes load by themselves
+}
+let busy=false;
+async function save(){
+  if(busy)return; busy=true; $('save').hidden=true; store('huskies-offline','1'); try{navigator.storage?.persist?.();}catch{}
+  const {c,have,todo}=await missing(),all=todo.reduce((a,f)=>a+f[1],0);let done=0,bad=0;const q=[...todo];
+  $('msg').innerHTML='<span id="pt"></span><progress max="1" value="0" aria-label="Saving"></progress>';
+  const show=()=>{$('pt').textContent=`Saving ${mb(done)} of ${mb(all)}`;$('msg').querySelector('progress').value=all?done/all:1;}; show();
+  await Promise.all([1,2,3,4].map(async()=>{for(let f;f=q.shift();){try{const r=await fetch('img/'+f[0]);if(!r.ok)throw 0;await c.put(url(f[0]),r);done+=f[1];}catch{bad++;}show();}}));
+  const keep=new Set(B.files.map(f=>url(f[0]))); if(!bad)for(const u of have)if(!keep.has(u))await c.delete(u);
+  busy=false; if(bad){$('msg').textContent=`${bad} images could not be saved. Check the connection and try again.`;$('save').hidden=false;}else status();
+}
+$('save').onclick=save; $('q').oninput=()=>show(); $('back').onclick=()=>{if($('q').value){$('q').value='';show();}else if(history.length>1)history.back();else location.hash='home';};
+addEventListener('hashchange',()=>{$('q').value='';show();}); $('a').addEventListener('click',e=>{if(e.target.closest('a[href^="#"]')&&$('q').value&&e.target.closest('a').hash===location.hash){$('q').value='';show();}});
+addEventListener('online',()=>B&&status());
+(async()=>{
+  if('serviceWorker' in navigator&&(location.hostname.endsWith('github.io')||location.hostname==='localhost'))navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(()=>{});
+  try{const r=await fetch('pages.json');if(!r.ok)throw 0;B=await r.json();}
+  catch{$('a').innerHTML='<h1>Playbook not available yet</h1><p>The pages have not been copied from Notion, or this phone has no signal and has not saved them. Open this page once with a connection.</p><p><a href="../">Open the Play Maker</a></p>';return;}
+  for(const d in B.dbs)for(const r of B.dbs[d].rows)rowOf[r.id]=r;
+  for(const i in B.pages)text[i]=(B.pages[i].title+' '+Object.values(rowOf[i]?.props||{}).join(' ')+' '+B.pages[i].html.replace(/<[^>]+>/g,' ')).toLowerCase();
+  show(); status();
+})();
+}
+</script></body></html>

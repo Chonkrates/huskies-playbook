@@ -22,3 +22,13 @@ Live: https://chonkrates.github.io/huskies-playbook/  ·  Link a combination wit
 
 What it does per call card: replaces the Play Maker diagrams (and a single old scan); pages with several scan slides keep them as reference.
 Unchanged calls are skipped (a short hash in the image caption). Test locally without Notion: `DRY_RUN=1 node scripts/notion-sync.mjs` → `sync-out/`.
+
+## Animation
+`engine.js` returns `anim` (start, path and step per player) next to the unchanged SVG; `anim.js` plays it. Step lengths: `DUR` at the top of `anim.js`.
+Man defenders and lane corners lock on instead of moving, because the receivers run no routes. Autoplay link: add `&play=1`.
+
+## Offline playbook (`book/`)
+- `scripts/notion-export.mjs` + `.github/workflows/offline-book.yml` – every hour: copy the Notion pages, call cards and images to `book/` (uses the same `NOTION_TOKEN`; commits only on changes). Run once by hand: *Actions → Offline playbook → Run workflow*.
+- `book/index.html` – reader with search and filters; "Save offline" stores all images on the phone, later changes load by themselves.
+- `sw.js` – service worker: always the latest version with signal, the saved copy without. If you add a program file, add it to `NEED`.
+- GitHub pauses scheduled workflows after 60 days without repository activity – re-enable it under *Actions*.

@@ -1,7 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Huskies Defence – Play Maker</title>
-<meta name="claude:search" content="Interactive play maker for an American football defence playbook. Pick a front or tag, a stunt or blitz, a coverage and the strength side, and a play diagram is drawn with colour-coded defenders, rush paths and run fits. Works as a playbook viewer, play designer or call sheet helper.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-180.png"><link rel="icon" href="icons/icon-192.png">
+<meta name="claude:search" content="Interactive play maker for an American football defence playbook. Pick a front or tag, a stunt or blitz, a coverage and the strength side, and a play diagram is drawn with colour-coded defenders, rush paths and run fits. A step timeline plays the movement from pre snap to run fit. Works as a playbook viewer, play designer or call sheet helper.">
 <style>
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root{color-scheme:light dark;--ink:#26272B;--g:#8C9198}
@@ -22,6 +23,17 @@ svg{width:100%;height:auto;display:block}
 .hint{font-size:12px;margin:4px 0 0}
 #out [data-p]{cursor:pointer}
 .warn{font-size:13px;font-weight:600;padding:8px 10px;border-radius:8px;background:rgba(245,158,11,.15);color:#B26A00;display:none}
+.tl{display:none;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;margin:8px 0}
+.tl button{font-size:14px;font-weight:700;font-family:inherit;min-width:44px;min-height:44px;border-radius:10px;border:1px solid rgba(140,140,140,.55);background:rgba(140,140,140,.10);color:inherit;cursor:pointer;touch-action:manipulation}
+.tl button svg{width:18px;height:18px;margin:auto;fill:currentColor}
+.tl .b{display:flex;gap:6px}
+.tl #play{background:#E5484D;border-color:#E5484D;color:#fff;min-width:56px}
+.tl .trk{display:grid;gap:0}
+.tl input{width:100%;height:32px;margin:0;accent-color:#E5484D}
+.tl .ph{grid-column:1/-1;display:flex;gap:6px}
+.tl .ph button{flex:1 1 0;min-width:0;padding:0 4px;font-size:13px}
+.tl .ph button.on{background:#26272B;border-color:#8C9198;color:#fff}
+.tl p{grid-column:1/-1;margin:0;font-size:14px;font-weight:600;min-height:2.8em;line-height:1.4}
 @media (max-width:700px){.pick{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body><div class="wrap">
 <div class="pick">
@@ -32,23 +44,32 @@ svg{width:100%;height:auto;display:block}
  <label>Strength<select id="s"><option value="L">Left</option><option value="R">Right</option></select></label>
 </div>
 <div id="call"></div>
-<p style="margin:0 0 6px;font-size:13px"><a href="matrix.html" style="color:inherit">Call matrix – which stunts / blitzes go with which coverage →</a></p>
+<p style="margin:0 0 6px;font-size:13px"><a href="book/" style="color:inherit">Playbook pages (offline)</a> · <a href="matrix.html" style="color:inherit">Call matrix – which stunts / blitzes go with which coverage →</a></p>
 <div id="warn" class="warn"></div>
 <div id="out"></div>
+<div class="tl" id="tl">
+ <div class="b"><button id="prev" aria-label="Previous step"><svg viewBox="0 0 18 18"><path d="M3 2h2.5v14H3zM16 2v14L6.5 9z"/></svg></button><button id="play" aria-label="Play"></button><button id="next" aria-label="Next step"><svg viewBox="0 0 18 18"><path d="M12.500 2H15v14h-2.500zM2 2v14l9.500-7z"/></svg></button></div>
+ <div class="trk"><input id="time" type="range" min="0" max="1000" value="0" aria-label="Timeline"></div>
+ <button id="speed" aria-label="Speed">1×</button>
+ <div class="ph" id="phases"></div>
+ <p id="cap" aria-live="polite"></p>
+</div>
 <div id="job" class="job"></div>
 <div class="notes" id="notes"></div>
 </div>
 <script src="data.js"></script>
 <script src="engine.js"></script>
+<script src="anim.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 function fill(sel,obj){sel.innerHTML=Object.entries(obj).map(([k,v])=>`<option value="${k}">${v.name}</option>`).join('');}
 fill($('f'),PB.fronts);fill($('p'),PB.pressures);fill($('c'),PB.coverages);fill($('o'),PB.formations);
+$('c').value='none';
 const q=new URLSearchParams(location.search);
 for(const k of ['f','p','c','o','s'])if(q.get(k)&&[...$(k).options].some(o=>o.value===q.get(k)))$(k).value=q.get(k);
 function update(){
  STR=$('s').value; const f=$('f').value,p=$('p').value,c=$('c').value; const r=(c!=='none')?renderPass(f,p,c,$('o').value):render(f,p,c);
- $('out').innerHTML=r.svg; LAST=r; applySel();
+ $('out').innerHTML=r.svg; LAST=r; applySel(); Anim.load($('out').querySelector('svg'),r.anim,[f,p,c,$('o').value,STR].join('|'));
  $('warn').style.display=r.warns.length?'block':'none'; $('warn').textContent=r.warns.join(' · ');
  const F=PB.fronts[f],P=PB.pressures[p];
  const CV=PB.coverages[c];
@@ -58,7 +79,7 @@ function update(){
  if(c!=='none'&&CV.notes)n+=`<div><h3>${CV.name} · Coverage</h3><ul>${CV.notes.map(x=>`<li>${x}</li>`).join('')}</ul><a href="${CV.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  if(F.notion)n+=`<div><h3>${F.name} · ${F.type}</h3><a href="${F.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  $('notes').innerHTML=n;
- const qp={f,p,c,o:$('o').value,s:STR}; if(SEL)qp.me=SEL; history.replaceState(null,'','?'+new URLSearchParams(qp).toString());
+ const qp={f,p,c,o:$('o').value,s:STR}; if(SEL)qp.me=SEL; try{history.replaceState(null,'','?'+new URLSearchParams(qp).toString());}catch{}
 }
 
 let SEL=null,LAST=null; const qme=new URLSearchParams(location.search).get('me'); if(qme)SEL=qme;
@@ -74,4 +95,6 @@ function applySel(){
 $('out').addEventListener('click',e=>{const t=e.target.closest('[data-p]'); const id=t?t.dataset.p:null; SEL=(id&&id!==SEL)?id:null; update();});
 for(const k of ['f','p','c','o','s'])$(k).addEventListener('change',update);
 update();
+if(q.get('play'))Anim.play();
+if('serviceWorker' in navigator&&location.hostname.endsWith('github.io')||location.hostname==='localhost')navigator.serviceWorker?.register('sw.js').catch(()=>{});
 </script></body></html>

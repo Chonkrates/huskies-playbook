@@ -1,0 +1,28 @@
+name: Offline playbook
+# Copies the Notion pages to book/ so players can read them without signal. Runs every hour; commits only when something changed.
+on:
+  schedule: [{ cron: '17 * * * *' }]
+  workflow_dispatch: {}
+  workflow_run: { workflows: ['Notion sync'], types: [completed] }
+permissions: { contents: write }
+concurrency: { group: offline-book }
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Export Notion pages
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          if [ -z "$NOTION_TOKEN" ]; then echo "::warning::NOTION_TOKEN secret is not set – skipping"; exit 0; fi
+          node scripts/notion-export.mjs
+          git add -A book
+          git diff --cached --quiet && { echo "nothing changed"; exit 0; }
+          git config user.name "huskies-playbook bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Offline playbook: update from Notion"
+          git pull --rebase origin main && git push
