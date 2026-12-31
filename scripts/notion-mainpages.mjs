@@ -2,8 +2,9 @@
 // Each sub-page shows the same as the call card: diagrams + the card's text (the card is the source; old scans stay on the card only).
 // Safety: only blocks/pages created by this integration are ever replaced or removed; anything a person wrote or edited stays.
 export const MAIN={front:'43444ee9fcb381c1938bda43716d99f5',pressure:'43444ee9fcb3811482effbfa32b8b1c1',coverage:'43444ee9fcb381669099df002df540c9'};
+import { native, NATIVE, TYPE } from './notion-icons.mjs';
 const MERGE={coverage:[{title:'Cover 1/0',keys:['1','0']}]};   // several cards on one page
-const HEAD='Calls', ICON={front:'🧱',pressure:'⚡',coverage:'🛡️'};
+const HEAD='Calls';
 const TEXT=new Set(['paragraph','heading_1','heading_2','heading_3','bulleted_list_item','numbered_list_item','quote','callout','divider','table','table_row','toggle']);
 export async function syncMainPages({E,api,upload,hash,pageId,log,DRY,diagramsFor,allCalls}){
   const all=allCalls(E.PB), specs=[]; let made=0,upd=0,same=0,gone=0,failed=0;
@@ -42,6 +43,8 @@ export async function syncMainPages({E,api,upload,hash,pageId,log,DRY,diagramsFo
     const pages={}; for(const b of kids)if(b.type==='child_page')pages[b.child_page.title]=b;
     const S=specs.filter(s=>s.kind===kind);
     for(const s of S){try{
+      const setIcon=async id=>{const ic=(await api('GET',`/pages/${id}`)).icon; if(!ic||(ic.type==='emoji'&&NATIVE[ic.emoji]))await api('PATCH',`/pages/${id}`,{icon:native(TYPE[s.parts[0].call.type]||'shield')},'2026-03-11');};
+      if(pages[s.title])await setIcon(pages[s.title].id);
       const parts=[]; for(const p of s.parts)parts.push({...p,imgs:diagramsFor(E,kind,p.key),text:await copy(pageId(p.call.notion))});
       const tag=hash(JSON.stringify(parts.map(p=>[p.head,p.imgs.map(i=>[i.svg,i.caption]),p.text])));
       let id=pages[s.title]?.id, old=[];
@@ -49,7 +52,7 @@ export async function syncMainPages({E,api,upload,hash,pageId,log,DRY,diagramsFo
       const ch=[]; for(const p of parts){ if(p.head)ch.push({type:'heading_2',heading_2:{rich_text:[T(p.head)]}});
         for(const [i,d] of p.imgs.entries())ch.push({type:'image',image:{type:'file_upload',file_upload:{id:await upload(`${p.key.replace(/\W/g,'')}_${i+1}.svg`,d.svg)},caption:[T(`${d.caption} · Play Maker`),T(` · sync ${tag}`,{annotations:{color:'gray'}})]}});
         ch.push(...p.text);}
-      if(!id){await api('POST','/pages',{parent:{page_id:MAIN[kind]},icon:{type:'emoji',emoji:ICON[kind]},properties:{title:{title:[T(s.title)]}},children:ch});made++;log(`✓ page ${s.title}: created`);}
+      if(!id){const np=await api('POST','/pages',{parent:{page_id:MAIN[kind]},properties:{title:{title:[T(s.title)]}},children:ch});await setIcon(np.id);made++;log(`✓ page ${s.title}: created`);}
       else{await api('PATCH',`/blocks/${id}/children`,{children:ch}); for(const b of old)await api('DELETE',`/blocks/${b.id}`); upd++;log(`✓ page ${s.title}: rebuilt (${ch.length} blocks)`);}
     }catch(e){failed++;log(`✗ page ${s.title}: ${e.message}`);}}
     const want=new Set(S.map(s=>s.title));

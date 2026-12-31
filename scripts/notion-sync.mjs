@@ -2,15 +2,16 @@
 // Env: NOTION_TOKEN (integration secret). DRY_RUN=1 only writes the SVGs to ./sync-out.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 import { loadEngine, diagramsFor, allCalls } from './engine-node.mjs';
+import { syncIcons } from './notion-icons.mjs';
 import { syncMainPages } from './notion-mainpages.mjs';
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
 const E=loadEngine(ROOT); const DRY=!!process.env.DRY_RUN; const TOKEN=process.env.NOTION_TOKEN;
 const API='https://api.notion.com/v1', V='2022-06-28';
 const H=()=>({Authorization:`Bearer ${TOKEN}`,'Notion-Version':V});
-async function api(method,url,body){
+async function api(method,url,body,ver){
   for(let t=0;t<10;t++){
     await new Promise(z=>setTimeout(z,350));  // Notion allows ~3 requests per second
-    const r=await fetch(API+url,{method,headers:{...H(),'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
+    const r=await fetch(API+url,{method,headers:{...H(),...(ver?{'Notion-Version':ver}:{}),'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
     if(r.status===429||r.status>=500){const ra=+r.headers.get('retry-after')||0; await new Promise(z=>setTimeout(z,Math.max(ra*1000,2000*(t+1))));continue;}
     const j=await r.json(); if(!r.ok)throw new Error(`${method} ${url}: ${r.status} ${JSON.stringify(j)}`); return j; }
   throw new Error('rate limited');
@@ -55,4 +56,5 @@ for(const [kind,key,call] of allCalls(E.PB)){
 console.log(`done – updated ${changed}, up to date ${skipped}, failed ${failed}`);
 // sub-page per call under the main pages
 const mr=await syncMainPages({E,api,upload,hash,pageId,DRY,diagramsFor,allCalls,log:m=>(m.startsWith('✗')?console.error:console.log)(m)}); failed+=mr.failed;
+failed+=(await syncIcons({api,DRY,log:m=>console.log(m)})).failed;
 if(failed)process.exit(1);
