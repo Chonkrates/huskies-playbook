@@ -1,6 +1,6 @@
 {
  "home": "43444ee9fcb3811b88f4e406f3951dc2",
- "updated": "2026-12-31T23:28:00.000Z",
+ "updated": "2026-12-31T23:37:00.000Z",
  "pages": {
   "43444ee9fcb38100b33ff4e9ade5b1c3": {
    "title": "Smash",
@@ -77,8 +77,8 @@
   "43444ee9fcb3811397d1cf2cf0facf8f": {
    "title": "22 / 22i / 33",
    "icon": "🏷️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/3a69a782ca924446.svg\" alt=\"Strength left · Play Maker · sync 3a69a782ca.db7eea90f2\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/db7eea90f27ec489.svg\" alt=\"Strength right · Play Maker · sync 3a69a782ca.db7eea90f2\"><figcaption>Strength right · Play Maker</figcaption></figure><ul><li>“22i” (illustrated): move to a 5-2i-2i-5 (Bl) alignment, shortly before the snap (LB gives the call)</li><li>“22” (not illustrated): move to 5-2-2-5</li><li>“33” (not illustrated): move to 5-3-3-5</li></ul>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/3a69a782ca924446.svg\" alt=\"Strength left · Play Maker · sync 3a69a782ca.db7eea90f2\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/db7eea90f27ec489.svg\" alt=\"Strength right · Play Maker · sync 3a69a782ca.db7eea90f2\"><figcaption>Strength right · Play Maker</figcaption></figure><ul><li>“22i” (illustrated): move to a 5-2i-2i-5 (Bl) alignment, shortly before the snap (LB gives the call)</li><li>“22” (not illustrated): move to 5-2-2-5</li><li>“33” (not illustrated): move to 5-3-3-5</li></ul><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb381e991d8c35f339c7b06\">22i · 1</a><a class=\"pg\" data-page=\"44744ee9fcb3819b95cbf1bd0fffdba9\">22i · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb3816cbe00c2f0b6b125b5\">22i · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb381ba916be5629ebdd3cf\">22i · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381c8a073f4fe82446b4b\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ae92c9f223767f04c7\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3812186dccf7ed1cb642e\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38170b5f0e6e6b8ecce80\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381b6837efb1bca3c6401\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381769130d8faad1258f1\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381c3ba83dfff634fd02e\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38166b865cc831c8dd5c9\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381629117dc40b5f6876f\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381cca7f1fa3a07f47d86\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f19996dc8c52b91477\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381af8c44e727c285b3b5\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813d8080edfa487ae4e6\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813497dec8d3a86368dd\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ddac47c9f8b8401c1d\">Open page</a>"
   },
   "43444ee9fcb3811482effbfa32b8b1c1": {
    "title": "Stunts, Dogs & Blitzes – Basics",
@@ -113,8 +113,8 @@
   "43444ee9fcb3811b88f4e406f3951dc2": {
    "title": "Huskies Defense – 8-3 Psycho Attack",
    "icon": "",
-   "edited": "2026-12-31T22:57:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/791e28e50723ac83.png\" alt=\"Playbook image\"></figure><aside class=\"c-gray_background\"><span class=\"ic\">🐺</span><div><p><b>HAMBURG HUSKIES · DEFENSE</b></p><p><span class=\"c-red\"><b>Own the Field! · Dominate the Offense … Dictate the Game! · Finish!</b></span></p></div></aside><aside class=\"c-red_background\"><span class=\"ic\">📣</span><div><p><b>What&#39;s new</b></p><ul><li>2026-12-12 – Playbook set up: basics, base front, call database (fronts, tags, stunts, blitzes, coverages)</li></ul></div></aside><aside class=\"c-blue_background\"><span class=\"ic\">🏈</span><div><p><a href=\"https://chonkrates.github.io/huskies-playbook/\"><b>Open Play Maker →</b></a><br>Pick Front / Tag, Stunt / Blitz, Coverage and strength side to see the full play drawn.</p></div></aside><p><span class=\"c-gray\">A play call = (Front) / (Tag) · (Stunt / Dog / Blitz) · Coverage. Example: </span><span class=\"c-gray\"><b>Base / Over · Edge · Bandit</b></span></p><hr><h3><span class=\"c-red\">01</span> · Philosophy &amp; Basics</h3><a class=\"pg\" data-page=\"43444ee9fcb381f4aa1cd64a52e6bf38\">Philosophy</a><a class=\"pg\" data-page=\"43444ee9fcb381ca83dae2894ec574d0\">Lingo</a><a class=\"pg\" data-page=\"43444ee9fcb381bda466d54c24152b14\">Play Calls, Strong Side &amp; Alignments</a><h3><span class=\"c-red\">02</span> · Base Front &amp; Run Fits</h3><a class=\"pg\" data-page=\"43444ee9fcb381c1938bda43716d99f5\">Base Front Adjustments</a><a class=\"pg\" data-page=\"43444ee9fcb381a39ce1f0d166f2d091\">Assignments &amp; Run Fits</a><h3><span class=\"c-red\">03</span> · Call Database</h3><p>Every front, tag, stunt, blitz and coverage has its own card. Open <b>Calls</b> and use the tabs to filter by type or by install.</p><a class=\"pg\" data-db=\"43444ee9fcb381b7a40dc02ca543b612\">Calls</a><a class=\"pg\" data-page=\"43444ee9fcb3811482effbfa32b8b1c1\">Stunts, Dogs &amp; Blitzes – Basics</a><a class=\"pg\" data-page=\"43444ee9fcb381669099df002df540c9\">Coverages – Basics</a><a class=\"pg\" data-page=\"43544ee9fcb380ac9ce5ca1f06ee1b08\">Playmaker</a><h3><span class=\"c-red\">04</span> · Install Schedule</h3><div class=\"tb\"><table><tr><th>Install</th><th>Package</th><th>Calls</th></tr><tr><td>I</td><td>Base</td><td>Philosophy, lingo, basics (alignment, play call, icing a call, strong side), adjustments, fronts, assignments, principles</td></tr><tr><td>II</td><td>Base</td><td>Base, Tite, Over · Spill, Strangle, Pinch, Jacks, Extra, Texas · Slash, Stab, White, Black · $ting, Crash · 0/1, 2, 3R, Bandit · Double A</td></tr><tr><td>III</td><td>Base</td><td>Hammer, Okie, 22, 22i, 33 · Eat, Tea · Cross, Bar, Edge, Hem, Razor / Blade · Fling, Strike · Zombie, Red, Gold</td></tr><tr><td>IV</td><td>Base</td><td>405 · String, Sleak, Team, Mate · Ghost, Blood, Bat, Pitch, Plug / X-Plug · Palms/Macho, Blue/</td></tr><tr><td>V</td><td>Base</td><td>Sniper, Shadow, Shroud, Veil, Slam, Wham · Bunch/, Solo/, /Sky, /Read · Zero Flash</td></tr><tr><td>VI</td><td>Base</td><td>Review of the base package (I–V)</td></tr><tr><td>VII</td><td>Advanced</td><td>Bear, Heavy, Light, Jet, Fly · Snow, Plow · Wing, $lide, Fury, Thunder, Lightning · 3M, Load (3x1 / 3x2), 23, /Pair</td></tr><tr><td>VIII</td><td>Advanced</td><td>Thrust · Echo, Silence, Note, Book, Swirl, Vortex · King, Crimson, Surge, Wave, Snake, Bite · 4, Trio/, Square</td></tr><tr><td>IX</td><td>Advanced</td><td>Flex, Anarchy · Wipe, Sweep · Frontfire / Backfire, Smash, Storm, Six, House, Psycho · FIT, Trap/, Robber/</td></tr><tr><td>X</td><td>Advanced</td><td>Brains, Brawn · Hurricane, Typhoon, Rain · Blast, Salvo, Pick, Pack, Outlaw, Mesh, Tomb, Stone · 3B, 3S/W/C · Sticks</td></tr></table></div>"
+   "edited": "2026-12-31T23:30:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/791e28e50723ac83.png\" alt=\"Playbook image\"></figure><aside class=\"c-gray_background\"><span class=\"ic\">🐺</span><div><p><b>HAMBURG HUSKIES · DEFENSE</b></p><p><span class=\"c-red\"><b>Own the Field! · Dominate the Offense … Dictate the Game! · Finish!</b></span></p></div></aside><aside class=\"c-red_background\"><span class=\"ic\">📣</span><div><p><b>What&#39;s new</b></p><ul><li>2026-12-12 – Playbook set up: basics, base front, call database (fronts, tags, stunts, blitzes, coverages)</li></ul></div></aside><aside class=\"c-blue_background\"><span class=\"ic\">🏈</span><div><p><a href=\"https://chonkrates.github.io/huskies-playbook/\"><b>Open Play Maker →</b></a><br>Pick Front / Tag, Stunt / Blitz, Coverage and strength side to see the full play drawn.</p></div></aside><p><span class=\"c-gray\">A play call = (Front) / (Tag) · (Stunt / Dog / Blitz) · Coverage. Example: </span><span class=\"c-gray\"><b>Base / Over · Edge · Bandit</b></span></p><hr><h3><span class=\"c-red\">01</span> · Philosophy &amp; Basics</h3><a class=\"pg\" data-page=\"43444ee9fcb381f4aa1cd64a52e6bf38\">Philosophy</a><a class=\"pg\" data-page=\"43444ee9fcb381ca83dae2894ec574d0\">Lingo</a><a class=\"pg\" data-page=\"43444ee9fcb381bda466d54c24152b14\">Play Calls, Strong Side &amp; Alignments</a><h3><span class=\"c-red\">02</span> · Base Front &amp; Run Fits</h3><a class=\"pg\" data-page=\"43444ee9fcb381c1938bda43716d99f5\">Base Front Adjustments</a><a class=\"pg\" data-page=\"43444ee9fcb381a39ce1f0d166f2d091\">Assignments &amp; Run Fits</a><h3><span class=\"c-red\">03</span> · Call Database</h3><p>Every front, tag, stunt, blitz and coverage has its own card. Open <b>Calls</b> and use the tabs to filter by type or by install.</p><a class=\"pg\" data-page=\"43444ee9fcb3811482effbfa32b8b1c1\">Stunts, Dogs &amp; Blitzes – Basics</a><a class=\"pg\" data-page=\"43444ee9fcb381669099df002df540c9\">Coverages – Basics</a><a class=\"pg\" data-db=\"43444ee9fcb381b7a40dc02ca543b612\">Call Matrix</a><a class=\"pg\" data-page=\"43544ee9fcb380ac9ce5ca1f06ee1b08\">Playmaker</a><h3><span class=\"c-red\">04</span> · Install Schedule</h3><div class=\"tb\"><table><tr><th>Install</th><th>Package</th><th>Calls</th></tr><tr><td>I</td><td>Base</td><td>Philosophy, lingo, basics (alignment, play call, icing a call, strong side), adjustments, fronts, assignments, principles</td></tr><tr><td>II</td><td>Base</td><td>Base, Tite, Over · Spill, Strangle, Pinch, Jacks, Extra, Texas · Slash, Stab, White, Black · $ting, Crash · 0/1, 2, 3R, Bandit · Double A</td></tr><tr><td>III</td><td>Base</td><td>Hammer, Okie, 22, 22i, 33 · Eat, Tea · Cross, Bar, Edge, Hem, Razor / Blade · Fling, Strike · Zombie, Red, Gold</td></tr><tr><td>IV</td><td>Base</td><td>405 · String, Sleak, Team, Mate · Ghost, Blood, Bat, Pitch, Plug / X-Plug · Palms/Macho, Blue/</td></tr><tr><td>V</td><td>Base</td><td>Sniper, Shadow, Shroud, Veil, Slam, Wham · Bunch/, Solo/, /Sky, /Read · Zero Flash</td></tr><tr><td>VI</td><td>Base</td><td>Review of the base package (I–V)</td></tr><tr><td>VII</td><td>Advanced</td><td>Bear, Heavy, Light, Jet, Fly · Snow, Plow · Wing, $lide, Fury, Thunder, Lightning · 3M, Load (3x1 / 3x2), 23, /Pair</td></tr><tr><td>VIII</td><td>Advanced</td><td>Thrust · Echo, Silence, Note, Book, Swirl, Vortex · King, Crimson, Surge, Wave, Snake, Bite · 4, Trio/, Square</td></tr><tr><td>IX</td><td>Advanced</td><td>Flex, Anarchy · Wipe, Sweep · Frontfire / Backfire, Smash, Storm, Six, House, Psycho · FIT, Trap/, Robber/</td></tr><tr><td>X</td><td>Advanced</td><td>Brains, Brawn · Hurricane, Typhoon, Rain · Blast, Salvo, Pick, Pack, Outlaw, Mesh, Tomb, Stone · 3B, 3S/W/C · Sticks</td></tr></table></div>"
   },
   "43444ee9fcb3811bb24cd4d71b1839b0": {
    "title": "4 (Force)",
@@ -149,14 +149,14 @@
   "43444ee9fcb38125b419d6e919ca770e": {
    "title": "Bandit (6)",
    "icon": "🛡️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/1d58f6b3ce236dcd.jpg\" alt=\"p. 164\"><figcaption>p. 164</figcaption></figure><figure><img loading=\"lazy\" src=\"img/730826e633aa2602.jpg\" alt=\"p. 165\"><figcaption>p. 165</figcaption></figure><figure><img loading=\"lazy\" src=\"img/55997684802896b4.svg\" alt=\"Okie · King · 2x2 · strength left · Play Maker · sync 5599768480.93827e6fd5\"><figcaption>Okie · King · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/93827e6fd5c0f391.svg\" alt=\"Okie · King · 3x1 · strength left · Play Maker · sync 5599768480.93827e6fd5\"><figcaption>Okie · King · 3x1 · strength left · Play Maker</figcaption></figure><p>Substitution / replacement coverage</p><ul><li>3 zones underneath, 3 deep zones</li><li>If, because of a blitz, we have only 6 pass defenders left, these must cover those 6 zones</li><li>Example: Sm and W have a blitz assignment → 6 pass defenders (LBs and DBs) left</li></ul>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/1d58f6b3ce236dcd.jpg\" alt=\"p. 164\"><figcaption>p. 164</figcaption></figure><figure><img loading=\"lazy\" src=\"img/730826e633aa2602.jpg\" alt=\"p. 165\"><figcaption>p. 165</figcaption></figure><figure><img loading=\"lazy\" src=\"img/55997684802896b4.svg\" alt=\"Okie · King · 2x2 · strength left · Play Maker · sync 5599768480.93827e6fd5\"><figcaption>Okie · King · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/93827e6fd5c0f391.svg\" alt=\"Okie · King · 3x1 · strength left · Play Maker · sync 5599768480.93827e6fd5\"><figcaption>Okie · King · 3x1 · strength left · Play Maker</figcaption></figure><p>Substitution / replacement coverage</p><ul><li>3 zones underneath, 3 deep zones</li><li>If, because of a blitz, we have only 6 pass defenders left, these must cover those 6 zones</li><li>Example: Sm and W have a blitz assignment → 6 pass defenders (LBs and DBs) left</li></ul><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb381a1b9b2e68edefbb294\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ef9f76c1b99de7764b\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813497dec8d3a86368dd\">Open page</a>"
   },
   "43444ee9fcb38126a1a9e25309ab8c59": {
    "title": "1",
    "icon": "🛡️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/240139a625a5bd9f.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync 240139a625.d724689446\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d7246894463c36ea.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync 240139a625.d724689446\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><p>Man coverage: 1 “extra” guy in coverage. 5 defenders can be involved in blitz scheme; if edge rushers have blitz peel or spy assignment, a maximum of 6 rushers could be sent.</p><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>The Offense‘s potential 5 receivers are covered by 6 defenders</p></div></aside>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/240139a625a5bd9f.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync 240139a625.d724689446\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d7246894463c36ea.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync 240139a625.d724689446\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><p>Man coverage: 1 “extra” guy in coverage. 5 defenders can be involved in blitz scheme; if edge rushers have blitz peel or spy assignment, a maximum of 6 rushers could be sent.</p><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>The Offense‘s potential 5 receivers are covered by 6 defenders</p></div></aside><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb38135a1becbf0b2bff316\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381769889d6eeccb6a53b\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f0a599cbd28794ffd2\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38134b63ddf6195cfb8f8\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38121839de6d0dc18b202\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381c09f3ad3b2ccc8fa24\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381bcb155c72df27e85f4\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381aca4b1cb97b6d73c5a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381afabd7fa231a0f23ed\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3815fa371e217ae75e2be\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381e991d8c35f339c7b06\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381c8a073f4fe82446b4b\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381b6837efb1bca3c6401\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38166b865cc831c8dd5c9\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381af8c44e727c285b3b5\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38102938cda14a09c1189\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ca8ecccc034327985a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a69ce6cf3fe6902943\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381e68f1ec707c66f4a8a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3819985d6fe799f19156c\">Open page</a>"
   },
   "43444ee9fcb381278b16c4f66a2027fb": {
    "title": "Strike",
@@ -167,8 +167,8 @@
   "43444ee9fcb3813680fccb78123b5f6d": {
    "title": "Base",
    "icon": "🧱",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/05375816d1698b1a.jpg\" alt=\"p. 22\"><figcaption>p. 22</figcaption></figure><figure><img loading=\"lazy\" src=\"img/96a3a66492aaa0a1.jpg\" alt=\"p. 23\"><figcaption>p. 23</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e542eeb38fe0375a.jpg\" alt=\"p. 24\"><figcaption>p. 24</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2a24edbb9e1b3b20.svg\" alt=\"Strength left · Play Maker · sync 2a24edbb9e.2c9f37257c\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2c9f37257c699a42.svg\" alt=\"Strength right · Play Maker · sync 2a24edbb9e.2c9f37257c\"><figcaption>Strength right · Play Maker</figcaption></figure><h4>Slide 1 (p. 22)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Even formation, in the middle of the field: strong side called away from the RB</p></div></aside><h4>Slide 2 (p. 23)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Even formation, near one hash: strong side called to field side</p></div></aside><h4>Slide 3 (p. 24)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>3x1 set: strong side called to passing strong side</p></div></aside>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/05375816d1698b1a.jpg\" alt=\"p. 22\"><figcaption>p. 22</figcaption></figure><figure><img loading=\"lazy\" src=\"img/96a3a66492aaa0a1.jpg\" alt=\"p. 23\"><figcaption>p. 23</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e542eeb38fe0375a.jpg\" alt=\"p. 24\"><figcaption>p. 24</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2a24edbb9e1b3b20.svg\" alt=\"Strength left · Play Maker · sync 2a24edbb9e.2c9f37257c\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2c9f37257c699a42.svg\" alt=\"Strength right · Play Maker · sync 2a24edbb9e.2c9f37257c\"><figcaption>Strength right · Play Maker</figcaption></figure><h4>Slide 1 (p. 22)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Even formation, in the middle of the field: strong side called away from the RB</p></div></aside><h4>Slide 2 (p. 23)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Even formation, near one hash: strong side called to field side</p></div></aside><h4>Slide 3 (p. 24)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>3x1 set: strong side called to passing strong side</p></div></aside><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb38135a1becbf0b2bff316\">Base · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381f9b474d44e7ca00a99\">Base · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381efbecade290b7adcda\">Base · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb38154ab4ef82f5b58bf87\">Base · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381769889d6eeccb6a53b\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381df996ce91470156c3a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381028e7adba6c98532f2\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a58182f102e2f698fd\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f0a599cbd28794ffd2\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38169b9bdfb2180e01dca\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38176ba29f470f970d19f\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f1b50de9cc9d4ccfeb\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38134b63ddf6195cfb8f8\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38178ac96c76ff1ad3100\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381cf9c8af52c093157ff\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3811d979be7f510e64d46\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38121839de6d0dc18b202\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3811e8b69f74c7799ad29\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a1b9b2e68edefbb294\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38125af07d75cfe2365b8\">Open page</a>"
   },
   "43444ee9fcb38136be45f2cf9151dca8": {
    "title": "Salvo",
@@ -221,8 +221,8 @@
   "43444ee9fcb381469411d666ff94b210": {
    "title": "King",
    "icon": "⚡",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/04e86b10f374abab.svg\" alt=\"Base · strength left · Play Maker · sync 04e86b10f3.a20c7676f1\"><figcaption>Base · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a20c7676f12a5cd5.svg\" alt=\"Tite · strength right · Play Maker · sync 04e86b10f3.a20c7676f1\"><figcaption>Tite · strength right · Play Maker</figcaption></figure><ul><li>5-man blitz incl. Bl and W</li><li>Attacks ws edge (W and Bl) and both A gaps (M, T)</li><li>E must attack outside shoulder of OG (*E may cheat w/ alignment)</li><li>Bl attacks inside shoulder of OT</li><li>W: delay, give Bl enough time to do so</li><li>Sm has to scrape and secure C gap / edge</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/04e86b10f374abab.svg\" alt=\"Base · strength left · Play Maker · sync 04e86b10f3.a20c7676f1\"><figcaption>Base · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a20c7676f12a5cd5.svg\" alt=\"Tite · strength right · Play Maker · sync 04e86b10f3.a20c7676f1\"><figcaption>Tite · strength right · Play Maker</figcaption></figure><ul><li>5-man blitz incl. Bl and W</li><li>Attacks ws edge (W and Bl) and both A gaps (M, T)</li><li>E must attack outside shoulder of OG (*E may cheat w/ alignment)</li><li>Bl attacks inside shoulder of OT</li><li>W: delay, give Bl enough time to do so</li><li>Sm has to scrape and secure C gap / edge</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb38121839de6d0dc18b202\">Base · King · 1</a><a class=\"pg\" data-page=\"44744ee9fcb3811e8b69f74c7799ad29\">Base · King · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381a1b9b2e68edefbb294\">Base · King · Bandit (6)</a><a class=\"pg\" data-page=\"44744ee9fcb38125af07d75cfe2365b8\">Base · King · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb3815fa371e217ae75e2be\">Okie · King · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381a38bc0f9377ceb47e6\">Okie · King · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381ef9f76c1b99de7764b\">Okie · King · Bandit (6)</a><a class=\"pg\" data-page=\"44744ee9fcb38150aee0cd384c6e3b30\">Okie · King · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381af8c44e727c285b3b5\">22i · King · 1</a><a class=\"pg\" data-page=\"44744ee9fcb3813d8080edfa487ae4e6\">22i · King · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb3813497dec8d3a86368dd\">22i · King · Bandit (6)</a><a class=\"pg\" data-page=\"44744ee9fcb381ddac47c9f8b8401c1d\">22i · King · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb3819985d6fe799f19156c\">Tite · King · 1</a><a class=\"pg\" data-page=\"44744ee9fcb3813e8266e4d0e90441a8\">Tite · King · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb3813fa53ce6b4e8fdd7d8\">Tite · King · Z (Zombie)</a>"
   },
   "43444ee9fcb3814bb3f0dac17a450998": {
    "title": "Fury",
@@ -293,8 +293,8 @@
   "43444ee9fcb3816b8a43d4e41161f086": {
    "title": "Spill",
    "icon": "🌀",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/6336547f1bcb1082.svg\" alt=\"Base · strength left · Play Maker · sync 6336547f1b.efd1df428e\"><figcaption>Base · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/efd1df428e81f82b.svg\" alt=\"Base · strength right · Play Maker · sync 6336547f1b.efd1df428e\"><figcaption>Base · strength right · Play Maker</figcaption></figure><ul><li>Slant to left side</li><li>Each DL slants to next or nearest gap to left side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/6336547f1bcb1082.svg\" alt=\"Base · strength left · Play Maker · sync 6336547f1b.efd1df428e\"><figcaption>Base · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/efd1df428e81f82b.svg\" alt=\"Base · strength right · Play Maker · sync 6336547f1b.efd1df428e\"><figcaption>Base · strength right · Play Maker</figcaption></figure><ul><li>Slant to left side</li><li>Each DL slants to next or nearest gap to left side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb381769889d6eeccb6a53b\">Base · Spill · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381df996ce91470156c3a\">Base · Spill · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381028e7adba6c98532f2\">Base · Spill · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb381a58182f102e2f698fd\">Base · Spill · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381bcb155c72df27e85f4\">Okie · Spill · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381dc9841e2a7c41c5364\">Okie · Spill · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381a189dccf0012021143\">Okie · Spill · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb3819494d3d7b94d57b338\">Okie · Spill · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381c8a073f4fe82446b4b\">22i · Spill · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381ae92c9f223767f04c7\">22i · Spill · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb3812186dccf7ed1cb642e\">22i · Spill · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb38170b5f0e6e6b8ecce80\">22i · Spill · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381ca8ecccc034327985a\">Tite · Spill · 1</a><a class=\"pg\" data-page=\"44744ee9fcb38172829de07a1166d6de\">Tite · Spill · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb3811a95ebf6526259c1cb\">Tite · Spill · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb3819bb286d042905cdaa5\">Tite · Spill · Z (Zombie)</a>"
   },
   "43444ee9fcb3816bb197c80ef355485f": {
    "title": "Backfire",
@@ -317,8 +317,8 @@
   "43444ee9fcb38171a240f6dbe1396825": {
    "title": "Strangle",
    "icon": "🌀",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/f61e43f700ce9ca2.svg\" alt=\"Okie · strength left · Play Maker · sync f61e43f700.b695a36cda\"><figcaption>Okie · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/b695a36cdaafa9af.svg\" alt=\"Okie · strength right · Play Maker · sync f61e43f700.b695a36cda\"><figcaption>Okie · strength right · Play Maker</figcaption></figure><ul><li>Slant to right side</li><li>Each DL slants to next or nearest gap to right side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Okie” tag</p></div></aside>"
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/f61e43f700ce9ca2.svg\" alt=\"Okie · strength left · Play Maker · sync f61e43f700.b695a36cda\"><figcaption>Okie · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/b695a36cdaafa9af.svg\" alt=\"Okie · strength right · Play Maker · sync f61e43f700.b695a36cda\"><figcaption>Okie · strength right · Play Maker</figcaption></figure><ul><li>Slant to right side</li><li>Each DL slants to next or nearest gap to right side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Okie” tag</p></div></aside><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb381f0a599cbd28794ffd2\">Base · Strangle · 1</a><a class=\"pg\" data-page=\"44744ee9fcb38169b9bdfb2180e01dca\">Base · Strangle · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb38176ba29f470f970d19f\">Base · Strangle · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb381f1b50de9cc9d4ccfeb\">Base · Strangle · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381aca4b1cb97b6d73c5a\">Okie · Strangle · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381f4bb73e98beb589fa1\">Okie · Strangle · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381b5beeaf92cf95604d1\">Okie · Strangle · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb38168afc0ce16448dc797\">Okie · Strangle · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381b6837efb1bca3c6401\">22i · Strangle · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381769130d8faad1258f1\">22i · Strangle · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381c3ba83dfff634fd02e\">22i · Strangle · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb381a69ce6cf3fe6902943\">Tite · Strangle · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381f8a90cd17b2ca29710\">Tite · Strangle · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb3818db527ee31908108cd\">Tite · Strangle · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb38191bd41dc9feedcc492\">Tite · Strangle · Z (Zombie)</a>"
   },
   "43444ee9fcb3817493ced356daa14451": {
    "title": "Jacks",
@@ -515,8 +515,8 @@
   "43444ee9fcb381b2a390d8837a54fc67": {
    "title": "Z (Zombie)",
    "icon": "🛡️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/a782f89daf3d5fff.jpg\" alt=\"p. 162\"><figcaption>p. 162</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ad42913028242b00.jpg\" alt=\"p. 163\"><figcaption>p. 163</figcaption></figure><figure><img loading=\"lazy\" src=\"img/70961ab87545e253.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync 70961ab875.0d98638c19\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0d98638c19642d3e.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync 70961ab875.0d98638c19\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><p>Mix of zone and man</p><ul><li>CBs are playing man</li><li>Rest plays zone</li></ul><h4>w/ 2 LBs gone</h4><ul><li>Pros: high pressure on QB, most dangerous receivers vs. man/man, safeties can give run support</li><li>Cons: we are giving up the quick pass to RB or to Flats</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>”Zombie“ is primarily a so called “Drop 8“ coverage, but not necessarily or exclusively</p></div></aside>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/a782f89daf3d5fff.jpg\" alt=\"p. 162\"><figcaption>p. 162</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ad42913028242b00.jpg\" alt=\"p. 163\"><figcaption>p. 163</figcaption></figure><figure><img loading=\"lazy\" src=\"img/70961ab87545e253.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync 70961ab875.0d98638c19\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0d98638c19642d3e.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync 70961ab875.0d98638c19\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><p>Mix of zone and man</p><ul><li>CBs are playing man</li><li>Rest plays zone</li></ul><h4>w/ 2 LBs gone</h4><ul><li>Pros: high pressure on QB, most dangerous receivers vs. man/man, safeties can give run support</li><li>Cons: we are giving up the quick pass to RB or to Flats</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>”Zombie“ is primarily a so called “Drop 8“ coverage, but not necessarily or exclusively</p></div></aside><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb38154ab4ef82f5b58bf87\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a58182f102e2f698fd\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f1b50de9cc9d4ccfeb\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3811d979be7f510e64d46\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38125af07d75cfe2365b8\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3810fabffd6205581fbb2\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3819494d3d7b94d57b338\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38168afc0ce16448dc797\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38163bcd1eb3880beb31d\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38150aee0cd384c6e3b30\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ba916be5629ebdd3cf\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38170b5f0e6e6b8ecce80\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f19996dc8c52b91477\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ddac47c9f8b8401c1d\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38173b0dac922c870257d\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3819bb286d042905cdaa5\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38191bd41dc9feedcc492\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381e68809e47d77ed2a70\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813fa53ce6b4e8fdd7d8\">Open page</a>"
   },
   "43444ee9fcb381b4b363f36d1d2d11ed": {
    "title": "Wave",
@@ -539,8 +539,8 @@
   "43444ee9fcb381baa433cc9428ba2e50": {
    "title": "3 (Match)",
    "icon": "🛡️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/3b1cf17108f0a1be.jpg\" alt=\"p. 142\"><figcaption>p. 142</figcaption></figure><figure><img loading=\"lazy\" src=\"img/acfe978770e431ee.jpg\" alt=\"p. 143\"><figcaption>p. 143</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1e78376b2ec70cf5.jpg\" alt=\"p. 144\"><figcaption>p. 144</figcaption></figure><figure><img loading=\"lazy\" src=\"img/49ba497c077741aa.jpg\" alt=\"p. 145\"><figcaption>p. 145</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a7338cfc84285743.jpg\" alt=\"p. 146\"><figcaption>p. 146</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ef711b60ac3f38b8.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync ef711b60ac.fdec5a1b26\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/fdec5a1b265a8618.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync ef711b60ac.fdec5a1b26\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><ul><li>Zone and man principles</li><li>3 deep zones + 4–5 underneath zones</li><li>In order to be able to also cover “4 Verticals”, DBs and LBs need to read the routes of the receivers … and react accordingly</li><li>Since the principles are basically the same, we use “Match” rather as a change-up to our “Split Field” coverages</li></ul><h4>Reads</h4><ul><li>CBs read #1 to #2, strong side CB sinks to deep 1/3</li><li>Apex reads #2 to #1, flats defender</li><li>Safeties are responsible for deep middle or outside underneath</li><li>When in doubt, think: “If your receiver goes deep, expect somebody coming underneath and vice versa”</li></ul><h4>Simply put</h4><p>Defenders play receivers in their zones horizontally until they leave their zones, or follow them on vertical routes.</p><ul><li>We can run 3 or 4 man blitzes, need 7 pass defenders</li><li>3-man stunt / blitz: 5 underneath</li><li>4-man stunt / blitz: 4 underneath</li></ul>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/3b1cf17108f0a1be.jpg\" alt=\"p. 142\"><figcaption>p. 142</figcaption></figure><figure><img loading=\"lazy\" src=\"img/acfe978770e431ee.jpg\" alt=\"p. 143\"><figcaption>p. 143</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1e78376b2ec70cf5.jpg\" alt=\"p. 144\"><figcaption>p. 144</figcaption></figure><figure><img loading=\"lazy\" src=\"img/49ba497c077741aa.jpg\" alt=\"p. 145\"><figcaption>p. 145</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a7338cfc84285743.jpg\" alt=\"p. 146\"><figcaption>p. 146</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ef711b60ac3f38b8.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync ef711b60ac.fdec5a1b26\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/fdec5a1b265a8618.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync ef711b60ac.fdec5a1b26\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><ul><li>Zone and man principles</li><li>3 deep zones + 4–5 underneath zones</li><li>In order to be able to also cover “4 Verticals”, DBs and LBs need to read the routes of the receivers … and react accordingly</li><li>Since the principles are basically the same, we use “Match” rather as a change-up to our “Split Field” coverages</li></ul><h4>Reads</h4><ul><li>CBs read #1 to #2, strong side CB sinks to deep 1/3</li><li>Apex reads #2 to #1, flats defender</li><li>Safeties are responsible for deep middle or outside underneath</li><li>When in doubt, think: “If your receiver goes deep, expect somebody coming underneath and vice versa”</li></ul><h4>Simply put</h4><p>Defenders play receivers in their zones horizontally until they leave their zones, or follow them on vertical routes.</p><ul><li>We can run 3 or 4 man blitzes, need 7 pass defenders</li><li>3-man stunt / blitz: 5 underneath</li><li>4-man stunt / blitz: 4 underneath</li></ul><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb381f9b474d44e7ca00a99\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381df996ce91470156c3a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38169b9bdfb2180e01dca\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38178ac96c76ff1ad3100\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3811e8b69f74c7799ad29\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381baa2d2c82d3b666820\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381dc9841e2a7c41c5364\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f4bb73e98beb589fa1\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381bc8639d885a8be01ff\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a38bc0f9377ceb47e6\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3819b95cbf1bd0fffdba9\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ae92c9f223767f04c7\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381769130d8faad1258f1\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381629117dc40b5f6876f\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813d8080edfa487ae4e6\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3816b8d84cbbe682f9da3\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38172829de07a1166d6de\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f8a90cd17b2ca29710\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3816aa30ef22c8a039230\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813e8266e4d0e90441a8\">Open page</a>"
   },
   "43444ee9fcb381baab9ee0094d16e836": {
    "title": "Stab",
@@ -641,14 +641,14 @@
   "43444ee9fcb381d2a77fcf5602c2cad6": {
    "title": "Okie",
    "icon": "🏷️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/1bfee92a89fb30a5.svg\" alt=\"Strength left · Play Maker · sync 1bfee92a89.468b0f3c8f\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/468b0f3c8fea9522.svg\" alt=\"Strength right · Play Maker · sync 1bfee92a89.468b0f3c8f\"><figcaption>Strength right · Play Maker</figcaption></figure><p>move to a 4-0-4 alignment, shortly before the snap (LB gives the call)</p>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/1bfee92a89fb30a5.svg\" alt=\"Strength left · Play Maker · sync 1bfee92a89.468b0f3c8f\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/468b0f3c8fea9522.svg\" alt=\"Strength right · Play Maker · sync 1bfee92a89.468b0f3c8f\"><figcaption>Strength right · Play Maker</figcaption></figure><p>move to a 4-0-4 alignment, shortly before the snap (LB gives the call)</p><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb381c09f3ad3b2ccc8fa24\">Okie · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381baa2d2c82d3b666820\">Okie · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381aa83fce38be978e451\">Okie · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb3810fabffd6205581fbb2\">Okie · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381bcb155c72df27e85f4\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381dc9841e2a7c41c5364\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a189dccf0012021143\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3819494d3d7b94d57b338\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381aca4b1cb97b6d73c5a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f4bb73e98beb589fa1\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381b5beeaf92cf95604d1\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38168afc0ce16448dc797\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381afabd7fa231a0f23ed\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381bc8639d885a8be01ff\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381778f49e86547cf7396\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38163bcd1eb3880beb31d\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3815fa371e217ae75e2be\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a38bc0f9377ceb47e6\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381ef9f76c1b99de7764b\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38150aee0cd384c6e3b30\">Open page</a>"
   },
   "43444ee9fcb381d2b6fec29c0e0e820c": {
    "title": "Tite",
    "icon": "🏷️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/45a649eeff394d8a.svg\" alt=\"Strength left · Play Maker · sync 45a649eeff.f023311ed1\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f023311ed1199307.svg\" alt=\"Strength right · Play Maker · sync 45a649eeff.f023311ed1\"><figcaption>Strength right · Play Maker</figcaption></figure><p>move to a 4i-0-4i alignment, shortly before the snap (LB gives the call)</p>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/45a649eeff394d8a.svg\" alt=\"Strength left · Play Maker · sync 45a649eeff.f023311ed1\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f023311ed1199307.svg\" alt=\"Strength right · Play Maker · sync 45a649eeff.f023311ed1\"><figcaption>Strength right · Play Maker</figcaption></figure><p>move to a 4i-0-4i alignment, shortly before the snap (LB gives the call)</p><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb38102938cda14a09c1189\">Tite · 1</a><a class=\"pg\" data-page=\"44744ee9fcb3816b8d84cbbe682f9da3\">Tite · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381518bd1c65cbf5fd221\">Tite · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb38173b0dac922c870257d\">Tite · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381ca8ecccc034327985a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38172829de07a1166d6de\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3811a95ebf6526259c1cb\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3819bb286d042905cdaa5\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a69ce6cf3fe6902943\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381f8a90cd17b2ca29710\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3818db527ee31908108cd\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38191bd41dc9feedcc492\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381e68f1ec707c66f4a8a\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3816aa30ef22c8a039230\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3816f9f26f8e2bac103f9\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381e68809e47d77ed2a70\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3819985d6fe799f19156c\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813e8266e4d0e90441a8\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3813fa53ce6b4e8fdd7d8\">Open page</a>"
   },
   "43444ee9fcb381d48b26d91af6507c8e": {
    "title": "Eat",
@@ -695,8 +695,8 @@
   "43444ee9fcb381e38e89fdd7123aa6c9": {
    "title": "3R (Roll)",
    "icon": "🛡️",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/15d7255bc1aef9da.jpg\" alt=\"p. 147\"><figcaption>p. 147</figcaption></figure><figure><img loading=\"lazy\" src=\"img/5d305852384018aa.jpg\" alt=\"p. 148\"><figcaption>p. 148</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3e29263c400ec2d5.jpg\" alt=\"p. 149\"><figcaption>p. 149</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e26568e80b49533e.jpg\" alt=\"p. 150\"><figcaption>p. 150</figcaption></figure><figure><img loading=\"lazy\" src=\"img/dc0c62195ceedc41.jpg\" alt=\"p. 151\"><figcaption>p. 151</figcaption></figure><figure><img loading=\"lazy\" src=\"img/999bf05870629c13.jpg\" alt=\"p. 152\"><figcaption>p. 152</figcaption></figure><figure><img loading=\"lazy\" src=\"img/17097061cb13969d.jpg\" alt=\"p. 153\"><figcaption>p. 153</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e9c393ae4556ea20.jpg\" alt=\"p. 154\"><figcaption>p. 154</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9da57a755b84dd90.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync 9da57a755b.3f3e820955\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3f3e820955c48f8a.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync 9da57a755b.3f3e820955\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><p>Zone coverage</p><ul><li>2-high look</li><li>Safety “spins” down to Flats</li><li>w/o blitz: to ss or field side</li><li>vs. 3x1: to ss</li><li>w/ Sn or Sm blitz: ss Flats</li><li>w/ W or Bl blitz: ws Flats</li><li>3 deep zones + 4 (5) underneath zones</li><li>Blood generally has a “Green Dog” (if no blitz is called!) -&gt; lengthens the drops for W and Sm</li><li>5 underneath w/o “Green Dog” (used only in prevent situations)</li></ul><h4>Examples on the slides</h4><ul><li>Sn gone (on a blitz): $ting replaces him in the Flats</li><li>Sm gone (on a blitz): $ting replaces him in the Flats</li><li>Bl gone (specifically called to blitz): wS spins to ws Flats</li><li>W gone (on a blitz): wS replaces Bl, who replaces W, in the Flats (shorter ways)</li></ul>"
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/15d7255bc1aef9da.jpg\" alt=\"p. 147\"><figcaption>p. 147</figcaption></figure><figure><img loading=\"lazy\" src=\"img/5d305852384018aa.jpg\" alt=\"p. 148\"><figcaption>p. 148</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3e29263c400ec2d5.jpg\" alt=\"p. 149\"><figcaption>p. 149</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e26568e80b49533e.jpg\" alt=\"p. 150\"><figcaption>p. 150</figcaption></figure><figure><img loading=\"lazy\" src=\"img/dc0c62195ceedc41.jpg\" alt=\"p. 151\"><figcaption>p. 151</figcaption></figure><figure><img loading=\"lazy\" src=\"img/999bf05870629c13.jpg\" alt=\"p. 152\"><figcaption>p. 152</figcaption></figure><figure><img loading=\"lazy\" src=\"img/17097061cb13969d.jpg\" alt=\"p. 153\"><figcaption>p. 153</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e9c393ae4556ea20.jpg\" alt=\"p. 154\"><figcaption>p. 154</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9da57a755b84dd90.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync 9da57a755b.3f3e820955\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3f3e820955c48f8a.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync 9da57a755b.3f3e820955\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><p>Zone coverage</p><ul><li>2-high look</li><li>Safety “spins” down to Flats</li><li>w/o blitz: to ss or field side</li><li>vs. 3x1: to ss</li><li>w/ Sn or Sm blitz: ss Flats</li><li>w/ W or Bl blitz: ws Flats</li><li>3 deep zones + 4 (5) underneath zones</li><li>Blood generally has a “Green Dog” (if no blitz is called!) -&gt; lengthens the drops for W and Sm</li><li>5 underneath w/o “Green Dog” (used only in prevent situations)</li></ul><h4>Examples on the slides</h4><ul><li>Sn gone (on a blitz): $ting replaces him in the Flats</li><li>Sm gone (on a blitz): $ting replaces him in the Flats</li><li>Bl gone (specifically called to blitz): wS spins to ws Flats</li><li>W gone (on a blitz): wS replaces Bl, who replaces W, in the Flats (shorter ways)</li></ul><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb381efbecade290b7adcda\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381028e7adba6c98532f2\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb38176ba29f470f970d19f\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381cf9c8af52c093157ff\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381aa83fce38be978e451\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381a189dccf0012021143\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381b5beeaf92cf95604d1\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381778f49e86547cf7396\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3816cbe00c2f0b6b125b5\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3812186dccf7ed1cb642e\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381c3ba83dfff634fd02e\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381cca7f1fa3a07f47d86\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb381518bd1c65cbf5fd221\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3811a95ebf6526259c1cb\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3818db527ee31908108cd\">Open page</a><a class=\"pg\" data-page=\"44744ee9fcb3816f9f26f8e2bac103f9\">Open page</a>"
   },
   "43444ee9fcb381e68869c875d0c96464": {
    "title": "Cross",
@@ -791,8 +791,8 @@
   "43444ee9fcb381fc8979c6fa7d1c1913": {
    "title": "String",
    "icon": "🌀",
-   "edited": "2026-12-31T23:28:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/281778dd6707bbd8.svg\" alt=\"22i · strength left · Play Maker · sync 281778dd67.1ada1d1579\"><figcaption>22i · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1ada1d1579c5f031.svg\" alt=\"22i · strength right · Play Maker · sync 281778dd67.1ada1d1579\"><figcaption>22i · strength right · Play Maker</figcaption></figure><ul><li>Slant to “strong” side</li><li>Each DL slants to next or nearest strong side gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “22i” tag</p></div></aside>"
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/281778dd6707bbd8.svg\" alt=\"22i · strength left · Play Maker · sync 281778dd67.1ada1d1579\"><figcaption>22i · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1ada1d1579c5f031.svg\" alt=\"22i · strength right · Play Maker · sync 281778dd67.1ada1d1579\"><figcaption>22i · strength right · Play Maker</figcaption></figure><ul><li>Slant to “strong” side</li><li>Each DL slants to next or nearest strong side gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “22i” tag</p></div></aside><hr><h3>Combos</h3><p><span class=\"c-gray\">Tested combinations from the call matrix – drawn and kept up to date by the Play Maker.</span></p><a class=\"pg\" data-page=\"44744ee9fcb38134b63ddf6195cfb8f8\">Base · String · 1</a><a class=\"pg\" data-page=\"44744ee9fcb38178ac96c76ff1ad3100\">Base · String · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381cf9c8af52c093157ff\">Base · String · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb3811d979be7f510e64d46\">Base · String · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381afabd7fa231a0f23ed\">Okie · String · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381bc8639d885a8be01ff\">Okie · String · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381778f49e86547cf7396\">Okie · String · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb38163bcd1eb3880beb31d\">Okie · String · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb38166b865cc831c8dd5c9\">22i · String · 1</a><a class=\"pg\" data-page=\"44744ee9fcb381629117dc40b5f6876f\">22i · String · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381cca7f1fa3a07f47d86\">22i · String · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb381f19996dc8c52b91477\">22i · String · Z (Zombie)</a><a class=\"pg\" data-page=\"44744ee9fcb381e68f1ec707c66f4a8a\">Tite · String · 1</a><a class=\"pg\" data-page=\"44744ee9fcb3816aa30ef22c8a039230\">Tite · String · 3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb3816f9f26f8e2bac103f9\">Tite · String · 3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb381e68809e47d77ed2a70\">Tite · String · Z (Zombie)</a>"
   },
   "43444ee9fcb381fd8554cf371f174419": {
    "title": "Trio/",
@@ -805,11 +805,479 @@
    "icon": "",
    "edited": "2026-12-13T22:44:00.000Z",
    "html": "<p><a href=\"https://chonkrates.github.io/huskies-playbook/\">https://chonkrates.github.io/huskies-playbook/</a></p>"
+  },
+  "44744ee9fcb381028e7adba6c98532f2": {
+   "title": "Base · Spill · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/fc2630ce3f45d475.svg\" alt=\"2x2 · strength left · Play Maker · sync fc2630ce3f.68d779c62f\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/68d779c62fe3a7a7.svg\" alt=\"3x1 · strength left · Play Maker · sync fc2630ce3f.68d779c62f\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=spill&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38102938cda14a09c1189": {
+   "title": "Tite · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/ab9fd02d4c6b02a7.svg\" alt=\"2x2 · strength left · Play Maker · sync ab9fd02d4c.f73f6c1235\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f73f6c1235b42350.svg\" alt=\"3x1 · strength left · Play Maker · sync ab9fd02d4c.f73f6c1235\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=none&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3810fabffd6205581fbb2": {
+   "title": "Okie · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/bdbf9f7910efe32b.svg\" alt=\"2x2 · strength left · Play Maker · sync bdbf9f7910.eb367e0ffc\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/eb367e0ffc6a9959.svg\" alt=\"3x1 · strength left · Play Maker · sync bdbf9f7910.eb367e0ffc\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=none&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3811a95ebf6526259c1cb": {
+   "title": "Tite · Spill · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/0fb649e19aa7e1a6.svg\" alt=\"2x2 · strength left · Play Maker · sync 0fb649e19a.7b9cce4569\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/7b9cce456953477a.svg\" alt=\"3x1 · strength left · Play Maker · sync 0fb649e19a.7b9cce4569\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=spill&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3811d979be7f510e64d46": {
+   "title": "Base · String · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/957ba0f39f41ecd6.svg\" alt=\"2x2 · strength left · Play Maker · sync 957ba0f39f.879e484219\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/879e484219deffea.svg\" alt=\"3x1 · strength left · Play Maker · sync 957ba0f39f.879e484219\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=string&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3811e8b69f74c7799ad29": {
+   "title": "Base · King · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/924c18eab24158e7.svg\" alt=\"2x2 · strength left · Play Maker · sync 924c18eab2.a3e402dd23\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a3e402dd230a3d2e.svg\" alt=\"3x1 · strength left · Play Maker · sync 924c18eab2.a3e402dd23\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=king&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38121839de6d0dc18b202": {
+   "title": "Base · King · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/daa58b8fccd74369.svg\" alt=\"2x2 · strength left · Play Maker · sync daa58b8fcc.251af6823f\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/251af6823f6ddd73.svg\" alt=\"3x1 · strength left · Play Maker · sync daa58b8fcc.251af6823f\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=king&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3812186dccf7ed1cb642e": {
+   "title": "22i · Spill · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/ba3a0e6ed40aaa26.svg\" alt=\"2x2 · strength left · Play Maker · sync ba3a0e6ed4.aebeb44e7d\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/aebeb44e7d5c74bc.svg\" alt=\"3x1 · strength left · Play Maker · sync ba3a0e6ed4.aebeb44e7d\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=spill&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38125af07d75cfe2365b8": {
+   "title": "Base · King · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/7e381c779396e38b.svg\" alt=\"2x2 · strength left · Play Maker · sync 7e381c7793.a9dc5aba42\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a9dc5aba42650f80.svg\" alt=\"3x1 · strength left · Play Maker · sync 7e381c7793.a9dc5aba42\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=king&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3813497dec8d3a86368dd": {
+   "title": "22i · King · Bandit (6)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/71b59bf1deaa206b.svg\" alt=\"2x2 · strength left · Play Maker · sync 71b59bf1de.dc00490ab4\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/dc00490ab4c431cf.svg\" alt=\"3x1 · strength left · Play Maker · sync 71b59bf1de.dc00490ab4\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=king&amp;c=bandit&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38134b63ddf6195cfb8f8": {
+   "title": "Base · String · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/6e22257f12566e0a.svg\" alt=\"2x2 · strength left · Play Maker · sync 6e22257f12.0c3daa3ec5\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0c3daa3ec51e103d.svg\" alt=\"3x1 · strength left · Play Maker · sync 6e22257f12.0c3daa3ec5\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=string&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38135a1becbf0b2bff316": {
+   "title": "Base · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/240139a625a5bd9f.svg\" alt=\"2x2 · strength left · Play Maker · sync 240139a625.d724689446\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d7246894463c36ea.svg\" alt=\"3x1 · strength left · Play Maker · sync 240139a625.d724689446\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=none&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3813d8080edfa487ae4e6": {
+   "title": "22i · King · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/28c5d5dc540c4f01.svg\" alt=\"2x2 · strength left · Play Maker · sync 28c5d5dc54.a51d58180b\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a51d58180b9532c8.svg\" alt=\"3x1 · strength left · Play Maker · sync 28c5d5dc54.a51d58180b\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=king&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3813e8266e4d0e90441a8": {
+   "title": "Tite · King · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/4a1cb28010f36983.svg\" alt=\"2x2 · strength left · Play Maker · sync 4a1cb28010.b5f3e5ce34\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/b5f3e5ce3435bfa8.svg\" alt=\"3x1 · strength left · Play Maker · sync 4a1cb28010.b5f3e5ce34\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=king&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3813fa53ce6b4e8fdd7d8": {
+   "title": "Tite · King · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/1cb42ce187a9a888.svg\" alt=\"2x2 · strength left · Play Maker · sync 1cb42ce187.1d582632df\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1d582632df9765a3.svg\" alt=\"3x1 · strength left · Play Maker · sync 1cb42ce187.1d582632df\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=king&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38150aee0cd384c6e3b30": {
+   "title": "Okie · King · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/d5999c2742f96c5c.svg\" alt=\"2x2 · strength left · Play Maker · sync d5999c2742.8228308eab\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/8228308eab0f5951.svg\" alt=\"3x1 · strength left · Play Maker · sync d5999c2742.8228308eab\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=king&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381518bd1c65cbf5fd221": {
+   "title": "Tite · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/0c8be554690d5e80.svg\" alt=\"2x2 · strength left · Play Maker · sync 0c8be55469.ccd263ce63\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ccd263ce6386f360.svg\" alt=\"3x1 · strength left · Play Maker · sync 0c8be55469.ccd263ce63\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=none&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38154ab4ef82f5b58bf87": {
+   "title": "Base · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/70961ab87545e253.svg\" alt=\"2x2 · strength left · Play Maker · sync 70961ab875.0d98638c19\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0d98638c19642d3e.svg\" alt=\"3x1 · strength left · Play Maker · sync 70961ab875.0d98638c19\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=none&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3815fa371e217ae75e2be": {
+   "title": "Okie · King · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/165356b820bb34a3.svg\" alt=\"2x2 · strength left · Play Maker · sync 165356b820.9af7700859\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9af77008592a1986.svg\" alt=\"3x1 · strength left · Play Maker · sync 165356b820.9af7700859\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=king&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381629117dc40b5f6876f": {
+   "title": "22i · String · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/c26a6ab199017c1f.svg\" alt=\"2x2 · strength left · Play Maker · sync c26a6ab199.1425484e6d\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1425484e6d7cad41.svg\" alt=\"3x1 · strength left · Play Maker · sync c26a6ab199.1425484e6d\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=string&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38163bcd1eb3880beb31d": {
+   "title": "Okie · String · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/6883d88024581744.svg\" alt=\"2x2 · strength left · Play Maker · sync 6883d88024.49875c1a9d\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/49875c1a9d5b6599.svg\" alt=\"3x1 · strength left · Play Maker · sync 6883d88024.49875c1a9d\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=string&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38166b865cc831c8dd5c9": {
+   "title": "22i · String · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/42bd4a15866022c6.svg\" alt=\"2x2 · strength left · Play Maker · sync 42bd4a1586.90cbdf8cb6\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/90cbdf8cb61c8bd1.svg\" alt=\"3x1 · strength left · Play Maker · sync 42bd4a1586.90cbdf8cb6\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=string&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38168afc0ce16448dc797": {
+   "title": "Okie · Strangle · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/8ff57e6274c704b0.svg\" alt=\"2x2 · strength left · Play Maker · sync 8ff57e6274.b04af65801\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/b04af65801545915.svg\" alt=\"3x1 · strength left · Play Maker · sync 8ff57e6274.b04af65801\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=strangle&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38169b9bdfb2180e01dca": {
+   "title": "Base · Strangle · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/c4e7cdf9a68ada2b.svg\" alt=\"2x2 · strength left · Play Maker · sync c4e7cdf9a6.db4490f381\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/db4490f3812b3083.svg\" alt=\"3x1 · strength left · Play Maker · sync c4e7cdf9a6.db4490f381\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=strangle&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3816aa30ef22c8a039230": {
+   "title": "Tite · String · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/476826e980dff870.svg\" alt=\"2x2 · strength left · Play Maker · sync 476826e980.8929362643\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/89293626435ac5a1.svg\" alt=\"3x1 · strength left · Play Maker · sync 476826e980.8929362643\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=string&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3816b8d84cbbe682f9da3": {
+   "title": "Tite · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/f0430ca68fa167b4.svg\" alt=\"2x2 · strength left · Play Maker · sync f0430ca68f.6c80b3cfda\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/6c80b3cfdaadbe99.svg\" alt=\"3x1 · strength left · Play Maker · sync f0430ca68f.6c80b3cfda\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=none&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3816cbe00c2f0b6b125b5": {
+   "title": "22i · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/6e9787934df46e13.svg\" alt=\"2x2 · strength left · Play Maker · sync 6e9787934d.00c0df283d\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/00c0df283d4fbaa8.svg\" alt=\"3x1 · strength left · Play Maker · sync 6e9787934d.00c0df283d\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=none&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3816f9f26f8e2bac103f9": {
+   "title": "Tite · String · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/148286a1bc0ff7cd.svg\" alt=\"2x2 · strength left · Play Maker · sync 148286a1bc.634f1f1786\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/634f1f17868cb358.svg\" alt=\"3x1 · strength left · Play Maker · sync 148286a1bc.634f1f1786\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=string&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38170b5f0e6e6b8ecce80": {
+   "title": "22i · Spill · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/aaa3a8325446fb17.svg\" alt=\"2x2 · strength left · Play Maker · sync aaa3a83254.2df57a518e\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2df57a518ed740c5.svg\" alt=\"3x1 · strength left · Play Maker · sync aaa3a83254.2df57a518e\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=spill&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38172829de07a1166d6de": {
+   "title": "Tite · Spill · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/5f559cf948212bac.svg\" alt=\"2x2 · strength left · Play Maker · sync 5f559cf948.0d45ea555b\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0d45ea555bad001f.svg\" alt=\"3x1 · strength left · Play Maker · sync 5f559cf948.0d45ea555b\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=spill&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38173b0dac922c870257d": {
+   "title": "Tite · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/ea0cac42a6c59458.svg\" alt=\"2x2 · strength left · Play Maker · sync ea0cac42a6.e3eafb11b0\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e3eafb11b0a018e3.svg\" alt=\"3x1 · strength left · Play Maker · sync ea0cac42a6.e3eafb11b0\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=none&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381769130d8faad1258f1": {
+   "title": "22i · Strangle · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/1418b43e4dfcd680.svg\" alt=\"2x2 · strength left · Play Maker · sync 1418b43e4d.18f357988d\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/18f357988df67de4.svg\" alt=\"3x1 · strength left · Play Maker · sync 1418b43e4d.18f357988d\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=strangle&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381769889d6eeccb6a53b": {
+   "title": "Base · Spill · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/856fe5e00637236f.svg\" alt=\"2x2 · strength left · Play Maker · sync 856fe5e006.ab6b5b477a\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ab6b5b477aa7aa54.svg\" alt=\"3x1 · strength left · Play Maker · sync 856fe5e006.ab6b5b477a\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=spill&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38176ba29f470f970d19f": {
+   "title": "Base · Strangle · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/05323da3ee17b5b2.svg\" alt=\"2x2 · strength left · Play Maker · sync 05323da3ee.976e3fcc1a\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/976e3fcc1a0d5a18.svg\" alt=\"3x1 · strength left · Play Maker · sync 05323da3ee.976e3fcc1a\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=strangle&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381778f49e86547cf7396": {
+   "title": "Okie · String · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/e53263f4d90948a3.svg\" alt=\"2x2 · strength left · Play Maker · sync e53263f4d9.e0ed87bdf5\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e0ed87bdf51fd552.svg\" alt=\"3x1 · strength left · Play Maker · sync e53263f4d9.e0ed87bdf5\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=string&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38178ac96c76ff1ad3100": {
+   "title": "Base · String · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/752722e6998ab709.svg\" alt=\"2x2 · strength left · Play Maker · sync 752722e699.aa6cde6f67\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/aa6cde6f67cd1b4b.svg\" alt=\"3x1 · strength left · Play Maker · sync 752722e699.aa6cde6f67\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=string&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3818db527ee31908108cd": {
+   "title": "Tite · Strangle · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/2a88332e349beb6b.svg\" alt=\"2x2 · strength left · Play Maker · sync 2a88332e34.73e222db7c\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/73e222db7c0bfe20.svg\" alt=\"3x1 · strength left · Play Maker · sync 2a88332e34.73e222db7c\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=strangle&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb38191bd41dc9feedcc492": {
+   "title": "Tite · Strangle · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/89243b27c1fc716b.svg\" alt=\"2x2 · strength left · Play Maker · sync 89243b27c1.6dba5545de\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/6dba5545de66bac3.svg\" alt=\"3x1 · strength left · Play Maker · sync 89243b27c1.6dba5545de\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=strangle&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3819494d3d7b94d57b338": {
+   "title": "Okie · Spill · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/8d4a0f2f12476556.svg\" alt=\"2x2 · strength left · Play Maker · sync 8d4a0f2f12.48bd045917\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/48bd045917fce740.svg\" alt=\"3x1 · strength left · Play Maker · sync 8d4a0f2f12.48bd045917\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=spill&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3819985d6fe799f19156c": {
+   "title": "Tite · King · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/8a9e3e9a9ab1eae1.svg\" alt=\"2x2 · strength left · Play Maker · sync 8a9e3e9a9a.18709a0fea\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/18709a0fea031e0a.svg\" alt=\"3x1 · strength left · Play Maker · sync 8a9e3e9a9a.18709a0fea\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=king&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3819b95cbf1bd0fffdba9": {
+   "title": "22i · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/35dff447a65b25a3.svg\" alt=\"2x2 · strength left · Play Maker · sync 35dff447a6.2d8cd5988e\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2d8cd5988e7dc5c9.svg\" alt=\"3x1 · strength left · Play Maker · sync 35dff447a6.2d8cd5988e\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=none&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb3819bb286d042905cdaa5": {
+   "title": "Tite · Spill · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/4ead782295111488.svg\" alt=\"2x2 · strength left · Play Maker · sync 4ead782295.4d51cf552a\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/4d51cf552aec3c6a.svg\" alt=\"3x1 · strength left · Play Maker · sync 4ead782295.4d51cf552a\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=spill&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381a189dccf0012021143": {
+   "title": "Okie · Spill · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/0ff989433091fa04.svg\" alt=\"2x2 · strength left · Play Maker · sync 0ff9894330.ef20fa04f2\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ef20fa04f2986421.svg\" alt=\"3x1 · strength left · Play Maker · sync 0ff9894330.ef20fa04f2\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=spill&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381a1b9b2e68edefbb294": {
+   "title": "Base · King · Bandit (6)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/dd325fa0a1c6382e.svg\" alt=\"2x2 · strength left · Play Maker · sync dd325fa0a1.844928d74c\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/844928d74c6ab07d.svg\" alt=\"3x1 · strength left · Play Maker · sync dd325fa0a1.844928d74c\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=king&amp;c=bandit&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381a38bc0f9377ceb47e6": {
+   "title": "Okie · King · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/e940fefc61536720.svg\" alt=\"2x2 · strength left · Play Maker · sync e940fefc61.9b4b29ddef\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9b4b29ddef038a33.svg\" alt=\"3x1 · strength left · Play Maker · sync e940fefc61.9b4b29ddef\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=king&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381a58182f102e2f698fd": {
+   "title": "Base · Spill · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/8cc2fb356fc7c05b.svg\" alt=\"2x2 · strength left · Play Maker · sync 8cc2fb356f.2740b57867\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2740b578675c4c22.svg\" alt=\"3x1 · strength left · Play Maker · sync 8cc2fb356f.2740b57867\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=spill&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381a69ce6cf3fe6902943": {
+   "title": "Tite · Strangle · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/17c7fd1adf0eeea3.svg\" alt=\"2x2 · strength left · Play Maker · sync 17c7fd1adf.37dcea6751\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/37dcea67512a5bfe.svg\" alt=\"3x1 · strength left · Play Maker · sync 17c7fd1adf.37dcea6751\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=strangle&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381aa83fce38be978e451": {
+   "title": "Okie · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/6588778cccc0d79e.svg\" alt=\"2x2 · strength left · Play Maker · sync 6588778ccc.7bafec928c\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/7bafec928c1897d2.svg\" alt=\"3x1 · strength left · Play Maker · sync 6588778ccc.7bafec928c\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=none&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381aca4b1cb97b6d73c5a": {
+   "title": "Okie · Strangle · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/c596799d3deec52b.svg\" alt=\"2x2 · strength left · Play Maker · sync c596799d3d.9a1b3f6d3b\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9a1b3f6d3b7e9adb.svg\" alt=\"3x1 · strength left · Play Maker · sync c596799d3d.9a1b3f6d3b\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=strangle&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381ae92c9f223767f04c7": {
+   "title": "22i · Spill · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/3bc184d9e101abec.svg\" alt=\"2x2 · strength left · Play Maker · sync 3bc184d9e1.5ec533b81c\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/5ec533b81c03b594.svg\" alt=\"3x1 · strength left · Play Maker · sync 3bc184d9e1.5ec533b81c\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=spill&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381af8c44e727c285b3b5": {
+   "title": "22i · King · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/b6eac808e16ab6b6.svg\" alt=\"2x2 · strength left · Play Maker · sync b6eac808e1.f309586df7\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f309586df7ff44e9.svg\" alt=\"3x1 · strength left · Play Maker · sync b6eac808e1.f309586df7\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=king&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381afabd7fa231a0f23ed": {
+   "title": "Okie · String · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/250682156a931621.svg\" alt=\"2x2 · strength left · Play Maker · sync 250682156a.9ba1acf048\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9ba1acf0484f77a7.svg\" alt=\"3x1 · strength left · Play Maker · sync 250682156a.9ba1acf048\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=string&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381b5beeaf92cf95604d1": {
+   "title": "Okie · Strangle · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/5d015c7e4fa965e5.svg\" alt=\"2x2 · strength left · Play Maker · sync 5d015c7e4f.dccbadf373\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/dccbadf3735a2586.svg\" alt=\"3x1 · strength left · Play Maker · sync 5d015c7e4f.dccbadf373\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=strangle&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381b6837efb1bca3c6401": {
+   "title": "22i · Strangle · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/b88d2a2ca3018e9c.svg\" alt=\"2x2 · strength left · Play Maker · sync b88d2a2ca3.561d7dcb9d\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/561d7dcb9d97c289.svg\" alt=\"3x1 · strength left · Play Maker · sync b88d2a2ca3.561d7dcb9d\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=strangle&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381ba916be5629ebdd3cf": {
+   "title": "22i · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/80ad80c515db75fb.svg\" alt=\"2x2 · strength left · Play Maker · sync 80ad80c515.c0b39aa220\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/c0b39aa220cd97ec.svg\" alt=\"3x1 · strength left · Play Maker · sync 80ad80c515.c0b39aa220\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=none&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381baa2d2c82d3b666820": {
+   "title": "Okie · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/83691a9ebe3b37fe.svg\" alt=\"2x2 · strength left · Play Maker · sync 83691a9ebe.5c7ece0e28\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/5c7ece0e285630bb.svg\" alt=\"3x1 · strength left · Play Maker · sync 83691a9ebe.5c7ece0e28\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=none&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381bc8639d885a8be01ff": {
+   "title": "Okie · String · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/f0d37ddf31b8959f.svg\" alt=\"2x2 · strength left · Play Maker · sync f0d37ddf31.ecac69f5b5\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ecac69f5b5e9fb3b.svg\" alt=\"3x1 · strength left · Play Maker · sync f0d37ddf31.ecac69f5b5\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=string&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381bcb155c72df27e85f4": {
+   "title": "Okie · Spill · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/540b16e7e1c85379.svg\" alt=\"2x2 · strength left · Play Maker · sync 540b16e7e1.25b2eaa4b0\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/25b2eaa4b0c4ed7b.svg\" alt=\"3x1 · strength left · Play Maker · sync 540b16e7e1.25b2eaa4b0\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=spill&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381c09f3ad3b2ccc8fa24": {
+   "title": "Okie · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/264ce2d9e2cee5d3.svg\" alt=\"2x2 · strength left · Play Maker · sync 264ce2d9e2.15e7c454e5\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/15e7c454e52a6d19.svg\" alt=\"3x1 · strength left · Play Maker · sync 264ce2d9e2.15e7c454e5\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=none&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381c3ba83dfff634fd02e": {
+   "title": "22i · Strangle · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/8a485ccebb92fb50.svg\" alt=\"2x2 · strength left · Play Maker · sync 8a485ccebb.e750b69239\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e750b69239657516.svg\" alt=\"3x1 · strength left · Play Maker · sync 8a485ccebb.e750b69239\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=strangle&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381c8a073f4fe82446b4b": {
+   "title": "22i · Spill · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/9ec3a9cc02d49475.svg\" alt=\"2x2 · strength left · Play Maker · sync 9ec3a9cc02.4c1f2e2f83\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/4c1f2e2f83a12e77.svg\" alt=\"3x1 · strength left · Play Maker · sync 9ec3a9cc02.4c1f2e2f83\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=spill&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381ca8ecccc034327985a": {
+   "title": "Tite · Spill · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/2782ee65f79a500c.svg\" alt=\"2x2 · strength left · Play Maker · sync 2782ee65f7.f23d4f0f21\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f23d4f0f21b9fde6.svg\" alt=\"3x1 · strength left · Play Maker · sync 2782ee65f7.f23d4f0f21\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=spill&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381cca7f1fa3a07f47d86": {
+   "title": "22i · String · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/8fd3cac1a30a0644.svg\" alt=\"2x2 · strength left · Play Maker · sync 8fd3cac1a3.76a7b0ab78\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/76a7b0ab788d57cc.svg\" alt=\"3x1 · strength left · Play Maker · sync 8fd3cac1a3.76a7b0ab78\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=string&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381cf9c8af52c093157ff": {
+   "title": "Base · String · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/850e9284e584a1c1.svg\" alt=\"2x2 · strength left · Play Maker · sync 850e9284e5.5714b3af2a\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/5714b3af2aa57881.svg\" alt=\"3x1 · strength left · Play Maker · sync 850e9284e5.5714b3af2a\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=string&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381dc9841e2a7c41c5364": {
+   "title": "Okie · Spill · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/d8bbbdb6756375e8.svg\" alt=\"2x2 · strength left · Play Maker · sync d8bbbdb675.de726e26d6\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/de726e26d6c9d146.svg\" alt=\"3x1 · strength left · Play Maker · sync d8bbbdb675.de726e26d6\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=spill&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381ddac47c9f8b8401c1d": {
+   "title": "22i · King · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/63942e390f5138a0.svg\" alt=\"2x2 · strength left · Play Maker · sync 63942e390f.9bf4badcfc\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9bf4badcfc46f19f.svg\" alt=\"3x1 · strength left · Play Maker · sync 63942e390f.9bf4badcfc\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=king&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381df996ce91470156c3a": {
+   "title": "Base · Spill · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/0a1acb0b5ddf2d29.svg\" alt=\"2x2 · strength left · Play Maker · sync 0a1acb0b5d.a20a9bc690\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a20a9bc690648b72.svg\" alt=\"3x1 · strength left · Play Maker · sync 0a1acb0b5d.a20a9bc690\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=spill&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381e68809e47d77ed2a70": {
+   "title": "Tite · String · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/329fe332ddbb0dff.svg\" alt=\"2x2 · strength left · Play Maker · sync 329fe332dd.420753ac82\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/420753ac8262680d.svg\" alt=\"3x1 · strength left · Play Maker · sync 329fe332dd.420753ac82\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=string&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381e68f1ec707c66f4a8a": {
+   "title": "Tite · String · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/3d00e299ce6c4872.svg\" alt=\"2x2 · strength left · Play Maker · sync 3d00e299ce.d1d1a75d13\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d1d1a75d132bfdbe.svg\" alt=\"3x1 · strength left · Play Maker · sync 3d00e299ce.d1d1a75d13\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=string&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381e991d8c35f339c7b06": {
+   "title": "22i · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:37:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/f4dab67bf913a87a.svg\" alt=\"2x2 · strength left · Play Maker · sync f4dab67bf9.f73640f894\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f73640f894dbd74a.svg\" alt=\"3x1 · strength left · Play Maker · sync f4dab67bf9.f73640f894\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=none&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381ef9f76c1b99de7764b": {
+   "title": "Okie · King · Bandit (6)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/55997684802896b4.svg\" alt=\"2x2 · strength left · Play Maker · sync 5599768480.93827e6fd5\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/93827e6fd5c0f391.svg\" alt=\"3x1 · strength left · Play Maker · sync 5599768480.93827e6fd5\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=king&amp;c=bandit&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381efbecade290b7adcda": {
+   "title": "Base · 3R (Roll)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/9da57a755b84dd90.svg\" alt=\"2x2 · strength left · Play Maker · sync 9da57a755b.3f3e820955\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3f3e820955c48f8a.svg\" alt=\"3x1 · strength left · Play Maker · sync 9da57a755b.3f3e820955\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=none&amp;c=3r&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381f0a599cbd28794ffd2": {
+   "title": "Base · Strangle · 1",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/a0a655d7f71e4d39.svg\" alt=\"2x2 · strength left · Play Maker · sync a0a655d7f7.9c33660357\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/9c33660357356eb7.svg\" alt=\"3x1 · strength left · Play Maker · sync a0a655d7f7.9c33660357\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=strangle&amp;c=1&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381f19996dc8c52b91477": {
+   "title": "22i · String · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/91120c50c0a65c40.svg\" alt=\"2x2 · strength left · Play Maker · sync 91120c50c0.f88f81606d\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f88f81606dff7ab0.svg\" alt=\"3x1 · strength left · Play Maker · sync 91120c50c0.f88f81606d\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=22i&amp;p=string&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381f1b50de9cc9d4ccfeb": {
+   "title": "Base · Strangle · Z (Zombie)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/5cdacbf8643d681f.svg\" alt=\"2x2 · strength left · Play Maker · sync 5cdacbf864.97cfd925fb\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/97cfd925fbdd28b2.svg\" alt=\"3x1 · strength left · Play Maker · sync 5cdacbf864.97cfd925fb\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=strangle&amp;c=zombie&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381f4bb73e98beb589fa1": {
+   "title": "Okie · Strangle · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/760a77731a7c7e4f.svg\" alt=\"2x2 · strength left · Play Maker · sync 760a77731a.f02510c5a1\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f02510c5a1c99ee4.svg\" alt=\"3x1 · strength left · Play Maker · sync 760a77731a.f02510c5a1\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=okie&amp;p=strangle&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381f8a90cd17b2ca29710": {
+   "title": "Tite · Strangle · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:36:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/120d2b3f8bd47fb8.svg\" alt=\"2x2 · strength left · Play Maker · sync 120d2b3f8b.3e424ca937\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3e424ca937b4e711.svg\" alt=\"3x1 · strength left · Play Maker · sync 120d2b3f8b.3e424ca937\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=tite&amp;p=strangle&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
+  },
+  "44744ee9fcb381f9b474d44e7ca00a99": {
+   "title": "Base · 3 (Match)",
+   "icon": "🧩",
+   "edited": "2026-12-31T23:35:00.000Z",
+   "html": "<figure><img loading=\"lazy\" src=\"img/ef711b60ac3f38b8.svg\" alt=\"2x2 · strength left · Play Maker · sync ef711b60ac.fdec5a1b26\"><figcaption>2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/fdec5a1b265a8618.svg\" alt=\"3x1 · strength left · Play Maker · sync ef711b60ac.fdec5a1b26\"><figcaption>3x1 · strength left · Play Maker</figcaption></figure><p><a href=\"https://chonkrates.github.io/huskies-playbook/?f=base&amp;p=none&amp;c=3m&amp;o=2x2&amp;s=L\">Open in the Play Maker →</a></p>"
   }
  },
  "dbs": {
   "43444ee9fcb381b7a40dc02ca543b612": {
-   "title": "Calls",
+   "title": "Call Matrix",
    "rows": [
     {
      "id": "43444ee9fcb3813680fccb78123b5f6d",
@@ -2377,6 +2845,10 @@
    149343
   ],
   [
+   "00c0df283d4fbaa8.svg",
+   23407
+  ],
+  [
    "00f9dbb19441c9e8.jpg",
    67197
   ],
@@ -2393,6 +2865,10 @@
    19105
   ],
   [
+   "05323da3ee17b5b2.svg",
+   23252
+  ],
+  [
    "05375816d1698b1a.jpg",
    62573
   ],
@@ -2405,8 +2881,20 @@
    69627
   ],
   [
+   "0a1acb0b5ddf2d29.svg",
+   24350
+  ],
+  [
    "0b28778b972393b2.jpg",
    137657
+  ],
+  [
+   "0c3daa3ec51e103d.svg",
+   20777
+  ],
+  [
+   "0c8be554690d5e80.svg",
+   23439
   ],
   [
    "0d11c425bda08827.jpg",
@@ -2415,6 +2903,10 @@
   [
    "0d3ea681dbd6f610.jpg",
    72753
+  ],
+  [
+   "0d45ea555bad001f.svg",
+   24302
   ],
   [
    "0d98638c19642d3e.svg",
@@ -2437,6 +2929,14 @@
    101675
   ],
   [
+   "0fb649e19aa7e1a6.svg",
+   23532
+  ],
+  [
+   "0ff989433091fa04.svg",
+   23472
+  ],
+  [
    "10cf63dc6f29961b.jpg",
    128917
   ],
@@ -2445,8 +2945,24 @@
    67438
   ],
   [
+   "120d2b3f8bd47fb8.svg",
+   24107
+  ],
+  [
    "12e6e03c19f92f3b.jpg",
    98490
+  ],
+  [
+   "1418b43e4dfcd680.svg",
+   24360
+  ],
+  [
+   "1425484e6d7cad41.svg",
+   24278
+  ],
+  [
+   "148286a1bc0ff7cd.svg",
+   23547
   ],
   [
    "156dcfbda00720af.jpg",
@@ -2459,6 +2975,14 @@
   [
    "15d789d33fe897a5.jpg",
    71706
+  ],
+  [
+   "15e7c454e52a6d19.svg",
+   20567
+  ],
+  [
+   "165356b820bb34a3.svg",
+   20869
   ],
   [
    "169b8603c3dd0fc3.jpg",
@@ -2475,6 +2999,18 @@
   [
    "179044e8bc576c72.jpg",
    86622
+  ],
+  [
+   "17c7fd1adf0eeea3.svg",
+   20785
+  ],
+  [
+   "18709a0fea031e0a.svg",
+   20932
+  ],
+  [
+   "18f357988df67de4.svg",
+   24296
   ],
   [
    "1958eedacf578e70.jpg",
@@ -2521,6 +3057,14 @@
    79422
   ],
   [
+   "1cb42ce187a9a888.svg",
+   23324
+  ],
+  [
+   "1d582632df9765a3.svg",
+   23326
+  ],
+  [
    "1d58f6b3ce236dcd.jpg",
    73285
   ],
@@ -2565,8 +3109,32 @@
    51110
   ],
   [
+   "250682156a931621.svg",
+   20733
+  ],
+  [
+   "251af6823f6ddd73.svg",
+   20912
+  ],
+  [
+   "25b2eaa4b0c4ed7b.svg",
+   20737
+  ],
+  [
+   "264ce2d9e2cee5d3.svg",
+   20561
+  ],
+  [
    "26dfa6680d4d84cf.jpg",
    77123
+  ],
+  [
+   "2740b578675c4c22.svg",
+   23669
+  ],
+  [
+   "2782ee65f79a500c.svg",
+   20793
   ],
   [
    "2795d84881751c5e.jpg",
@@ -2577,6 +3145,10 @@
    18515
   ],
   [
+   "28c5d5dc540c4f01.svg",
+   23746
+  ],
+  [
    "299b7dcee44063c9.jpg",
    31378
   ],
@@ -2585,12 +3157,24 @@
    18190
   ],
   [
+   "2a88332e349beb6b.svg",
+   23270
+  ],
+  [
    "2c6844b88dca94cd.jpg",
    118220
   ],
   [
    "2c9f37257c699a42.svg",
    18113
+  ],
+  [
+   "2d8cd5988e7dc5c9.svg",
+   24170
+  ],
+  [
+   "2df57a518ed740c5.svg",
+   23651
   ],
   [
    "2ec282f40b87d4a1.jpg",
@@ -2605,12 +3189,24 @@
    88815
   ],
   [
+   "329fe332ddbb0dff.svg",
+   23685
+  ],
+  [
    "32ca9c2be2703d58.jpg",
    71195
   ],
   [
+   "35dff447a65b25a3.svg",
+   24234
+  ],
+  [
    "36543901f09d5a9b.jpg",
    67691
+  ],
+  [
+   "37dcea67512a5bfe.svg",
+   20791
   ],
   [
    "389bf2f120f458b1.jpg",
@@ -2629,8 +3225,16 @@
    72243
   ],
   [
+   "3bc184d9e101abec.svg",
+   24351
+  ],
+  [
    "3c0a54d63f870d92.jpg",
    55935
+  ],
+  [
+   "3d00e299ce6c4872.svg",
+   20795
   ],
   [
    "3d394cb66b1a877a.jpg",
@@ -2639,6 +3243,10 @@
   [
    "3e29263c400ec2d5.jpg",
    89782
+  ],
+  [
+   "3e424ca937b4e711.svg",
+   24040
   ],
   [
    "3e47b997b22060bc.jpg",
@@ -2661,12 +3269,20 @@
    133181
   ],
   [
+   "420753ac8262680d.svg",
+   23687
+  ],
+  [
    "42a47d76fd5a0cf0.jpg",
    75526
   ],
   [
    "42b8a00253fc09d7.jpg",
    92238
+  ],
+  [
+   "42bd4a15866022c6.svg",
+   20796
   ],
   [
    "441d959d7f9f4f13.jpg",
@@ -2697,6 +3313,10 @@
    136939
   ],
   [
+   "476826e980dff870.svg",
+   24384
+  ],
+  [
    "479200f60ef81ef1.jpg",
    13455
   ],
@@ -2705,8 +3325,20 @@
    73330
   ],
   [
+   "48bd045917fce740.svg",
+   23631
+  ],
+  [
+   "49875c1a9d5b6599.svg",
+   23622
+  ],
+  [
    "49ba497c077741aa.jpg",
    86671
+  ],
+  [
+   "4a1cb28010f36983.svg",
+   23783
   ],
   [
    "4ac1dcb5bcfe2306.jpg",
@@ -2717,8 +3349,20 @@
    145201
   ],
   [
+   "4c1f2e2f83a12e77.svg",
+   20811
+  ],
+  [
    "4d41985fd9ee3152.jpg",
    73440
+  ],
+  [
+   "4d51cf552aec3c6a.svg",
+   23696
+  ],
+  [
+   "4ead782295111488.svg",
+   23694
   ],
   [
    "4fdc0823c600bd3f.jpg",
@@ -2745,6 +3389,10 @@
    95220
   ],
   [
+   "540b16e7e1c85379.svg",
+   20731
+  ],
+  [
    "55997684802896b4.svg",
    23230
   ],
@@ -2753,8 +3401,16 @@
    138139
   ],
   [
+   "561d7dcb9d97c289.svg",
+   20795
+  ],
+  [
    "56c49df762bbf146.jpg",
    71365
+  ],
+  [
+   "5714b3af2aa57881.svg",
+   23526
   ],
   [
    "57f75a969e86e321.jpg",
@@ -2769,12 +3425,32 @@
    120577
   ],
   [
+   "5c7ece0e285630bb.svg",
+   24098
+  ],
+  [
+   "5cdacbf8643d681f.svg",
+   23379
+  ],
+  [
+   "5d015c7e4fa965e5.svg",
+   23211
+  ],
+  [
    "5d06265ea52027d7.jpg",
    71586
   ],
   [
    "5d305852384018aa.jpg",
    73152
+  ],
+  [
+   "5ec533b81c03b594.svg",
+   24287
+  ],
+  [
+   "5f559cf948212bac.svg",
+   24369
   ],
   [
    "600bfdf16205a689.jpg",
@@ -2789,6 +3465,14 @@
    18517
   ],
   [
+   "634f1f17868cb358.svg",
+   23548
+  ],
+  [
+   "63942e390f5138a0.svg",
+   23305
+  ],
+  [
    "64d98ea8e4f923d8.jpg",
    135183
   ],
@@ -2801,6 +3485,10 @@
    72917
   ],
   [
+   "6588778cccc0d79e.svg",
+   23329
+  ],
+  [
    "67e53296c688fc7d.jpg",
    85538
   ],
@@ -2809,12 +3497,20 @@
    122437
   ],
   [
+   "6883d88024581744.svg",
+   23620
+  ],
+  [
    "689bc6c2b386406c.jpg",
    135674
   ],
   [
    "68d6262fd3ab9de8.jpg",
    72651
+  ],
+  [
+   "68d779c62fe3a7a7.svg",
+   23511
   ],
   [
    "6ae24d23afa8a6aa.jpg",
@@ -2829,12 +3525,28 @@
    155800
   ],
   [
+   "6c80b3cfdaadbe99.svg",
+   24209
+  ],
+  [
    "6d124fc5026d601d.jpg",
    130443
   ],
   [
+   "6dba5545de66bac3.svg",
+   23408
+  ],
+  [
+   "6e22257f12566e0a.svg",
+   20771
+  ],
+  [
    "6e5b912ba64094da.jpg",
    97821
+  ],
+  [
+   "6e9787934df46e13.svg",
+   23411
   ],
   [
    "6f69698e8a4b41cb.jpg",
@@ -2845,6 +3557,10 @@
    23537
   ],
   [
+   "71b59bf1deaa206b.svg",
+   23272
+  ],
+  [
    "730826e633aa2602.jpg",
    78483
   ],
@@ -2853,12 +3569,28 @@
    135216
   ],
   [
+   "73e222db7c0bfe20.svg",
+   23271
+  ],
+  [
+   "752722e6998ab709.svg",
+   24365
+  ],
+  [
    "7608ac4e92ac4938.jpg",
    133131
   ],
   [
+   "760a77731a7c7e4f.svg",
+   24048
+  ],
+  [
    "761e00aa2f72a56c.jpg",
    113162
+  ],
+  [
+   "76a7b0ab788d57cc.svg",
+   23515
   ],
   [
    "774814ee2f8e52ca.jpg",
@@ -2873,12 +3605,24 @@
    71892
   ],
   [
+   "7b9cce456953477a.svg",
+   23533
+  ],
+  [
+   "7bafec928c1897d2.svg",
+   23330
+  ],
+  [
    "7d1230cad1941cfb.jpg",
    70035
   ],
   [
    "7e0f0ecd464cfbd4.jpg",
    88459
+  ],
+  [
+   "7e381c779396e38b.svg",
+   23304
   ],
   [
    "7f0d3850513b09b6.jpg",
@@ -2897,6 +3641,10 @@
    97580
   ],
   [
+   "80ad80c515db75fb.svg",
+   23532
+  ],
+  [
    "80bbbadc1ba5d83b.jpg",
    67219
   ],
@@ -2905,20 +3653,60 @@
    78970
   ],
   [
+   "8228308eab0f5951.svg",
+   23269
+  ],
+  [
    "82e409d24460c08c.jpg",
    74171
+  ],
+  [
+   "83691a9ebe3b37fe.svg",
+   24166
+  ],
+  [
+   "844928d74c6ab07d.svg",
+   23269
   ],
   [
    "84ec14de777f1354.jpg",
    70121
   ],
   [
+   "850e9284e584a1c1.svg",
+   23529
+  ],
+  [
+   "856fe5e00637236f.svg",
+   20769
+  ],
+  [
    "8574cb63684edcb2.jpg",
    114905
   ],
   [
+   "879e484219deffea.svg",
+   23660
+  ],
+  [
    "88de332f2c96948f.jpg",
    122108
+  ],
+  [
+   "89243b27c1fc716b.svg",
+   23406
+  ],
+  [
+   "89293626435ac5a1.svg",
+   24317
+  ],
+  [
+   "8a485ccebb92fb50.svg",
+   23537
+  ],
+  [
+   "8a9e3e9a9ab1eae1.svg",
+   20926
   ],
   [
    "8b0cad2b6dd08a2e.jpg",
@@ -2933,6 +3721,14 @@
    66317
   ],
   [
+   "8cc2fb356fc7c05b.svg",
+   23667
+  ],
+  [
+   "8d4a0f2f12476556.svg",
+   23629
+  ],
+  [
    "8e25d1953793858c.jpg",
    137744
   ],
@@ -2945,8 +3741,28 @@
    73033
   ],
   [
+   "8fd3cac1a30a0644.svg",
+   23519
+  ],
+  [
+   "8ff57e6274c704b0.svg",
+   23342
+  ],
+  [
+   "90cbdf8cb61c8bd1.svg",
+   20802
+  ],
+  [
+   "91120c50c0a65c40.svg",
+   23674
+  ],
+  [
    "9210414efe4a77c1.jpg",
    136025
+  ],
+  [
+   "924c18eab24158e7.svg",
+   23763
   ],
   [
    "924e89f0edf20b9d.jpg",
@@ -2961,12 +3777,24 @@
    23232
   ],
   [
+   "957ba0f39f41ecd6.svg",
+   23658
+  ],
+  [
    "96a3a66492aaa0a1.jpg",
    63063
   ],
   [
+   "976e3fcc1a0d5a18.svg",
+   23249
+  ],
+  [
    "9799d523295379f6.jpg",
    148610
+  ],
+  [
+   "97cfd925fbdd28b2.svg",
+   23381
   ],
   [
    "9828e29ff4da870a.jpg",
@@ -2977,20 +3805,64 @@
    81880
   ],
   [
+   "9a1b3f6d3b7e9adb.svg",
+   20730
+  ],
+  [
    "9a85ab01e9ef2e7f.jpg",
    97633
+  ],
+  [
+   "9af77008592a1986.svg",
+   20875
+  ],
+  [
+   "9b4b29ddef038a33.svg",
+   23718
+  ],
+  [
+   "9ba1acf0484f77a7.svg",
+   20739
+  ],
+  [
+   "9bf4badcfc46f19f.svg",
+   23307
+  ],
+  [
+   "9c33660357356eb7.svg",
+   20767
   ],
   [
    "9da57a755b84dd90.svg",
    23397
   ],
   [
+   "9ec3a9cc02d49475.svg",
+   20805
+  ],
+  [
+   "a0a655d7f71e4d39.svg",
+   20761
+  ],
+  [
    "a1bde9368411cf67.jpg",
    135707
   ],
   [
+   "a20a9bc690648b72.svg",
+   24282
+  ],
+  [
    "a20c7676f12a5cd5.svg",
    19005
+  ],
+  [
+   "a3e402dd230a3d2e.svg",
+   23755
+  ],
+  [
+   "a51d58180b9532c8.svg",
+   23738
   ],
   [
    "a7338cfc84285743.jpg",
@@ -3005,12 +3877,32 @@
    117341
   ],
   [
+   "a9dc5aba42650f80.svg",
+   23306
+  ],
+  [
    "a9e414409f755331.jpg",
    65545
   ],
   [
+   "aa6cde6f67cd1b4b.svg",
+   24297
+  ],
+  [
+   "aaa3a8325446fb17.svg",
+   23649
+  ],
+  [
+   "ab6b5b477aa7aa54.svg",
+   20775
+  ],
+  [
    "ab74855c631c5da4.jpg",
    85475
+  ],
+  [
+   "ab9fd02d4c6b02a7.svg",
+   20673
   ],
   [
    "ac02865d610e5e84.jpg",
@@ -3037,8 +3929,16 @@
    109676
   ],
   [
+   "aebeb44e7d5c74bc.svg",
+   23524
+  ],
+  [
    "af51bdd15c39b46a.jpg",
    79172
+  ],
+  [
+   "b04af65801545915.svg",
+   23344
   ],
   [
    "b20ed66c562e7c83.jpg",
@@ -3057,8 +3957,16 @@
    93506
   ],
   [
+   "b5f3e5ce3435bfa8.svg",
+   23775
+  ],
+  [
    "b695a36cdaafa9af.svg",
    18431
+  ],
+  [
+   "b6eac808e16ab6b6.svg",
+   20902
   ],
   [
    "b846aab1fe12a83a.jpg",
@@ -3069,8 +3977,16 @@
    75052
   ],
   [
+   "b88d2a2ca3018e9c.svg",
+   20789
+  ],
+  [
    "b98cc28ca682b6cf.jpg",
    119301
+  ],
+  [
+   "ba3a0e6ed40aaa26.svg",
+   23528
   ],
   [
    "ba43bf2779fbe7fe.jpg",
@@ -3089,16 +4005,36 @@
    80107
   ],
   [
+   "bdbf9f7910efe32b.svg",
+   23473
+  ],
+  [
    "c00177b5fd38376c.jpg",
    86269
+  ],
+  [
+   "c0b39aa220cd97ec.svg",
+   23534
   ],
   [
    "c1d85b05c5369eba.jpg",
    114466
   ],
   [
+   "c26a6ab199017c1f.svg",
+   24342
+  ],
+  [
    "c3e08b22e40577c8.jpg",
    137386
+  ],
+  [
+   "c4e7cdf9a68ada2b.svg",
+   24088
+  ],
+  [
+   "c596799d3deec52b.svg",
+   20724
   ],
   [
    "c5e60f79c2681bb4.jpg",
@@ -3131,6 +4067,10 @@
   [
    "cbc3f59c09f2f9c4.jpg",
    111625
+  ],
+  [
+   "ccd263ce6386f360.svg",
+   23440
   ],
   [
    "ccf9c71bea308b69.jpg",
@@ -3169,6 +4109,10 @@
    153086
   ],
   [
+   "d1d1a75d132bfdbe.svg",
+   20801
+  ],
+  [
    "d33fc011ba4989e9.jpg",
    79156
   ],
@@ -3183,6 +4127,10 @@
   [
    "d47dca6b33e0c685.jpg",
    108605
+  ],
+  [
+   "d5999c2742f96c5c.svg",
+   23267
   ],
   [
    "d5c8fe886973c783.jpg",
@@ -3205,16 +4153,44 @@
    20631
   ],
   [
+   "d8bbbdb6756375e8.svg",
+   24309
+  ],
+  [
+   "daa58b8fccd74369.svg",
+   20906
+  ],
+  [
+   "db4490f3812b3083.svg",
+   24020
+  ],
+  [
    "db7eea90f27ec489.svg",
    18137
+  ],
+  [
+   "dc00490ab4c431cf.svg",
+   23274
   ],
   [
    "dc0c62195ceedc41.jpg",
    82519
   ],
   [
+   "dccbadf3735a2586.svg",
+   23212
+  ],
+  [
+   "dd325fa0a1c6382e.svg",
+   23267
+  ],
+  [
    "de3663f12450a50a.jpg",
    83976
+  ],
+  [
+   "de726e26d6c9d146.svg",
+   24241
   ],
   [
    "debd852919a378c5.jpg",
@@ -3223,6 +4199,10 @@
   [
    "dfda881ea2cef689.jpg",
    71070
+  ],
+  [
+   "e0ed87bdf51fd552.svg",
+   23488
   ],
   [
    "e18eda50e50221ea.jpg",
@@ -3245,6 +4225,14 @@
    122028
   ],
   [
+   "e3eafb11b0a018e3.svg",
+   23590
+  ],
+  [
+   "e53263f4d90948a3.svg",
+   23487
+  ],
+  [
    "e542eeb38fe0375a.jpg",
    61885
   ],
@@ -3261,12 +4249,20 @@
    118639
   ],
   [
+   "e750b69239657516.svg",
+   23533
+  ],
+  [
    "e8d69a803ca4914e.jpg",
    78379
   ],
   [
    "e90dceb8d29a0167.jpg",
    122117
+  ],
+  [
+   "e940fefc61536720.svg",
+   23726
   ],
   [
    "e94ecf237567086a.jpg",
@@ -3285,6 +4281,22 @@
    87506
   ],
   [
+   "ea0cac42a6c59458.svg",
+   23588
+  ],
+  [
+   "eb367e0ffc6a9959.svg",
+   23475
+  ],
+  [
+   "ecac69f5b5e9fb3b.svg",
+   24256
+  ],
+  [
+   "ef20fa04f2986421.svg",
+   23473
+  ],
+  [
    "ef2ac15637e6f7c0.jpg",
    130684
   ],
@@ -3301,8 +4313,24 @@
    18086
   ],
   [
+   "f02510c5a1c99ee4.svg",
+   23980
+  ],
+  [
+   "f0430ca68fa167b4.svg",
+   24276
+  ],
+  [
+   "f0d37ddf31b8959f.svg",
+   24324
+  ],
+  [
    "f1c5119b63e3027d.jpg",
    95892
+  ],
+  [
+   "f23d4f0f21b9fde6.svg",
+   20799
   ],
   [
    "f2a8d38947d91c06.jpg",
@@ -3311,6 +4339,10 @@
   [
    "f2e0c0292a23e46f.jpg",
    122403
+  ],
+  [
+   "f309586df7ff44e9.svg",
+   20908
   ],
   [
    "f3e4ab8684362073.jpg",
@@ -3325,6 +4357,10 @@
    102226
   ],
   [
+   "f4dab67bf913a87a.svg",
+   20649
+  ],
+  [
    "f59b856b23acf661.jpg",
    79103
   ],
@@ -3337,12 +4373,24 @@
    109580
   ],
   [
+   "f73640f894dbd74a.svg",
+   20655
+  ],
+  [
+   "f73f6c1235b42350.svg",
+   20679
+  ],
+  [
    "f7e179bd6a232488.jpg",
    70617
   ],
   [
    "f84131a96cd887fe.jpg",
    104686
+  ],
+  [
+   "f88f81606dff7ab0.svg",
+   23676
   ],
   [
    "f99c6b34fd628745.svg",
@@ -3355,6 +4403,10 @@
   [
    "fb8c453c499e7bac.jpg",
    101960
+  ],
+  [
+   "fc2630ce3f45d475.svg",
+   23514
   ],
   [
    "fd44446a7d31495d.jpg",
