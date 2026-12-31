@@ -22,7 +22,7 @@ export function testedCombos(E){
 export async function syncCombos({api,upload,hash,pageId,log,DRY}){
   return async function(E){
     const combos=testedCombos(E); let made=0,upd=0,same=0,gone=0,failed=0;
-    if(DRY){ for(const k of combos)log(`[dry] combo ${k.title}`); log(`[dry] ${combos.length} combos`); return {failed:0}; }
+    if(DRY){ for(const k of combos)log(`[dry] combo ${k.title}`); log(`[dry] ${combos.length} combos`); return {failed:0,combos,idOf:{}}; }
     const list=async id=>{let all=[],cur; do{const r=await api('GET',`/blocks/${id}/children?page_size=100${cur?'&start_cursor='+cur:''}`); all=all.concat(r.results); cur=r.has_more?r.next_cursor:null;}while(cur); return all;};
     const txt=b=>((b[b.type]||{}).rich_text||[]).map(x=>x.plain_text).join('');
     // the managed region of a card: everything after our heading
@@ -86,6 +86,6 @@ export async function syncCombos({api,upload,hash,pageId,log,DRY}){
       }catch(e){failed++;log(`✗ links on ${card}: ${e.message}`);}
     }
     log(`combos – created ${made}, redrawn ${upd}, up to date ${same}, removed ${gone}, failed ${failed}`);
-    return {failed};
+    return {failed,combos,idOf};
   };
 }
