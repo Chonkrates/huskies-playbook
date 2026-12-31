@@ -2,7 +2,6 @@
 // Env: NOTION_TOKEN (integration secret). DRY_RUN=1 only writes the SVGs to ./sync-out.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 import { loadEngine, diagramsFor, allCalls } from './engine-node.mjs';
-import { syncCombos } from './notion-combos.mjs';
 import { syncMainPages } from './notion-mainpages.mjs';
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
 const E=loadEngine(ROOT); const DRY=!!process.env.DRY_RUN; const TOKEN=process.env.NOTION_TOKEN;
@@ -54,8 +53,6 @@ for(const [kind,key,call] of allCalls(E.PB)){
   }catch(e){failed++;console.error(`✗ ${call.name}: ${e.message}`);}
 }
 console.log(`done – updated ${changed}, up to date ${skipped}, failed ${failed}`);
-// combo sub-pages (front · stunt/blitz · coverage, ✓ in the call matrix)
-const runCombos=await syncCombos({api,upload,hash,pageId,DRY,log:m=>(m.startsWith('✗')?console.error:console.log)(m)});
-const cr=await runCombos(E); failed+=cr.failed;
-const mr=await syncMainPages({E,api,upload,hash,pageId,DRY,diagramsFor,allCalls,combos:cr.combos,idOf:cr.idOf,log:m=>(m.startsWith('✗')?console.error:console.log)(m)}); failed+=mr.failed;
+// sub-page per call under the main pages
+const mr=await syncMainPages({E,api,upload,hash,pageId,DRY,diagramsFor,allCalls,log:m=>(m.startsWith('✗')?console.error:console.log)(m)}); failed+=mr.failed;
 if(failed)process.exit(1);
