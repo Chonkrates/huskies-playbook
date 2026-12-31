@@ -98,7 +98,7 @@ function render(fk,pk,ck){
  const anim={};
  for(const m of moves){const p=pl_[m.id]; anim[m.id]={phase:m.delayed?'delayed':'snap',seq:m.seq,pts:m.delayed?[[p.x,p.y],[m.g.x+side('W')*14,OLY+6],[m.g.x,64]]:[[p.x,p.y],[m.g.x,71]]};}
  for(const id in fit)anim[id]={phase:'fit',pts:[[pl_[id].x,pl_[id].y],[fit[id].x,OLY+4]]};
- return {anim,svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name,jobs};
+ return {anim,svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 ${H}" width="720" height="${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name,jobs};
 }
 
 // ---------- PASS VIEW (coverage layer, compact field) ----------
@@ -327,5 +327,5 @@ function renderPass(fk,pk,ck,ok){
   if(rush[id]){const q=rush[id],T=[mx(q.x),my(-2.6)+(q.seq?12:4)]; anim[id]={phase:q.delayed?'delayed':'snap',seq:q.seq,pts:q.delayed?[at,[mx(q.x+(STR==='L'?1:-1)*0.8),my(0.2)],T]:[at,T]};}
   else if(zone[id]&&zone[id][0]!=='lane')anim[id]={phase:'snap',drop:true,pts:[at,[mx(ZX(zone[id][0],zone[id][1])),my(zone[id][2]-1.5)]]};
   else if(man[id]||zone[id])anim[id]={phase:'snap',lock:true,pts:[at]};}
- return {anim,svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name,jobs,rushN:Object.keys(rush).length};
+ return {anim,svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name,jobs,rushN:Object.keys(rush).length};
 }
