@@ -8,9 +8,10 @@ const E=loadEngine(ROOT); const DRY=!!process.env.DRY_RUN; const TOKEN=process.e
 const API='https://api.notion.com/v1', V='2022-06-28';
 const H=()=>({Authorization:`Bearer ${TOKEN}`,'Notion-Version':V});
 async function api(method,url,body){
-  for(let t=0;t<4;t++){
+  for(let t=0;t<10;t++){
+    await new Promise(z=>setTimeout(z,350));  // Notion allows ~3 requests per second
     const r=await fetch(API+url,{method,headers:{...H(),'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});
-    if(r.status===429){await new Promise(z=>setTimeout(z,1500*(t+1)));continue;}
+    if(r.status===429||r.status>=500){const ra=+r.headers.get('retry-after')||0; await new Promise(z=>setTimeout(z,Math.max(ra*1000,2000*(t+1))));continue;}
     const j=await r.json(); if(!r.ok)throw new Error(`${method} ${url}: ${r.status} ${JSON.stringify(j)}`); return j; }
   throw new Error('rate limited');
 }
