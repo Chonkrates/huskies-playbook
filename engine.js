@@ -1,8 +1,20 @@
 // Huskies Defence – play engine (rules + SVG drawing). Shared by the Play Maker, the matrix and the Notion sync.
 
 const C=360,LOS=112,OLY=104,TECHY=140,GAPY=80,Z=1.2,G="#8C9198",PILL="#26272B",RING="#F4F5F6";
-const TOFF={'0':0,'1':17,'2i':47,'2':64,'3':81,'4i':111,'4':128,'5':145,'6i':173,'6':190,'7':207,'8i':228,'8':245,'9':262};
-const GOFF={A:32,B:96,C:158,D:220};
+// ---- GRID ----------------------------------------------------------------------------------------
+// 1 column = 1/3 of an offensive lineman. Every player in the box owns 3 columns (inside shade | head-up | outside shade),
+// a split between two players = 2 columns -> one player step = 5 columns. Gaps are the 2 split columns.
+// Techniques: C 0/1 · G 2i/2/3 · T 4i/4/5 · TE 6i/6/7 · wing 8i/8/9.   Depth: yards everywhere.
+const COL=0.42;          // yards per column (player step 5 cols = 2.1 yds)
+const PXC=12.8;          // run view: pixels per column
+const TCOL={'0':0,'1':1,'2i':4,'2':5,'3':6,'4i':9,'4':10,'5':11,'6i':14,'6':15,'7':16,'8i':19,'8':20,'9':21};
+const GCOL={A:2.5,B:7.5,C:12.5,D:17.5};
+const TOFF=Object.fromEntries(Object.entries(TCOL).map(([k,v])=>[k,v*PXC]));
+const GOFF=Object.fromEntries(Object.entries(GCOL).map(([k,v])=>[k,v*PXC]));
+// NCAA field (yards from the middle of the field): hashes 40 ft apart, numbers centred 8 yds from the sideline
+const FIELD={half:26.67,hash:6.67,numbers:18.67};
+const LEVEL={dl:1,edge:2,lb:4,apex:5,press:1,off:5,safety2:10,safety1:13};
+let BALL='M';            // ball position: L = left hash, M = middle, R = right hash (screen)
 const ROWS={los:104,dl:170,lb:250,edge:190};
 const LV={dl:'#E5484D',lb:'#F59E0B',edge:'#8B5CF6',db:'#0EA5E9'};
 let STR='L';
@@ -53,7 +65,7 @@ function render(fk,pk,ck){
  s.push(`<line x1="70" x2="650" y1="${LOS}" y2="${LOS}" stroke="rgba(140,140,140,.6)" stroke-width="1.4" stroke-dasharray="2 4"/>`);
  for(const g of gaps())s.push(`<text x="${g.x}" y="${GAPY}" text-anchor="middle" font-size="12" font-weight="800" fill="${G}" letter-spacing="1">${g.id[1]}</text>`);
  for(const off of [-128,-64,0,64,128])s.push(`<circle cx="${C+off}" cy="${OLY-2}" r="${off?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
- const tex=C+side('S')*187; s.push(`<circle cx="${tex}" cy="${OLY-2}" r="10" fill="#3B82F6" fill-opacity=".3" stroke="#3B82F6" stroke-width="2"/>`);
+ const tex=C+side('S')*15*PXC; s.push(`<circle cx="${tex}" cy="${OLY-2}" r="10" fill="#3B82F6" fill-opacity=".3" stroke="#3B82F6" stroke-width="2"/>`);
  for(const id in fit){const p=pl_[id],g=fit[id],a=[p.x,p.y-15],b=[g.x,OLY];
   s.push(TG(id,`<polyline points="${pl([a,b])}" fill="none" stroke="${G}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/><path d="M${b[0]-5} ${b[1]-5} L${b[0]+5} ${b[1]+5} M${b[0]+5} ${b[1]-5} L${b[0]-5} ${b[1]+5}" stroke="${G}" stroke-width="2.2" stroke-linecap="round"/>`));}
  const seqs=[];
@@ -96,20 +108,46 @@ function renderPass(fk,pk,ck,ok){
  const F=PB.fronts[fk],P=PB.pressures[pk],CV=PB.coverages[ck],R=Object.assign({},PB.roster,PB.dbs),warns=[];
  const sg=STR==='L'?1:-1;  // data: x<0 = strong side; screen left when strength L
  const CX=360,LOSY=170,S=17,W=720;
- const mx=x=>{const a=Math.abs(x),v=a<=7?30*a:210+7.4*(a-7);return CX+Math.sign(x)*v;};
+ // ball position: everything is drawn relative to the ball; field landmarks shift with it
+ const bx=BALL==='L'?-FIELD.hash:BALL==='R'?FIELD.hash:0, fx=f=>f-bx, SLx=[fx(-FIELD.half),fx(FIELD.half)];
+ const strongScr=STR==='L'?-1:1, fieldScr=bx===0?strongScr:(bx<0?1:-1);
+ // layout like the real field: box (±7 yds around the ball) at 30 px/yd, the rest shared sideline to sideline
+ const kOut=(W-20-420)/(2*FIELD.half-14), BX=10+(-SLx[0]-7)*kOut+210;
+ const mx=x=>{const a=Math.abs(x),v=a<=7?30*a:210+kOut*(a-7);return BX+Math.sign(x)*v;};
  const my=y=>LOSY+y*S;
  const H=Math.round(my(24)+60);
- const DEPTH={dl:1,edge:1.9,lb:3.9};
+ const DEPTH={dl:LEVEL.dl,edge:LEVEL.edge,lb:LEVEL.lb};
  // positions (yards, screen-signed)
  const P_={};
- for(const id in F.pos){const [t,r]=F.pos[id];const xpx=X(t);const y=typeof r==='number'?(r<200?1.9:2.2):DEPTH[r];P_[id]=[(xpx-C)/30,y];}
- for(const id in PB.dbAlign){const [x,y]=PB.dbAlign[id];P_[id]=[x*sg,y];}
+ for(const id in F.pos){const [t,r]=F.pos[id];const xpx=X(t);const y=typeof r==='number'?(r<200?LEVEL.edge:2.3):DEPTH[r];P_[id]=[(xpx-C)/PXC*COL,y];}
+ // formation: receivers by field landmarks (screen x, then canonical = screen*sg)
+ const FO=Object.assign({},PB.formations[ok]); const elS={};
+ const sideScr=s=>s==='S'?strongScr:-strongScr;
+ const lm=sp=>{ if(Array.isArray(sp))return [sp[0]*sg,sp[1],sp[2]];
+   const d=sideScr(sp.side||'S'); let x;
+   if(sp.lm==='numbers')x=fx(d*FIELD.numbers)-d*(sp.off||0);
+   else if(sp.lm==='hash')x=fx(d*FIELD.hash)-d*(sp.off||0);
+   else if(sp.lm==='sideline')x=fx(d*FIELD.half)-d*(sp.off||0);
+   else if(sp.col!==undefined)x=d*sp.col*COL;
+   else if(sp.from)x=d*(TCOL['4']*COL+(sp.off||0));
+   return [x,sp.y,sp.label]; };
+ const order=Object.keys(PB.formations[ok].el).sort((a,b)=>(PB.formations[ok].el[a].split?1:0)-(PB.formations[ok].el[b].split?1:0));
+ for(const k of order){const sp=PB.formations[ok].el[k];
+   if(sp.split){const pt=t=>t.startsWith('T:')?sideScr(t[2])*TCOL['4']*COL:elS[t][0]; elS[k]=[(pt(sp.split[0])+pt(sp.split[1]))/2,sp.y,sp.label];}
+   else elS[k]=lm(sp);}
+ FO.el={}; for(const k in elS)FO.el[k]=[elS[k][0]*sg,elS[k][1],elS[k][2]];
+ // DBs aligned by rule: on a receiver (inside / head-up / outside shade) or on a landmark
+ for(const id in PB.dbAlign){const a=PB.dbAlign[id];
+   if(a.on&&elS[a.on]){const rx=elS[a.on][0],inw=-Math.sign(rx)||1; P_[id]=[rx+(a.lev==='in'?inw:a.lev==='out'?-inw:0)*COL*1.5,LEVEL[a.depth]||a.depth];}
+   else { const [x]=lm(a); P_[id]=[x,LEVEL[a.depth]||a.depth]; } }
+ // field / boundary: FC aligns to the field, BC to the boundary
+ const swapCB=fieldScr!==strongScr; if(swapCB){R.fc=PB.dbs.bc;R.bc=PB.dbs.fc;}
  // rushers & their targets
  const hasP=P.rush&&Object.keys(P.rush).length; const b=build(fk,pk,ck);
  const rush={};
- if(hasP){ for(const id of ['e','mt','t'])rush[id]={x:P_[id][0]}; for(const m of b.moves)rush[m.id]={x:(m.g.x-C)/30,seq:m.seq,delayed:m.delayed}; }
+ if(hasP){ for(const id of ['e','mt','t'])rush[id]={x:P_[id][0]}; for(const m of b.moves)rush[m.id]={x:(m.g.x-C)/PXC*COL,seq:m.seq,delayed:m.delayed}; }
  else for(const id of (CV.rush||["e","mt","t"]))rush[id]={x:P_[id][0]+(Math.abs(P_[id][0])<5?0:-Math.sign(P_[id][0])*0.5)};
- const FO=PB.formations[ok],OFF={qb:[0,-5,'QB']};
+ const OFF={qb:[0,-5,'QB']};
  for(const k in FO.el)OFF[k]=FO.el[k];
  const zone={},man={},extra={},matchOf={};let via={};
  let covName=CV.name,group=CV.group;
@@ -132,7 +170,7 @@ function renderPass(fk,pk,ck,ok){
   // alignment: OLBs split the distance between their receiver and the next line player; vs TE the Sn plays 7 tech
   const emol=FO.te?-6.3:-4.2;
   for(const id of ['sn','bl']){const k=matchOf[id];if(!k||rush[id]||k==='RB')continue;const rx=FO.el[k][0];
-   if(k==='TE'){P_[id]=[(-5.9)*sg,1];continue;}
+   if(k==='TE'){P_[id]=[-TCOL['7']*COL*sg,LEVEL.dl];continue;}
    const line=rx<0?emol:4.2; P_[id]=[((rx+line)/2)*sg,4];}
   // replacement
   const cov=Object.keys(T), rushing=cov.filter(id=>rush[id]);
@@ -216,20 +254,25 @@ function renderPass(fk,pk,ck,ok){
  const o=[];
  const nw=Math.max(94,name.length*14.5+28);
  o.push(`<rect x="12" y="12" width="${nw}" height="34" rx="8" fill="${PILL}"/><text x="${12+nw/2}" y="36" text-anchor="middle" font-size="20" font-weight="900" fill="#fff" letter-spacing="3">${name.toUpperCase()}</text>`);
- let tx=30+nw; const tags=[['ALIGN',F.name],['FORM',FO.name],['RUSH',String(Object.keys(rush).length)]];
+ let tx=30+nw; const tags=[['ALIGN',F.name],['FORM',FO.name+(BALL==='M'?'':' · '+(BALL==='L'?'L':'R')+' hash')],['RUSH',String(Object.keys(rush).length)]];
  for(const [a,bb] of tags){const w=a.length*7.6+bb.length*7.4+30; if(tx+w>W-12)break;
   o.push(`<rect x="${tx}" y="17" width="${w}" height="24" rx="12" fill="none" stroke="rgba(140,140,140,.55)"/><text x="${tx+12}" y="33" font-size="10" font-weight="700" fill="${G}" letter-spacing="1">${a}</text><text x="${tx+12+a.length*7.6+6}" y="33" font-size="12" font-weight="700" fill="${G}">${bb}</text>`); tx+=w+8;}
  if(CV.draft&&tx+64<W-12){o.push(`<rect x="${tx}" y="17" width="64" height="24" rx="12" fill="#F59E0B" fill-opacity=".18"/><text x="${tx+32}" y="33" text-anchor="middle" font-size="11" font-weight="800" fill="#D98A00">DRAFT</text>`);}
  // field
- for(let yd=-5;yd<25;yd+=5){o.push(`<line x1="${mx(-26.6)}" x2="${mx(26.6)}" y1="${my(yd)}" y2="${my(yd)}" stroke="rgba(140,140,140,${yd%10===0?.22:.12})" stroke-width="1.2"/>`); if(yd>0)o.push(`<text x="${mx(-26.6)+4}" y="${my(yd)-4}" font-size="10" font-weight="600" fill="${G}">${yd}</text>`);}
- for(const sd of [-26.65,26.65])o.push(`<line x1="${mx(sd)}" x2="${mx(sd)}" y1="${my(-8)}" y2="${my(23)}" stroke="rgba(140,140,140,.45)" stroke-width="2"/>`);
- o.push(`<line x1="${mx(-26.6)}" x2="${mx(26.6)}" y1="${LOSY}" y2="${LOSY}" stroke="rgba(140,140,140,.6)" stroke-width="1.4" stroke-dasharray="2 4"/>`);
- // zones
- for(const id in zone){const [zt,zx0,zy,zw0,zh0]=zone[id],zx=zx0*sg,col=LV[R[id][2]],[zw,zh]=zw0?[zw0,zh0]:ZS[zt];
-  let x0=Math.max(mx(zx-zw/2),mx(-26.6)),x1=Math.min(mx(zx+zw/2),mx(26.6)); const y0=my(zy-zh/2),y1=my(zy+zh/2);
+ for(let yd=-5;yd<25;yd+=5){o.push(`<line x1="${mx(SLx[0])}" x2="${mx(SLx[1])}" y1="${my(yd)}" y2="${my(yd)}" stroke="rgba(140,140,140,${yd%10===0?.22:.12})" stroke-width="1.2"/>`); if(yd>0)o.push(`<text x="${mx(SLx[0])+4}" y="${my(yd)-4}" font-size="10" font-weight="600" fill="${G}">${yd}</text>`);}
+ for(const h of [-FIELD.hash,FIELD.hash])for(let yd=-5;yd<24;yd+=1)o.push(`<line x1="${mx(fx(h))-3}" x2="${mx(fx(h))+3}" y1="${my(yd)}" y2="${my(yd)}" stroke="rgba(140,140,140,.35)" stroke-width="1.2"/>`);
+ for(const sd of SLx)o.push(`<line x1="${mx(sd)}" x2="${mx(sd)}" y1="${my(-8)}" y2="${my(23)}" stroke="rgba(140,140,140,.45)" stroke-width="2"/>`);
+ o.push(`<line x1="${mx(SLx[0])}" x2="${mx(SLx[1])}" y1="${LOSY}" y2="${LOSY}" stroke="rgba(140,140,140,.6)" stroke-width="1.4" stroke-dasharray="2 4"/>`);
+ // zones (deep zones, flats and lanes belong to the field; hooks/curls to the ball)
+ const FZ=new Set(['deep3','deepmid','deep2','deepss','lane','deep2z','deepmidz','under','under3']);
+ const ZX=(zt,zx0)=>{const s=zx0*sg; if(zt==='flat'||zt==='cf'){const d=Math.sign(s)||1; return (d*10+(d<0?SLx[0]:SLx[1]))/2;} return FZ.has(zt)?fx(s):s;};
+ const ZSHORT={under:'U',flat:'F',curl:'C',hook:'H',cf:'C/F',deep2z:'½',deep2:'½',deep3:'⅓',under3:'⅓',middle:'M',robber:'R',lane:'#1'};
+ for(const id in zone){const [zt,zx0,zy,zw0,zh0]=zone[id],zx=ZX(zt,zx0),col=LV[R[id][2]];let [zw,zh]=zw0?[zw0,zh0]:ZS[zt]; if(zt==='flat'||zt==='cf'){const d=Math.sign(zx)||1; zw=Math.abs((d<0?SLx[0]:SLx[1])-d*10)-1;}
+  let x0=Math.max(mx(zx-zw/2),mx(SLx[0])),x1=Math.min(mx(zx+zw/2),mx(SLx[1])); const y0=my(zy-zh/2),y1=my(zy+zh/2);
   o.push(TG(id,`<rect x="${x0+2}" y="${y0}" width="${x1-x0-4}" height="${y1-y0}" rx="14" fill="${col}" fill-opacity=".13" stroke="${col}" stroke-opacity=".45" stroke-width="1.5"/>`));
-  const lt=ZL[zt]+(matchOf[id]?' · '+((typeof via!=='undefined'&&via[id])||FO.el[matchOf[id]][2]):''),lw=lt.length*7.2+16,cz=(x0+x1)/2;
-  o.push(TG(id,`<rect x="${cz-lw/2}" y="${y1-22}" width="${lw}" height="17" rx="8.5" fill="${col}" fill-opacity=".9"/><text x="${cz}" y="${y1-9.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${lt}</text>`));}
+  let lt=ZL[zt]+(matchOf[id]?' · '+((typeof via!=='undefined'&&via[id])||FO.el[matchOf[id]][2]):''),lw=lt.length*7.2+16,cz=(x0+x1)/2;
+  if(lw>x1-x0-6){lt=ZL[zt];lw=lt.length*7.2+16;} if(lw>x1-x0-6){lt=(ZSHORT[zt]||'');lw=lt.length*7.2+14;}
+  if(lt)o.push(TG(id,`<rect x="${cz-lw/2}" y="${y1-22}" width="${lw}" height="17" rx="8.5" fill="${col}" fill-opacity=".9"/><text x="${cz}" y="${y1-9.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${lt}</text>`));}
  // offense
  for(const x of [-4.2,-2.1,0,2.1,4.2])o.push(`<circle cx="${mx(x)}" cy="${my(-1)}" r="${x?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
  for(const k in OFF){const [x,y,l]=OFF[k],Xx=mx(x*sg),Yy=my(y);o.push(`<circle cx="${Xx}" cy="${Yy}" r="10" fill="none" stroke="${G}" stroke-width="2"/><text x="${Xx}" y="${Yy-15}" text-anchor="middle" font-size="10.5" font-weight="800" fill="${G}">${l}</text>`);}
@@ -241,7 +284,7 @@ function renderPass(fk,pk,ck,ok){
   o.push(TG(id,`<polyline points="${pl(line)}" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"${r.delayed?' stroke-dasharray="7 5"':''}/><polygon points="${hp}" fill="${col}"/>`));
   if(r.seq)seqs.push([T[0],T[1]-14,col,r.seq,id]);
   if(r.green)o.push(TG(id,`<rect x="${T[0]-38}" y="${T[1]-30}" width="76" height="17" rx="8.5" fill="${col}"/><text x="${T[0]}" y="${T[1]-17.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".4">GREEN DOG</text>`));}
- for(const id in zone){if(zone[id][0]==='lane')continue;const [x,y]=P_[id],col=LV[R[id][2]],[zt,zx0,zy]=zone[id],A=[mx(x),my(y)+14],T=[mx(zx0*sg),my(zy-1.5)];const [hp,bb]=head(A,T,13);
+ for(const id in zone){if(zone[id][0]==='lane')continue;const [x,y]=P_[id],col=LV[R[id][2]],[zt,zx0,zy]=zone[id],A=[mx(x),my(y)+14],T=[mx(ZX(zt,zx0)),my(zy-1.5)];const [hp,bb]=head(A,T,13);
   o.push(TG(id,`<line x1="${A[0]}" y1="${A[1]}" x2="${bb[0]}" y2="${bb[1]}" stroke="${col}" stroke-width="3.2" stroke-linecap="round"/><polygon points="${hp}" fill="${col}"/>`));}
  for(const id in man){const [x,y]=P_[id],col=LV[R[id][2]],[rx,ry]=OFF[man[id]],RX=mx(rx*sg),RY=my(ry),Xx=mx(x),Yy=my(y)-14,a=Math.atan2(RY-Yy,RX-Xx);
   o.push(TG(id,`<line x1="${Xx}" y1="${Yy}" x2="${RX-Math.cos(a)*16}" y2="${RY-Math.sin(a)*16}" stroke="${col}" stroke-width="2.6" stroke-linecap="round"/><circle cx="${RX}" cy="${RY}" r="15" fill="none" stroke="${col}" stroke-width="3"/>`));}
@@ -282,7 +325,7 @@ function renderPass(fk,pk,ck,ok){
  const anim={};
  for(const id in P_){const at=[mx(P_[id][0]),my(P_[id][1])];
   if(rush[id]){const q=rush[id],T=[mx(q.x),my(-2.6)+(q.seq?12:4)]; anim[id]={phase:q.delayed?'delayed':'snap',seq:q.seq,pts:q.delayed?[at,[mx(q.x+(STR==='L'?1:-1)*0.8),my(0.2)],T]:[at,T]};}
-  else if(zone[id]&&zone[id][0]!=='lane')anim[id]={phase:'snap',drop:true,pts:[at,[mx(zone[id][1]*sg),my(zone[id][2]-1.5)]]};
+  else if(zone[id]&&zone[id][0]!=='lane')anim[id]={phase:'snap',drop:true,pts:[at,[mx(ZX(zone[id][0],zone[id][1])),my(zone[id][2]-1.5)]]};
   else if(man[id]||zone[id])anim[id]={phase:'snap',lock:true,pts:[at]};}
  return {anim,svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" font-family="Inter,'Segoe UI',system-ui,sans-serif" role="img" aria-label="${name} play diagram">${o.join('')}</svg>`,warns,name,jobs,rushN:Object.keys(rush).length};
 }

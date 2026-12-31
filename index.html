@@ -8,7 +8,7 @@
 :root{color-scheme:light dark;--ink:#26272B;--g:#8C9198}
 body{margin:0;font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;background:transparent;color:var(--g)}
 .wrap{max-width:760px;margin:0 auto;padding:12px}
-.pick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.pick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:10px}
 label{display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 select{font:600 15px/1.2 inherit;padding:10px 8px;border-radius:10px;border:1px solid rgba(140,140,140,.55);background:rgba(140,140,140,.10);color:inherit;min-height:44px}
 #call{font-size:13px;font-weight:700;margin:4px 0 8px}
@@ -41,6 +41,7 @@ svg{width:100%;height:auto;display:block}
  <label>Stunt / Blitz<select id="p"></select></label>
  <label>Coverage<select id="c"></select></label>
  <label>Formation<select id="o"></select></label>
+ <label>Ball<select id="b"><option value="M">Middle</option><option value="L">Left hash</option><option value="R">Right hash</option></select></label>
  <label>Strength<select id="s"><option value="L">Left</option><option value="R">Right</option></select></label>
 </div>
 <div id="call"></div>
@@ -66,9 +67,9 @@ function fill(sel,obj){sel.innerHTML=Object.entries(obj).map(([k,v])=>`<option v
 fill($('f'),PB.fronts);fill($('p'),PB.pressures);fill($('c'),PB.coverages);fill($('o'),PB.formations);
 $('c').value='none';
 const q=new URLSearchParams(location.search);
-for(const k of ['f','p','c','o','s'])if(q.get(k)&&[...$(k).options].some(o=>o.value===q.get(k)))$(k).value=q.get(k);
+for(const k of ['f','p','c','o','b','s'])if(q.get(k)&&[...$(k).options].some(o=>o.value===q.get(k)))$(k).value=q.get(k);
 function update(){
- STR=$('s').value; const f=$('f').value,p=$('p').value,c=$('c').value; const r=(c!=='none')?renderPass(f,p,c,$('o').value):render(f,p,c);
+ STR=$('s').value; BALL=$('b').value; const f=$('f').value,p=$('p').value,c=$('c').value; const r=(c!=='none')?renderPass(f,p,c,$('o').value):render(f,p,c);
  $('out').innerHTML=r.svg; LAST=r; applySel(); Anim.load($('out').querySelector('svg'),r.anim,[f,p,c,$('o').value,STR].join('|'));
  $('warn').style.display=r.warns.length?'block':'none'; $('warn').textContent=r.warns.join(' · ');
  const F=PB.fronts[f],P=PB.pressures[p];
@@ -79,7 +80,7 @@ function update(){
  if(c!=='none'&&CV.notes)n+=`<div><h3>${CV.name} · Coverage</h3><ul>${CV.notes.map(x=>`<li>${x}</li>`).join('')}</ul><a href="${CV.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  if(F.notion)n+=`<div><h3>${F.name} · ${F.type}</h3><a href="${F.notion}" target="_blank" rel="noopener">Open call card in Notion</a></div>`;
  $('notes').innerHTML=n;
- const qp={f,p,c,o:$('o').value,s:STR}; if(SEL)qp.me=SEL; try{history.replaceState(null,'','?'+new URLSearchParams(qp).toString());}catch{}
+ const qp={f,p,c,o:$('o').value,b:BALL,s:STR}; if(SEL)qp.me=SEL; try{history.replaceState(null,'','?'+new URLSearchParams(qp).toString());}catch{}
 }
 
 let SEL=null,LAST=null; const qme=new URLSearchParams(location.search).get('me'); if(qme)SEL=qme;
@@ -93,7 +94,7 @@ function applySel(){
  box.innerHTML=`<h3>${R[SEL][1]} · ${R[SEL][0]}</h3><ul>${LAST.jobs[SEL].map(x=>`<li>${x}</li>`).join('')}</ul><p class="hint">Tap him again or tap the field to see everyone.</p>`;
 }
 $('out').addEventListener('click',e=>{const t=e.target.closest('[data-p]'); const id=t?t.dataset.p:null; SEL=(id&&id!==SEL)?id:null; update();});
-for(const k of ['f','p','c','o','s'])$(k).addEventListener('change',update);
+for(const k of ['f','p','c','o','b','s'])$(k).addEventListener('change',update);
 update();
 if(q.get('play'))Anim.play();
 if('serviceWorker' in navigator&&location.hostname.endsWith('github.io')||location.hostname==='localhost')navigator.serviceWorker?.register('sw.js').catch(()=>{});

@@ -32,3 +32,13 @@ Man defenders and lane corners lock on instead of moving, because the receivers 
 - `book/index.html` – reader with search and filters; "Save offline" stores all images on the phone, later changes load by themselves.
 - `sw.js` – service worker: always the latest version with signal, the saved copy without. If you add a program file, add it to `NEED`.
 - GitHub pauses scheduled workflows after 60 days without repository activity – re-enable it under *Actions*.
+
+## Coordinates (grid, since 2026-12-31)
+- **Box: columns.** 1 column = ⅓ of an offensive lineman. Each player owns 3 columns (inside shade · head-up · outside shade);
+  a split = 2 columns, so one player step = 5 columns and the gaps are the 2 split columns.
+  Techniques map onto it: C 0/1 · G 2i/2/3 · T 4i/4/5 · TE 6i/6/7 · wing 8i/8/9. 1 column ≈ 0.42 yd.
+- **Outside the box: NCAA field landmarks** (hash marks 40 ft apart, numbers ≈ 8 yds from the sideline): `numbers`, `hash`, `sideline`,
+  `split` (halfway between two players), `from:"T"` (yards outside the tackle). Receivers are placed with these in `data.js → formations`.
+- **Defenders on receivers:** inside / head-up / outside shade on the receiver + depth (`data.js → dbAlign`).
+- **Depth: yards**, with named levels (`LEVEL` in engine.js): dl 1 · edge 2 · lb 4 · apex 5 · press 1 · off 5 · safety 2-high 10 / 1-high 13.
+- **Ball position** (Middle / Left hash / Right hash): the pass view is laid out like the real field; FC aligns to the field, BC to the boundary.

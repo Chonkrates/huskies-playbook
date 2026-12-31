@@ -32,15 +32,23 @@ window.PB = {
  },
  // Coverages (compact view). Yards: x < 0 = strong side, y = depth from LOS. rush = default rushers when no stunt/blitz is called.
  dbs: { fc:["FC","Field Corner","db"], bc:["BC","Boundary Corner","db"], s:["$","$ting","db"], ws:["wS","Weak Safety","db"] },
- dbAlign: { fc:[-16.5,4.3], bc:[16.3,4.3], s:[-10.5,7.6], ws:[9.8,7.6] },
+ // DB alignment by rule: on a receiver with leverage (in / head / out shade) or on a landmark; depth = LEVEL name or yards
+ dbAlign: { fc:{on:"1S",lev:"in",depth:"off"}, bc:{on:"1W",lev:"in",depth:"off"}, s:{lm:"hash",side:"S",depth:8}, ws:{lm:"hash",side:"W",depth:8} },
  offense: { r1s:[-17.2,-0.8,"#1"], r2s:[-11.4,-1.9,"#2"], r2w:[10.7,-1.9,"#2"], r1w:[16.9,-0.8,"#1"], qb:[0,-5,"QB"], rb:[1.6,-5,"RB"] },
  // Formations: eligible keys = 1S 2S 3S 1W 2W TE RB (x<0 = strong side). QB always at [0,-5].
+ // Formations: receivers by field landmark (lm: numbers | hash | sideline, off = yards toward the ball),
+ // box players by column (col), by tackle (from:"T", off = yards outside), or halfway between two (split). y = yards (- = backfield).
  formations: {
-  "2x2":  { name:"2x2", el:{ "1S":[-17.2,-0.8,"#1"], "2S":[-11.4,-1.9,"#2"], "2W":[10.7,-1.9,"#2"], "1W":[16.9,-0.8,"#1"], RB:[1.6,-5,"RB"] } },
-  "3x1":  { name:"3x1", el:{ "1S":[-18.2,-0.8,"#1"], "2S":[-13,-1.9,"#2"], "3S":[-8.2,-1.9,"#3"], "1W":[16.9,-0.8,"#1"], RB:[1.6,-5,"RB"] } },
-  "te":   { name:"2x1 + TE", te:true, el:{ "1S":[-17.2,-0.8,"#1"], TE:[-6.3,-0.8,"TE"], "2W":[10.7,-1.9,"#2"], "1W":[16.9,-0.8,"#1"], RB:[1.6,-5,"RB"] } },
-  "empty":{ name:"Empty 3x2", el:{ "1S":[-18.2,-0.8,"#1"], "2S":[-13,-1.9,"#2"], "3S":[-8.2,-1.9,"#3"], "2W":[10.7,-1.9,"#2"], "1W":[16.9,-0.8,"#1"] } }
+  "2x2":  { name:"2x2", el:{ "1S":{lm:"numbers",side:"S",y:-0.8,label:"#1"}, "2S":{split:["1S","T:S"],y:-1.9,label:"#2"},
+                             "2W":{split:["1W","T:W"],y:-1.9,label:"#2"}, "1W":{lm:"numbers",side:"W",y:-0.8,label:"#1"}, RB:[1.6,-5,"RB"] } },
+  "3x1":  { name:"3x1", el:{ "1S":{lm:"numbers",side:"S",y:-0.8,label:"#1"}, "3S":{from:"T",side:"S",off:4,y:-1.9,label:"#3"},
+                             "2S":{split:["1S","3S"],y:-1.9,label:"#2"}, "1W":{lm:"numbers",side:"W",y:-0.8,label:"#1"}, RB:[1.6,-5,"RB"] } },
+  "te":   { name:"2x1 + TE", te:true, el:{ "1S":{lm:"numbers",side:"S",y:-0.8,label:"#1"}, TE:{col:15,side:"S",y:-0.8,label:"TE"},
+                             "2W":{split:["1W","T:W"],y:-1.9,label:"#2"}, "1W":{lm:"numbers",side:"W",y:-0.8,label:"#1"}, RB:[1.6,-5,"RB"] } },
+  "empty":{ name:"Empty 3x2", el:{ "1S":{lm:"numbers",side:"S",y:-0.8,label:"#1"}, "3S":{from:"T",side:"S",off:4,y:-1.9,label:"#3"},
+                             "2S":{split:["1S","3S"],y:-1.9,label:"#2"}, "2W":{split:["1W","T:W"],y:-1.9,label:"#2"}, "1W":{lm:"numbers",side:"W",y:-0.8,label:"#1"} } }
  },
+
  // Man family (0 / 1): preference lists, rule of least resistance; LBs stay in the box (RB / spy only).
  manRules: {
   order:["1S","1W","3S","TE","2S","2W","RB"],

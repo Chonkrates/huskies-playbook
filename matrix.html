@@ -11,7 +11,7 @@ body{margin:0;font:15px/1.45 Inter,"Segoe UI",system-ui,sans-serif;color:var(--g
 .wrap{max-width:980px;margin:0 auto;padding:12px}
 h1{font-size:22px;margin:4px 0 2px;color:inherit}
 p{margin:4px 0 10px}
-.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
+.pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}
 label{display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 select{font:600 15px/1.2 inherit;padding:10px 8px;border-radius:10px;border:1px solid rgba(140,140,140,.55);background:rgba(140,140,140,.10);color:inherit;min-height:44px}
 .scroll{overflow-x:auto;border:1px solid rgba(140,140,140,.35);border-radius:12px}
@@ -34,6 +34,7 @@ a.back{color:inherit}
 <div class="pick">
  <label>Front / Tag<select id="f"></select></label>
  <label>Formation<select id="o"></select></label>
+ <label>Ball<select id="b"><option value="M">Middle</option><option value="L">Left hash</option><option value="R">Right hash</option></select></label>
  <label>Strength<select id="s"><option value="L">Left</option><option value="R">Right</option></select></label>
 </div>
 <div class="key"><span><i class="ok"></i>Allowed</span><span><i class="warn"></i>Works with warnings</span><span><i class="no"></i>Not allowed (rush count / rule broken)</span><small>Number = rushers</small></div>
@@ -49,7 +50,7 @@ fill($('f'),PB.fronts); fill($('o'),PB.formations);
 const HARD=/only works with|is for exactly|allows max|needs 6|needs both safeties|Only 5 remain|uncovered|lane .* is open|deep ⅓ open|No deep safety/;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function draw(){
- STR=$('s').value; const f=$('f').value,o=$('o').value;
+ STR=$('s').value; BALL=$('b').value; const f=$('f').value,o=$('o').value;
  const covs=Object.keys(PB.coverages).filter(k=>k!=='none'), prs=Object.keys(PB.pressures);
  let t=`<thead><tr><th>Stunt / Blitz</th>${covs.map(c=>`<th>${esc(PB.coverages[c].name)}</th>`).join('')}</tr></thead><tbody>`;
  for(const p of prs){
@@ -59,7 +60,7 @@ function draw(){
    const n=r.rushN||'';
    const cls=!r.warns.length?'ok':(r.warns.some(w=>HARD.test(w))?'no':'warn');
    const sym=cls==='ok'?'✓':cls==='warn'?'!':'✕';
-   const q=new URLSearchParams({f,p,c,o,s:STR}).toString();
+   const q=new URLSearchParams({f,p,c,o,b:BALL,s:STR}).toString();
    const why=r.warns.length?r.warns.join(' · '):'No conflicts';
    t+=`<td><a class="${cls}" href="./?${q}" title="${esc(why)}" aria-label="${esc(PB.pressures[p].name+' with '+PB.coverages[c].name+': '+why)}">${sym}${n?` <small>${n}</small>`:''}</a></td>`;
   }
@@ -67,7 +68,7 @@ function draw(){
  }
  $('m').innerHTML=t+'</tbody>';
 }
-for(const k of ['f','o','s'])$(k).addEventListener('change',draw);
+for(const k of ['f','o','b','s'])$(k).addEventListener('change',draw);
 draw();
 }
 </script></body></html>
