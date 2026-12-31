@@ -2,6 +2,7 @@
 // Env: NOTION_TOKEN (integration secret). DRY_RUN=1 only writes the SVGs to ./sync-out.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 import { loadEngine, diagramsFor, allCalls } from './engine-node.mjs';
+import { syncCombos } from './notion-combos.mjs';
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');
 const E=loadEngine(ROOT); const DRY=!!process.env.DRY_RUN; const TOKEN=process.env.NOTION_TOKEN;
 const API='https://api.notion.com/v1', V='2022-06-28';
@@ -51,4 +52,7 @@ for(const [kind,key,call] of allCalls(E.PB)){
   }catch(e){failed++;console.error(`✗ ${call.name}: ${e.message}`);}
 }
 console.log(`done – updated ${changed}, up to date ${skipped}, failed ${failed}`);
+// combo sub-pages (front · stunt/blitz · coverage, ✓ in the call matrix)
+const runCombos=await syncCombos({api,upload,hash,pageId,DRY,log:m=>(m.startsWith('✗')?console.error:console.log)(m)});
+const cr=await runCombos(E); failed+=cr.failed;
 if(failed)process.exit(1);
