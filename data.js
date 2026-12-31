@@ -1,7 +1,7 @@
 // Huskies Defence – Play Builder data (rules model). Canonical: strength = S, weak = W.
 // Tokens: S/W + technique (S6i, W3, 0) ; gaps SA..SD / WA..WD. Rows: dl=170, lb=250, edge=190.
 window.PB = {
- roster: { sn:["Sn","Sniper","edge"], e:["E","End","dl"], mt:["MT","Monster Tackle","dl"], t:["T","Tackle","dl"],
+ roster: { sn:["Sn","Sniper","edge"], e:["E","End","dl"], mt:["MT","Monster","dl"], t:["T","Tackle","dl"],
            bl:["Bl","Blood","edge"], sm:["Sm","Sam","lb"], w:["W","Will","lb"] },
  fronts: {
   base: { name:"Base", type:"Front", notion:"https://app.notion.com/p/43444ee9fcb3813680fccb78123b5f6d",
