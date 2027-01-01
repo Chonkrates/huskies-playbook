@@ -97,3 +97,8 @@ window.PB = {
                   "Send as many rushers as you want and still play zone – with 6 rushers one player covers the whole underneath area"] }
  }
 };
+
+// Archived calls (coach's selection 2027-01-01): rules are kept here, but hidden from the Play Maker, the call matrix and the Notion sync.
+// To bring one back: remove its key below and untick "Archived" on its card in Notion.
+PB.archived={pressures:{}};
+for(const k of ["spill","strangle"]){ PB.archived.pressures[k]=PB.pressures[k]; delete PB.pressures[k]; }

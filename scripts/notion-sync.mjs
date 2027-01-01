@@ -56,5 +56,6 @@ for(const [kind,key,call] of allCalls(E.PB)){
 console.log(`done – updated ${changed}, up to date ${skipped}, failed ${failed}`);
 // sub-page per call under the main pages
 const mr=await syncMainPages({E,api,upload,hash,pageId,DRY,diagramsFor,allCalls,log:m=>(m.startsWith('✗')?console.error:console.log)(m)}); failed+=mr.failed;
+if(!DRY){const {archiveOnce}=await import('./once-archive.mjs'); failed+=(await archiveOnce({api,log:m=>console.log(m)})).failed;}
 failed+=(await syncIcons({api,DRY,log:m=>console.log(m)})).failed;
 if(failed)process.exit(1);

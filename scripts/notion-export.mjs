@@ -66,7 +66,7 @@ const val=p=>{const v=p[p.type];return p.type==='title'||p.type==='rich_text'?v.
 async function database(id,title){
   if(dbs[id])return id; dbs[id]={title,rows:[]}; let c;
   do{const r=await api('POST',`/databases/${id}/query`,{page_size:100,...(c&&{start_cursor:c})});
-    for(const p of r.results){const props={};for(const k in p.properties){const v=val(p.properties[k]);if(v!=null&&v!=='')props[k]=v;} dbs[id].rows.push({id:add(p.id),props});} c=r.has_more?r.next_cursor:null;}while(c);
+    for(const p of r.results){if(p.properties.Archived?.checkbox)continue; const props={};for(const k in p.properties){const v=val(p.properties[k]);if(v!=null&&v!=='')props[k]=v;} dbs[id].rows.push({id:add(p.id),props});} c=r.has_more?r.next_cursor:null;}while(c);
   dbs[id].rows.sort((a,b)=>(a.props.Order??1e9)-(b.props.Order??1e9)); return id;
 }
 async function page(id){
