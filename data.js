@@ -99,6 +99,6 @@ window.PB = {
 };
 
 // Archived calls (coach's selection 2027-01-01): rules are kept here, but hidden from the Play Maker, the call matrix and the Notion sync.
-// To bring one back: remove its key below and untick "Archived" on its card in Notion.
+// The cards are in the private Notion page "Archive". To bring one back: move its card into the Call Matrix, then remove its key below.
 PB.archived={pressures:{}};
 for(const k of ["spill","strangle"]){ PB.archived.pressures[k]=PB.pressures[k]; delete PB.pressures[k]; }
