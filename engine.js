@@ -64,7 +64,7 @@ function render(fk,pk,ck){
   s.push(`<line x1="${x}" x2="${x}" y1="${TECHY-19}" y2="${m?TECHY-11:TECHY-14}" stroke="${m?'#7B8088':'rgba(140,140,140,.45)'}" stroke-width="${m?1.6:1}"/><text x="${x}" y="${TECHY+3}" text-anchor="middle" font-size="${m?12.5:10}" font-weight="${m?800:500}" fill="${m?'#7B8088':G}">${k}</text>`);}
  s.push(`<line x1="70" x2="650" y1="${LOS}" y2="${LOS}" stroke="rgba(140,140,140,.6)" stroke-width="1.4" stroke-dasharray="2 4"/>`);
  for(const g of gaps())s.push(`<text x="${g.x}" y="${GAPY}" text-anchor="middle" font-size="12" font-weight="800" fill="${G}" letter-spacing="1">${g.id[1]}</text>`);
- for(const off of [-128,-64,0,64,128])s.push(`<circle cx="${C+off}" cy="${OLY-2}" r="${off?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
+ for(const off of [-128,-64,0,64,128])s.push(off?`<circle cx="${C+off}" cy="${OLY-2}" r="10" fill="none" stroke="${G}" stroke-width="2"/>`:`<rect x="${C-10}" y="${OLY-12}" width="20" height="20" rx="2" fill="none" stroke="${G}" stroke-width="2"/>`);
  const tex=C+side('S')*15*PXC; s.push(`<circle cx="${tex}" cy="${OLY-2}" r="10" fill="#3B82F6" fill-opacity=".3" stroke="#3B82F6" stroke-width="2"/>`);
  for(const id in fit){const p=pl_[id],g=fit[id],a=[p.x,p.y-15],b=[g.x,OLY];
   s.push(TG(id,`<polyline points="${pl([a,b])}" fill="none" stroke="${G}" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 5"/><path d="M${b[0]-5} ${b[1]-5} L${b[0]+5} ${b[1]+5} M${b[0]+5} ${b[1]-5} L${b[0]-5} ${b[1]+5}" stroke="${G}" stroke-width="2.2" stroke-linecap="round"/>`));}
@@ -274,7 +274,7 @@ function renderPass(fk,pk,ck,ok){
   if(lw>x1-x0-6){lt=ZL[zt];lw=lt.length*7.2+16;} if(lw>x1-x0-6){lt=(ZSHORT[zt]||'');lw=lt.length*7.2+14;}
   if(lt)o.push(TG(id,`<rect x="${cz-lw/2}" y="${y1-22}" width="${lw}" height="17" rx="8.5" fill="${col}" fill-opacity=".9"/><text x="${cz}" y="${y1-9.5}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#fff" letter-spacing=".5">${lt}</text>`));}
  // offense
- for(const x of [-4.2,-2.1,0,2.1,4.2])o.push(`<circle cx="${mx(x)}" cy="${my(-1)}" r="${x?10:11.5}" fill="none" stroke="${G}" stroke-width="2"/>`);
+ for(const x of [-4.2,-2.1,0,2.1,4.2])o.push(x?`<circle cx="${mx(x)}" cy="${my(-1)}" r="10" fill="none" stroke="${G}" stroke-width="2"/>`:`<rect x="${mx(0)-10}" y="${my(-1)-10}" width="20" height="20" rx="2" fill="none" stroke="${G}" stroke-width="2"/>`);
  for(const k in OFF){const [x,y,l]=OFF[k],Xx=mx(x*sg),Yy=my(y);o.push(`<circle cx="${Xx}" cy="${Yy}" r="10" fill="none" stroke="${G}" stroke-width="2"/><text x="${Xx}" y="${Yy-15}" text-anchor="middle" font-size="10.5" font-weight="800" fill="${G}">${l}</text>`);}
  // rush arrows
  const seqs=[];
