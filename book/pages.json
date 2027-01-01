@@ -2,77 +2,11 @@
  "home": "43444ee9fcb3811b88f4e406f3951dc2",
  "updated": "2027-01-01T13:17:00.000Z",
  "pages": {
-  "43444ee9fcb38100b33ff4e9ade5b1c3": {
-   "title": "Smash",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/1c4417e6c2c2ba18.jpg\" alt=\"p. 106\"><figcaption>p. 106</figcaption></figure><ul><li>5-man blitz incl. Sn and Sm</li><li>Sn and Sm attack the strong side edge</li><li>Bl must not “bail”, has to play RUN first</li><li>W has to secure ssB gap</li><li>*E may cheat w/ alignment</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb381018599d29e62416788": {
-   "title": "Edge",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/acfde786864d8ca8.jpg\" alt=\"p. 101\"><figcaption>p. 101</figcaption></figure><ul><li>5-man blitz incl. Bl and Sn</li><li>3 blitzers over (passing) strong side, 2 to (passing) weak side</li><li>Edge players stunting over edge, E always has C gap; vs a no-TE formation, Sn undercuts E; most outside players have “Blitz Peel”</li><li>Both A gaps need to be hit (M, T)</li><li>ILBs secure B gaps</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb38104afc9c6bbcd49fc36": {
-   "title": "Team",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/10cf63dc6f29961b.jpg\" alt=\"p. 65\"><figcaption>p. 65</figcaption></figure><ul><li>Twist involving MT and T (plus remaining DL[s] on a slant [“Charge”])</li><li>“Penetrator” (T) attacks closest A gap to M</li><li>“Looper” (M) will then exchange gap w/ “Penetrator”</li><li>Remaining DL(s) will slant (“Charge”) through gap</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li><li>Best out of 4-man fronts (Base, Over, 22)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
-  "43444ee9fcb381068412d76de17874de": {
-   "title": "Bat",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/a914ae0513290cfd.jpg\" alt=\"p. 89\"><figcaption>p. 89</figcaption></figure><ul><li>Blitz involving Bl and all three DL</li><li>M and E attack A, B and/or C gap towards strong side, while T and Bl twist through wsC and B gap</li><li>T and Bl can coordinate on their own who will be “Penetrator”, “Looper”</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
-  "43444ee9fcb38106a0affcec25bc0beb": {
-   "title": "Wing",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/6c4af87fc0ded0a4.jpg\" alt=\"p. 125\"><figcaption>p. 125</figcaption></figure><ul><li>4-man blitz w/ wsCB blitzing and a twist w/ MT being the looper</li><li>If CB creeps up, safety might also need to get in a more favorable position to play the called coverage</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>DBs are shown in no specific alignment! Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb38106bbcff98d6cd05bf1": {
-   "title": "Plug",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/46f117148797d1f6.jpg\" alt=\"p. 117\"><figcaption>p. 117</figcaption></figure><ul><li>Very simple blitz: players rush their default gaps</li><li>vs TE: becomes a 7-man blitz</li><li>Edge rushers must play blitz peel</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “22” tag</p></div></aside>"
-  },
-  "43444ee9fcb38107aa4bd91c399a4d77": {
-   "title": "3S / 3W (Sky / Wind)",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/68d6262fd3ab9de8.jpg\" alt=\"p. 155\"><figcaption>p. 155</figcaption></figure><figure><img loading=\"lazy\" src=\"img/53195d11d09db2ac.jpg\" alt=\"p. 156\"><figcaption>p. 156</figcaption></figure><p>Adjustment for our 3-deep coverages</p><ul><li>Zone and man principles</li><li>3 deep zones</li><li>3 underneath zones (then very similar to “Bandit”) or 4 underneath</li><li>“Wind” = same as “Sky” on the weak side</li></ul>"
-  },
   "43444ee9fcb3810a9f4ecb4b60bbd274": {
    "title": "Sniper",
    "icon": "",
    "edited": "2027-01-01T00:01:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/5190bfc44f523788.jpg\" alt=\"p. 81\"><figcaption>p. 81</figcaption></figure><ul><li>Blitz involving Sn and all three DL</li><li>Sn attacks edge</li><li>E supports (ssB or ssC), M attacks ssA gap, T his default gap*</li><li>*E may cheat w/ alignment</li><li>*Note: Hitting the default gaps might not always be possible, some fronts or offense formations might call for adjustments</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb3810da88dc9b8515927d5": {
-   "title": "Zero Flash",
-   "icon": "",
-   "edited": "2026-12-31T23:58:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/de3663f12450a50a.jpg\" alt=\"p. 134\"><figcaption>p. 134</figcaption></figure><p>We will show to attack every gap but change on every play which ones we actually do attack. We will always run a Cover “0” over it.</p><ul><li>Sn, Sm, W: line up close to LoS, and read (post-snap, after “flash” action):</li><li>if they look to be blocked, they drop into coverage underneath</li><li>if not, they rush</li><li>Against an “Empty” formation, Sn will have to cover the 5th receiver</li><li>CBs, $, wS: cover 0</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>“Zero Flash“ is a passing situation concept</p></div></aside>"
-  },
-  "43444ee9fcb3810f9533e69b3b9141cc": {
-   "title": "/Sky",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/c6396cc52e4bcba9.jpg\" alt=\"p. 194\"><figcaption>p. 194</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e8d69a803ca4914e.jpg\" alt=\"p. 195\"><figcaption>p. 195</figcaption></figure><figure><img loading=\"lazy\" src=\"img/bda33a8e1c8c7831.jpg\" alt=\"p. 196\"><figcaption>p. 196</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1a4db70dd73af638.jpg\" alt=\"p. 197\"><figcaption>p. 197</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0d11c425bda08827.jpg\" alt=\"p. 198\"><figcaption>p. 198</figcaption></figure><figure><img loading=\"lazy\" src=\"img/01f25067040ad61d.jpg\" alt=\"p. 199\"><figcaption>p. 199</figcaption></figure><p>Away side coverage vs. 2x2 sets (“Palms // Sky”). “Sky” is played exclusively to the away side.</p><h4>CB – 5-8 x -1 yds to #1 (inside of #1)</h4><ul><li>deep 1/2 player</li></ul><h4>wS – 4-5 yds to OT (outside of OT) or 2 x 2 yds of TE (outside TE / WB)</h4><ul><li>responsible for flats</li><li>must carry Wheel deep</li></ul><h4>Bl – ability alignment, 4x2 yds or 2x4 yds</h4><ul><li>play #2, keep him from going inside, stay w/ him on vertical</li><li>if #2 runs out, watch for inside routes</li><li>if #2 runs “Bubble” or “Swing” route do not attack until QB locked eyes on him</li><li>If #2 blocks assume given alternative assignment: Drop, Spy, watch for Screen or Draw, Blitz</li><li>“China” call trades assignments w/ W</li></ul><h4>W – front or adjustment alignment</h4><ul><li>Watch out for crosser from callside</li><li>alternative assignments: Drop, Spy, watch for Screen or Draw, Blitz</li><li>“China” call trades assignments w/ Bl</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>DBs / Hybrids shall play their assignments from an ability alignment, i.e. from where they are comfortable to play</p></div></aside>"
-  },
-  "43444ee9fcb3810fa147e48cce97613d": {
-   "title": "Storm",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/d45b9b8b54a4da5a.jpg\" alt=\"p. 107\"><figcaption>p. 107</figcaption></figure><ul><li>Shows weak side blitz, but actually brings 3 to / from (passing) strong side</li><li>Involves DL, both edges, Sn and pws ILB (Sm or W)</li><li>E, T stunt through B gaps, M through pws A gap</li><li>OLB on pss rushes over the edge, OLB on pws flash-drops, secures his edge</li><li>pws ILB may creep up, cheat to a “better starting” position</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb38111b7ccc863e2b48d1a": {
-   "title": "Red",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/1d58f6b3ce236dcd.jpg\" alt=\"p. 167\"><figcaption>p. 167</figcaption></figure><figure><img loading=\"lazy\" src=\"img/7a8b94cb5c536270.jpg\" alt=\"p. 168\"><figcaption>p. 168</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ce6aaedeb0e6eea6.jpg\" alt=\"p. 169\"><figcaption>p. 169</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1db6dc328cc94428.jpg\" alt=\"p. 170\"><figcaption>p. 170</figcaption></figure><figure><img loading=\"lazy\" src=\"img/8f8c64fd7f40c055.jpg\" alt=\"p. 171\"><figcaption>p. 171</figcaption></figure><figure><img loading=\"lazy\" src=\"img/2ec282f40b87d4a1.jpg\" alt=\"p. 172\"><figcaption>p. 172</figcaption></figure><p>Red zone bracket coverage</p><ul><li>Man principles</li><li>Played in Red Zone</li><li>Double coverage of slot receiver</li></ul><h4>vs. 2x1</h4><ul><li>$ has eyes on #1 through #2, secures MoF</li><li>wS takes away inside routes (#2 to #1), responsible for deep 1/2</li><li>Apex players take away outside routes of #2 or are responsible for flats</li><li>*OLBs and safeties can trade assignments: ILBs play inside and / or Flats, safeties outside and / or deep</li></ul><h4>vs. 2x2</h4><ul><li>$ and wS take away inside routes</li></ul><h4>vs. 3x1</h4><ul><li>Sn takes away outside routes (#2 to #3), responsible for flats</li><li>Bl can be employed in blitz scheme or takes away “Slant” by #1</li><li>$ takes away inside routes (#2 to #1)</li><li>CBs play #1s, wS #3 (cs), Sm cs #4 (or QB spy), and W #2 to his side (or QB spy) man to man</li></ul><h4>vs. 3x2</h4><ul><li>Bl takes away outside routes of #2, flats defender</li><li>W takes away inside routes (#2 to #1)</li></ul>"
   },
   "43444ee9fcb3811397d1cf2cf0facf8f": {
    "title": "22 / 22i / 33",
@@ -84,19 +18,13 @@
    "title": "Stunts, Dogs & Blitzes – Basics",
    "icon": "",
    "edited": "2026-12-31T23:58:00.000Z",
-   "html": "<h3><span class=\"c-red\">Types</span></h3><ul><li><b>Stunt (and Twist):</b> attack of the D-line only, in a pre-determined manner</li><li><b>Delayed blitz:</b> slowed-down attack</li><li><b>Dog(s):</b> one or more LBs attack. Red Dog: 5 DL and one LB. Green Dog: LB with a cover assignment may attack if his target is not going to run a route</li><li><b>Blitz:</b> combined attack of DL and LB(s)</li><li><b>Zone blitz:</b> selected D-linemen drop to take on the coverage of the blitzing LB(s)</li><li><b>Fire zone blitz:</b> only 5 players blitz, the remaining 6 play a 3-3 coverage</li><li><b>Show and stay:</b> LBs indicate a blitz but don’t go</li><li><b>Illusion blitz:</b> the whole defense shows something that then doesn’t happen … the perfect bluff</li></ul><h3><span class=\"c-red\">Stunt techniques</span></h3><ul><li><b>Slant</b> (general term): slanting “crossface”</li><li><b>Charge:</b> slanting towards the closest hip / shoulder of nearest blocker</li><li><b>Long stick:</b> slanting across at least 1 gap</li><li><b>Rail / JetRail:</b> slanting at a distance from outside blocker</li><li><b>Twists</b> (usually vs. pass; if we recognize run, the “Looper” stays home): one DL slants (“Penetrator”), the other loops (“Looper”) – a false step can help influence the OL</li></ul><h3><span class=\"c-red\">Slant directions</span></h3><div class=\"tb\"><table><tr><th>Call</th><th>Direction</th></tr><tr><td>Spill / String</td><td>left / right</td></tr><tr><td>Strangle / Sleak</td><td>strong / weak</td></tr><tr><td>Pinch</td><td>inside</td></tr><tr><td>Jacks</td><td>outside</td></tr></table></div><p>Landmarks: <b>nearest gap</b> = the gap you’re in, attack its far side · <b>next gap</b> = the gap next to yours · <b>neighboring gap</b> = gap next to the one you’re aligned in.</p><p>Twists: two DL; 2x2 DL (incl. Bl); three DL; 1 DL + 1 LB; 2 DL + 1 LB.</p><p><span class=\"c-gray\">Source: playbook p. 52–54. Every stunt and blitz has its own card in the Call Database.</span></p><h3><span class=\"c-red\">Slides</span></h3><figure><img loading=\"lazy\" src=\"img/ad402096d21b0c36.jpg\" alt=\"p. 53 – stunt techniques\"><figcaption>p. 53 – stunt techniques</figcaption></figure><figure><img loading=\"lazy\" src=\"img/03a81c96c857d74c.jpg\" alt=\"p. 54 – 2- and 3-man stunts, landmarks\"><figcaption>p. 54 – 2- and 3-man stunts, landmarks</figcaption></figure><a class=\"pg\" data-page=\"44744ee9fcb3800d8e7de0e5a6767df8\">King</a><hr><h3>Calls</h3><a class=\"pg\" data-page=\"44744ee9fcb3814793d0c7bbd0ad8253\">Spill</a><a class=\"pg\" data-page=\"44744ee9fcb381e99193f3670d919b7b\">Strangle</a><a class=\"pg\" data-page=\"44744ee9fcb381f99409e7f7f641aebf\">String</a>"
+   "html": "<h3><span class=\"c-red\">Types</span></h3><ul><li><b>Stunt (and Twist):</b> attack of the D-line only, in a pre-determined manner</li><li><b>Delayed blitz:</b> slowed-down attack</li><li><b>Dog(s):</b> one or more LBs attack. Red Dog: 5 DL and one LB. Green Dog: LB with a cover assignment may attack if his target is not going to run a route</li><li><b>Blitz:</b> combined attack of DL and LB(s)</li><li><b>Zone blitz:</b> selected D-linemen drop to take on the coverage of the blitzing LB(s)</li><li><b>Fire zone blitz:</b> only 5 players blitz, the remaining 6 play a 3-3 coverage</li><li><b>Show and stay:</b> LBs indicate a blitz but don’t go</li><li><b>Illusion blitz:</b> the whole defense shows something that then doesn’t happen … the perfect bluff</li></ul><h3><span class=\"c-red\">Stunt techniques</span></h3><ul><li><b>Slant</b> (general term): slanting “crossface”</li><li><b>Charge:</b> slanting towards the closest hip / shoulder of nearest blocker</li><li><b>Long stick:</b> slanting across at least 1 gap</li><li><b>Rail / JetRail:</b> slanting at a distance from outside blocker</li><li><b>Twists</b> (usually vs. pass; if we recognize run, the “Looper” stays home): one DL slants (“Penetrator”), the other loops (“Looper”) – a false step can help influence the OL</li></ul><h3><span class=\"c-red\">Slant directions</span></h3><div class=\"tb\"><table><tr><th>Call</th><th>Direction</th></tr><tr><td>Spill / String</td><td>left / right</td></tr><tr><td>Strangle / Sleak</td><td>strong / weak</td></tr><tr><td>Pinch</td><td>inside</td></tr><tr><td>Jacks</td><td>outside</td></tr></table></div><p>Landmarks: <b>nearest gap</b> = the gap you’re in, attack its far side · <b>next gap</b> = the gap next to yours · <b>neighboring gap</b> = gap next to the one you’re aligned in.</p><p>Twists: two DL; 2x2 DL (incl. Bl); three DL; 1 DL + 1 LB; 2 DL + 1 LB.</p><p><span class=\"c-gray\">Source: playbook p. 52–54. Every stunt and blitz has its own card in the Call Database.</span></p><h3><span class=\"c-red\">Slides</span></h3><figure><img loading=\"lazy\" src=\"img/ad402096d21b0c36.jpg\" alt=\"p. 53 – stunt techniques\"><figcaption>p. 53 – stunt techniques</figcaption></figure><figure><img loading=\"lazy\" src=\"img/03a81c96c857d74c.jpg\" alt=\"p. 54 – 2- and 3-man stunts, landmarks\"><figcaption>p. 54 – 2- and 3-man stunts, landmarks</figcaption></figure><a class=\"pg\" data-page=\"44744ee9fcb3800d8e7de0e5a6767df8\">King</a><hr><h3>Calls</h3><a class=\"pg\" data-page=\"44744ee9fcb381f99409e7f7f641aebf\">String</a>"
   },
   "43444ee9fcb381148ff5ea9385dcfec6": {
    "title": "Note",
    "icon": "",
    "edited": "2027-01-01T00:01:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/0b28778b972393b2.jpg\" alt=\"p. 69\"><figcaption>p. 69</figcaption></figure><ul><li>Double line twist</li><li>B gaps 1st, A gaps 2nd</li><li>“Penetrators” (M, T) attack B gaps</li><li>“Loopers” (E, Bl) will then attack A gaps</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li><li>Best out of 4-man fronts (Base, Over, 22, …)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
-  "43444ee9fcb3811680d6ed39a0ee6181": {
-   "title": "Razor / Blade",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/5ad80cc081ef9096.jpg\" alt=\"p. 103\"><figcaption>p. 103</figcaption></figure><ul><li>5-man blitz incl. Bl and Sn</li><li>3 blitzers over passing strong side, 2 to passing weak side</li><li>E and T are stunting over the edge, MT through pss A gap</li><li>OLBs have a (delayed) blitz inside of E and T</li><li>If we want the OLBs to rush w/ delay, we call that blitz “Blade”; w/o delay: “Razor”</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
   },
   "43444ee9fcb38118a6dee225b8b97a99": {
    "title": "Bar",
@@ -116,29 +44,11 @@
    "edited": "2027-01-01T12:27:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/791e28e50723ac83.png\" alt=\"Playbook image\"></figure><hr><aside class=\"c-red_background\"><span class=\"ic\">📣</span><div><p><b>What&#39;s new</b></p><ul><li>2026-12-12 – Playbook set up: basics, base front, call database (fronts, tags, stunts, blitzes, coverages)</li></ul></div></aside><p><span class=\"c-gray\">A play call = (Front) / (Tag) · (Stunt / Blitz) · Coverage. Example: </span><span class=\"c-gray\"><b>Base / Over · Edge · Bandit</b></span></p><hr><h3><span class=\"c-red\">01</span> · Philosophy &amp; Basics</h3><a class=\"pg\" data-page=\"43444ee9fcb381ca83dae2894ec574d0\">Lingo</a><a class=\"pg\" data-page=\"43444ee9fcb381bda466d54c24152b14\">Play Calls, Strong Side &amp; Alignments</a><h3><span class=\"c-red\">02</span> · Base Front &amp; Run Fits</h3><a class=\"pg\" data-page=\"43444ee9fcb381c1938bda43716d99f5\">Base Front Adjustments</a><a class=\"pg\" data-page=\"43444ee9fcb381a39ce1f0d166f2d091\">Assignments &amp; Run Fits</a><h3><span class=\"c-red\">03</span> · Call Database</h3><p>Every front, tag, stunt, blitz and coverage has its own card. Open <b>Calls</b> and use the tabs to filter by type or by install.</p><a class=\"pg\" data-page=\"43444ee9fcb3811482effbfa32b8b1c1\">Stunts, Dogs &amp; Blitzes – Basics</a><a class=\"pg\" data-page=\"43444ee9fcb381669099df002df540c9\">Coverages – Basics</a><a class=\"pg\" data-db=\"43444ee9fcb381b7a40dc02ca543b612\">Call Matrix</a><a class=\"pg\" data-page=\"43544ee9fcb380ac9ce5ca1f06ee1b08\">Playmaker</a><h3><span class=\"c-red\">04</span> · Install Schedule</h3><div class=\"tb\"><table><tr><th>Install</th><th>Package</th><th>Calls</th></tr><tr><td>I</td><td>Base</td><td>Philosophy, lingo, basics (alignment, play call, icing a call, strong side), adjustments, fronts, assignments, principles</td></tr><tr><td>II</td><td>Base</td><td>Base, Tite, Over · Spill, Strangle, Pinch, Jacks, Extra, Texas · Slash, Stab, White, Black · $ting, Crash · 0/1, 2, 3R, Bandit · Double A</td></tr><tr><td>III</td><td>Base</td><td>Hammer, Okie, 22, 22i, 33 · Eat, Tea · Cross, Bar, Edge, Hem, Razor / Blade · Fling, Strike · Zombie, Red, Gold</td></tr><tr><td>IV</td><td>Base</td><td>405 · String, Sleak, Team, Mate · Ghost, Blood, Bat, Pitch, Plug / X-Plug · Palms/Macho, Blue/</td></tr><tr><td>V</td><td>Base</td><td>Sniper, Shadow, Shroud, Veil, Slam, Wham · Bunch/, Solo/, /Sky, /Read · Zero Flash</td></tr><tr><td>VI</td><td>Base</td><td>Review of the base package (I–V)</td></tr><tr><td>VII</td><td>Advanced</td><td>Bear, Heavy, Light, Jet, Fly · Snow, Plow · Wing, $lide, Fury, Thunder, Lightning · 3M, Load (3x1 / 3x2), 23, /Pair</td></tr><tr><td>VIII</td><td>Advanced</td><td>Thrust · Echo, Silence, Note, Book, Swirl, Vortex · King, Crimson, Surge, Wave, Snake, Bite · 4, Trio/, Square</td></tr><tr><td>IX</td><td>Advanced</td><td>Flex, Anarchy · Wipe, Sweep · Frontfire / Backfire, Smash, Storm, Six, House, Psycho · FIT, Trap/, Robber/</td></tr><tr><td>X</td><td>Advanced</td><td>Brains, Brawn · Hurricane, Typhoon, Rain · Blast, Salvo, Pick, Pack, Outlaw, Mesh, Tomb, Stone · 3B, 3S/W/C · Sticks</td></tr></table></div>"
   },
-  "43444ee9fcb3811bb24cd4d71b1839b0": {
-   "title": "4 (Force)",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/4fe5c300dd7e5d57.jpg\" alt=\"p. 160\"><figcaption>p. 160</figcaption></figure><figure><img loading=\"lazy\" src=\"img/179044e8bc576c72.jpg\" alt=\"p. 161\"><figcaption>p. 161</figcaption></figure><ul><li>Zone and man principles</li><li>Both safeties are force players</li><li>4 deep zones</li><li>3–4 underneath zones (3 underneath used w/ 4-man rush)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Safeties must also play run</p></div></aside>"
-  },
-  "43444ee9fcb3811cbb6bdc95adb7b4f8": {
-   "title": "Blue/",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/7fdf3c5dde46caf1.jpg\" alt=\"p. 218\"><figcaption>p. 218</figcaption></figure><figure><img loading=\"lazy\" src=\"img/243b32e74e218f8b.jpg\" alt=\"p. 219\"><figcaption>p. 219</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d0d207f2e0c2e202.jpg\" alt=\"p. 220\"><figcaption>p. 220</figcaption></figure><figure><img loading=\"lazy\" src=\"img/82e409d24460c08c.jpg\" alt=\"p. 221\"><figcaption>p. 221</figcaption></figure><figure><img loading=\"lazy\" src=\"img/7f0d3850513b09b6.jpg\" alt=\"p. 222\"><figcaption>p. 222</figcaption></figure><p>3x1 coverage. The offense’s potential 5 receivers are covered by 7 defenders.</p><h4>CB – alignment and assignment same as in “Palms”</h4><ul><li>triangle read #1 to #2: #1 man inside and over top, “In!” call if running Shallow</li><li>push down towards short routes, call for help by Sn on “Hitch”</li><li>If “Out!” is made by $, play #2</li></ul><h4>$ – alignment and assignment same as in “Palms”</h4><ul><li>triangle read #2 to #1: #2 man on vertical (&gt; 5-6 yds, past LB)</li><li>“Out!” call on outside release, take over #1 (over top)</li><li>on inside release move to deep 1/3, continuing to check on #2 in case route turns vertical</li></ul><h4>Sn – 2-4 yds deep, between #2 and #3; assignment same as in “Palms”</h4><ul><li>play #2, must not bend vertical inside, stick up to depth of about 10 yds (“Curl”)</li><li>if #2 runs out (within 6-7 yds, past LB) stay w/ him, underneath</li><li>If #2 releases inside, stay w/ him until Sm can take over (“Cross”), keeping an eye on #3</li><li>responsible for Bubble and Swing</li></ul><h4>Sm – front / adjustment alignment</h4><ul><li>keep every receiver from crossing shallow</li><li>be aware of #4 running “Angle” or “Hole”; watch #4, help w/ “Bubble” or “Swing”</li></ul><h4>wS – 8 yds deep, between C and away side OT</h4><ul><li>play #3 on vertical route</li><li>if #3 runs outside look for “new” #3 going vertical</li><li>if #3 releases inside under LBs, help over away side #1</li></ul><h4>Away side</h4><ul><li><b>CB</b> – ability alignment, inside leverage: play #1 man to man</li><li><b>Bl</b> – ability alignment: vs no back: rush or slow play, CBR; vs back: watch out for “Bubble” and “Swing”</li><li><b>W</b> – front / adjustment alignment: play #2 man to man; if #2 as back blocks: watch out for crosser from callside or alternative assignments</li></ul>"
-  },
   "43444ee9fcb3811facc4ed177b9668a4": {
    "title": "Gold",
    "icon": "",
    "edited": "2027-01-01T00:00:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/1d58f6b3ce236dcd.jpg\" alt=\"p. 173\"><figcaption>p. 173</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3c0a54d63f870d92.jpg\" alt=\"p. 174\"><figcaption>p. 174</figcaption></figure><p>Goal line coverage (out of “Hammer”) – match principles. At the goal line we can either employ a man coverage (“0” / “1”) or GL:</p><ul><li>CBs are responsible: “Fade” and any out route</li><li>Safeties are responsible: “Slants” from #1 and vertical routes by #1 coming inside like “Curl”, “Post”, “Dig”, etc.</li><li>ILBs are responsible: any crosser and vertical routes by #2</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>”GL“ out of “Hammer” front (Sn is substituted for an additional DL)</p></div></aside>"
-  },
-  "43444ee9fcb3811fb628fd7e6de07771": {
-   "title": "Stone",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/f3e4ab8684362073.jpg\" alt=\"p. 116\"><figcaption>p. 116</figcaption></figure><ul><li>Blitz especially but not exclusively for 3rd down situations</li><li>6-man blitz, run only from 22 or 22i, w/ a twist “Read” through A gaps:</li><li>M and T read the C: whoever is blocked will loop into opposite A gap, while his counterpart attacks opposite A gap through the C’s near hip</li><li>E, Bl attack edge</li><li>ILBs attack B gaps, w/ Sm showing (creep) and W delaying his blitz</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of “22” and “22i” alignment</p></div></aside>"
   },
   "43444ee9fcb38124a367d7817d4d4f34": {
    "title": "Ghost",
@@ -170,53 +80,11 @@
    "edited": "2027-01-01T13:14:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/05375816d1698b1a.jpg\" alt=\"p. 22\"><figcaption>p. 22</figcaption></figure><figure><img loading=\"lazy\" src=\"img/96a3a66492aaa0a1.jpg\" alt=\"p. 23\"><figcaption>p. 23</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e542eeb38fe0375a.jpg\" alt=\"p. 24\"><figcaption>p. 24</figcaption></figure><figure><img loading=\"lazy\" src=\"img/8bcd8e68086648dd.svg\" alt=\"Strength left · Play Maker · sync 8bcd8e6808.075931bcf6\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/075931bcf60f6c03.svg\" alt=\"Strength right · Play Maker · sync 8bcd8e6808.075931bcf6\"><figcaption>Strength right · Play Maker</figcaption></figure><h4>Slide 1 (p. 22)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Even formation, in the middle of the field: strong side called away from the RB</p></div></aside><h4>Slide 2 (p. 23)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Even formation, near one hash: strong side called to field side</p></div></aside><h4>Slide 3 (p. 24)</h4><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>3x1 set: strong side called to passing strong side</p></div></aside>"
   },
-  "43444ee9fcb38136be45f2cf9151dca8": {
-   "title": "Salvo",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/e90dceb8d29a0167.jpg\" alt=\"p. 94\"><figcaption>p. 94</figcaption></figure><ul><li>Like “Blast”, shows 5, but brings only 4 rushers</li><li>Sm pretends to rush ssB gap, opening up ssA gap for Sn</li><li>M and T attack wsA and B gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb3813881e3e6d9000abdc0": {
-   "title": "Sweep",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/156dcfbda00720af.jpg\" alt=\"p. 74\"><figcaption>p. 74</figcaption></figure><ul><li>3-man twist w/ E looping through strong side A gap, while M and T attack the ssB and wsA gaps</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Over” tag and Base alignment</p></div></aside>"
-  },
   "43444ee9fcb38138b9adc648149cf15e": {
    "title": "Load (vs 3x2)",
    "icon": "",
    "edited": "2027-01-01T00:00:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/924e89f0edf20b9d.jpg\" alt=\"p. 236\"><figcaption>p. 236</figcaption></figure><figure><img loading=\"lazy\" src=\"img/235e51508f017552.jpg\" alt=\"p. 237\"><figcaption>p. 237</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f4881fc7eb5ab6e7.jpg\" alt=\"p. 238\"><figcaption>p. 238</figcaption></figure><figure><img loading=\"lazy\" src=\"img/b259d4823b926e07.jpg\" alt=\"p. 239\"><figcaption>p. 239</figcaption></figure><p>Possible calls vs. 3x2: Load, Load / Pair, Blue, Solo, Solo / Pair, Bunch / Solo or Pair, Trio. Away side: Macho (see vs. 2x2, away side). The offense’s potential 5 receivers are covered by 7 defenders.</p><h4>Callside</h4><ul><li><b>CB</b> – 5-8 x -1 yds to #1 (inside of #1): plays deep outside 1/4</li><li><b>$</b> – 5-8 x -2 yds to #3 (inside of #3), 5 x 2 yds if TE: plays deep inside callside 1/4</li><li><b>Sn</b> – 3-5 x -1 yds to #2 (inside #2): flat player; do not attack “Bubble” / “Swing” until QB has locked eyes; call for help on “Screen” from ILB</li><li><b>Sm</b> – watch for deep “Crosser” from callside and alarm away side; watch for underneath crossers from both sides; support Sn against screen</li></ul><h4>Away side</h4><ul><li><b>CB</b> – “Press” alignment, inside leverage or ability alignment: play #1 man to man</li><li><b>wS</b> – 8-10 yds deep, 3-4 yds outside OT: play deep 1/2, help against deep crosser or for CB</li><li><b>Apex (Bl / W)</b> – ability alignment or STD to #2: flats defender; watch out for #1 crossing and for “Bubble” screen (do not attack before QB locks eyes); if involved in blitz, “China” call to / with W / Bl</li><li><b>ILB (W / Bl)</b> – front / adjustment alignment: play underneath inside 1/4; watch out for and collision crossers from either side</li></ul>"
-  },
-  "43444ee9fcb3813ba49ffcf639679d70": {
-   "title": "Frontfire",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/ccf9c71bea308b69.jpg\" alt=\"p. 120\"><figcaption>p. 120</figcaption></figure><ul><li>Fire zone blitz</li><li>5 rushers, 3 on strong side</li><li>E through ssC, M and T through nearest / next gap</li><li>E, T as droppers</li><li>Sn and Bl: rush outside gaps, ILB through open gaps</li><li>6 men left for coverage tasks</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb3813dbdf8d82e28706828": {
-   "title": "Solo/",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/c00177b5fd38376c.jpg\" alt=\"p. 223\"><figcaption>p. 223</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d61062d9d42dfbe8.jpg\" alt=\"p. 224\"><figcaption>p. 224</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e18eda50e50221ea.jpg\" alt=\"p. 225\"><figcaption>p. 225</figcaption></figure><figure><img loading=\"lazy\" src=\"img/774814ee2f8e52ca.jpg\" alt=\"p. 226\"><figcaption>p. 226</figcaption></figure><p>3x1 coverage. The offense’s potential 5 receivers are covered by 7 defenders.</p><h4>Callside</h4><ul><li><b>CB</b> – ability alignment: plays #1 man to man</li><li><b>Sn</b> – 3-5 x -1 yds to #2 (inside #2): triangle read #2 to #3; play #2 man to man, “In!” call if Shallow; play #2 inside and over the top; push down towards short routes; call for help by Sm on “Hitch”; if “Out!” is made by $, play #3</li><li><b>$</b> – 5-8 x -2 yds to #3 (inside of #3), 5 x 2 yds if TE (outside of #3): triangle read #3 to #2; play #3 man to man on vertical release; if #3 runs out (within 5-6 yds, past LB) give “Out!” call for Sn and take over #2 (over top); if #3 releases inside move to deep 1/3</li><li><b>Sm</b> – front / adjustment alignment: play #4, keep him from going inside, stay w/ him on vertical; if #4 runs out, watch for receiver coming inside; if #4 blocks: alternative assignment</li></ul><h4>Away side</h4><ul><li><b>CB</b> – “Press” alignment, inside leverage or ability alignment: play #1 man to man</li><li><b>wS</b> – 8-10 yds deep, 3-4 yds outside OT: play deep 1/2, help against deep crosser from callside or for CB</li><li><b>Bl</b> – ability alignment: play #2 man underneath, watch out for “Bubble” screen; if edge rusher: blitz peel / spy</li><li><b>W</b> – front / adjustment alignment: play #2 man; if no #2 watch out for 1st crosser from callside</li></ul>"
-  },
-  "43444ee9fcb3813eb0aaef6a08c2fd8f": {
-   "title": "Fling",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/00aca25dc27762a6.jpg\" alt=\"p. 128\"><figcaption>p. 128</figcaption></figure><ul><li>4-man blitz w/ wS</li><li>wS blitzes through weak side C gap; may creep up to a more favorable position</li><li>Ts attack A gaps</li><li>ILBs have B gaps</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>DBs are shown in no specific alignment! Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb381418ca1caf1f1f35c2f": {
-   "title": "Blast",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/f2e0c0292a23e46f.jpg\" alt=\"p. 93\"><figcaption>p. 93</figcaption></figure><ul><li>Shows 5, but brings only 4 rushers</li><li>Sm pretends to rush ssB gap, opening up ssA gap for Bl</li><li>M and T attack wsA and B gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb381418df6d200005e9f5a": {
-   "title": "Flex",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/8059c18db0ba0b09.jpg\" alt=\"p. 38\"><figcaption>p. 38</figcaption></figure><ul><li>E and Bl: flex 5 (50), from 2-pt stance</li><li>M in 2i, T in 4i</li><li>“just another different look”</li><li>same principles as “BASE”</li></ul>"
   },
   "43444ee9fcb381469411d666ff94b210": {
    "title": "King",
@@ -224,119 +92,17 @@
    "edited": "2027-01-01T13:14:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/8e784d045915e426.svg\" alt=\"Base · strength left · Play Maker · sync 8e784d0459.0c4fd4212e\"><figcaption>Base · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0c4fd4212e0d5442.svg\" alt=\"Tite · strength right · Play Maker · sync 8e784d0459.0c4fd4212e\"><figcaption>Tite · strength right · Play Maker</figcaption></figure><ul><li>5-man blitz incl. Bl and W</li><li>Attacks ws edge (W and Bl) and both A gaps (M, T)</li><li>E must attack outside shoulder of OG (*E may cheat w/ alignment)</li><li>Bl attacks inside shoulder of OT</li><li>W: delay, give Bl enough time to do so</li><li>Sm has to scrape and secure C gap / edge</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
   },
-  "43444ee9fcb3814bb3f0dac17a450998": {
-   "title": "Fury",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/3ac2d82e64df0ebe.jpg\" alt=\"p. 129\"><figcaption>p. 129</figcaption></figure><ul><li>5-man blitz w/ wS</li><li>wS blitzes through strong side A gap; may creep up to a more favorable position</li><li>If wS creeps up, $ might also need to get in a more favorable position to play the called coverage</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>DBs are shown in no specific alignment! Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb3814bb9bcc47c75cb33f4": {
-   "title": "Brains",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/b27fb0e70d457a54.jpg\" alt=\"p. 36\"><figcaption>p. 36</figcaption></figure><p>DL move to strong side (5 [-7]-3-1-5 [-7]), S moves down towards line on weak side (preferable in a 2-point stance), as does BL, shortly before the snap (if and when used as stem, LB gives the call)</p>"
-  },
-  "43444ee9fcb3814e9dc9f36b0696fcfb": {
-   "title": "Texas",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/b98cc28ca682b6cf.jpg\" alt=\"p. 62\"><figcaption>p. 62</figcaption></figure><ul><li>Twist involving MT or T and E or Bl (plus, remaining DL[s] on a slant)</li><li>“Penetrator” (M / T) attacks outside hip of OT</li><li>“Looper” (E / Bl) will then attack B gap</li><li>Remaining DL(s) will slant through gap towards call side</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb38151938bf79ca79c41e0": {
-   "title": "$lide",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/9799d523295379f6.jpg\" alt=\"p. 127\"><figcaption>p. 127</figcaption></figure><ul><li>Strong side safety ($) blitz through ssB gap</li><li>E and M attack ssC and ssA gap accordingly</li><li>$ needs to disguise his intention to blitz or delay</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>DBs are shown in no specific alignment! Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb3815395ccc388a1bc8905": {
-   "title": "Snake",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/ef2ac15637e6f7c0.jpg\" alt=\"p. 110\"><figcaption>p. 110</figcaption></figure><ul><li>5-man blitz incl. Sn and W</li><li>ssDL and edge players stunting over strong side edge and A gap, W through wsA gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb38155addada729b1a5c08": {
-   "title": "2 (Tampa 2)",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/4d41985fd9ee3152.jpg\" alt=\"p. 139\"><figcaption>p. 139</figcaption></figure><figure><img loading=\"lazy\" src=\"img/fb8c453c499e7bac.jpg\" alt=\"p. 140\"><figcaption>p. 140</figcaption></figure><p>“True” zone coverage</p><ul><li>w/ middle hole dropper</li><li>OLBs are seam droppers</li><li>CBs play funnel technique</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>CBs use “funnel“ technique, Sn and W are our “seam droppers“ and try to keep receivers from crossing the hashes (“Seams“); no ball must be caught over their inside shoulders</p></div></aside>"
-  },
-  "43444ee9fcb3815c8709fd20eabdf4af": {
-   "title": "Load (vs 3x1)",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/924e89f0edf20b9d.jpg\" alt=\"p. 214\"><figcaption>p. 214</figcaption></figure><figure><img loading=\"lazy\" src=\"img/fa03a6a6be35c8bc.jpg\" alt=\"p. 215\"><figcaption>p. 215</figcaption></figure><figure><img loading=\"lazy\" src=\"img/441d959d7f9f4f13.jpg\" alt=\"p. 216\"><figcaption>p. 216</figcaption></figure><figure><img loading=\"lazy\" src=\"img/12e6e03c19f92f3b.jpg\" alt=\"p. 217\"><figcaption>p. 217</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f84131a96cd887fe.jpg\" alt=\"p. 240\"><figcaption>p. 240</figcaption></figure><p>Possible calls vs. 3x1: Load, Load / Pair, Blue, Solo, Solo / Pair, Bunch / Solo or Pair, Trio (default for any 3x1). The offense’s potential 5 receivers are covered by 7 defenders.</p><h4>Callside</h4><ul><li><b>CB</b> – 5-8 x -1 yds to #1 (inside of #1): plays deep outside 1/4</li><li><b>$</b> – 5-8 x -2 yds to #3 (inside of #3), 5 x 2 yds if TE (outside of #3): plays deep inside callside 1/4</li><li><b>Sn</b> – 3-5 x -1 yds to #2 (inside #2): flat player; if #2 to #4 move out on “Bubble” or “Swing”, do not attack until QB has locked eyes on receiver; call for help on “Screen” from ILB</li><li><b>Sm</b> – watch for deep “Crosser” from callside and alarm away side; also watch for underneath crossers from both sides; support Sn against screen</li><li><b>W</b> – watch for 1st underneath crosser</li></ul><h4>Away side</h4><ul><li><b>CB</b> – “Press” alignment, inside leverage or ability alignment: play #1 man to man</li><li><b>wS</b> – 8-10 yds deep, 3-4 yds outside OT: play deep 1/2, help against deep crosser from callside or for CB</li><li><b>Bl</b> – ability alignment: play #2 man underneath, watch out for “Bubble” screen; if edge rusher: blitz peel / spy</li><li><b>W</b> – front / adjustment alignment: watch out for 1st crosser from callside, play underneath inside 1/4, help in flats</li></ul>"
-  },
-  "43444ee9fcb3815e902ae6358c613add": {
-   "title": "Extra",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/c946097342cb4be4.jpg\" alt=\"p. 61\"><figcaption>p. 61</figcaption></figure><ul><li>Twist involving E or Bl and MT or T (plus remaining DL[s] on a slant [“Charge”])</li><li>“Penetrator” (E / Bl) attacks outside hip of OG</li><li>“Looper” will then attack C gap</li><li>Remaining DL(s) will slant (“Charge”) through gap</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility</li><li>*E may cheat w/ alignment</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
-  "43444ee9fcb3816588a5f87639544ec9": {
-   "title": "Sticks",
-   "icon": "",
-   "edited": "2026-12-31T23:58:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/4ac1dcb5bcfe2306.jpg\" alt=\"p. 133\"><figcaption>p. 133</figcaption></figure><p>We will show heavy pressure w/ 7 rushers, bring 6. No coverage player shall align deeper than “the Sticks” minus 2 yds. We want to force the QB to throw the quick pass and make the tackle before the receiver can clear “the Sticks”.</p><ul><li>Sn and W: show ssC / wsB gap but attack ssB and wsA gaps</li><li>M and T: attack ssA / wsB gaps</li><li>CBs, $, wS: cover 0</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>“Sticks“ is a 3rd down concept</p></div></aside>"
-  },
   "43444ee9fcb381669099df002df540c9": {
    "title": "Coverages – Basics",
    "icon": "",
    "edited": "2026-12-31T23:58:00.000Z",
    "html": "<h3><span class=\"c-red\">How we cover</span></h3><p>We usually don’t use “pure” zone coverages. Instead we employ match coverages or zone coverages with man techniques.</p><ul><li><b>Mainly:</b> “0” / “1” and split field coverages (SFCs)</li><li><b>In certain situations:</b> “FIT”, “Red” and “GL”</li><li><b>Mostly as change-ups:</b> “2”, “23”, “3R, S/C, B” or “Match”, “Zombie” and “Bandit”</li></ul><p>Zones: Swing, Flats, Curl, Hook, Middle Hole, Seams, Deep ½ / ⅓ / ¼. Underneath = LoS to about +12 yds. Zone limits are vague, not definite.</p><h3><span class=\"c-red\">Differences at a glance</span></h3><div class=\"tb\"><table><tr><th>Coverage</th><th>Main characteristics</th></tr><tr><td>3</td><td>Match, 3 deep, 4–5 underneath; safety replaces OLB / ILB on blitz; $ rolls to pss flats or inside underneath; wS deep 1/3</td></tr><tr><td>3R</td><td>3 deep / 4 underneath true zones; safety always rolls to pss flats or to the side of the blitzing OLB / ILB; good adjustment vs. motion</td></tr><tr><td>3C / 3S</td><td>Match, 3 deep, 3 (“Sky” = “Bandit”) to 5 underneath; “Cloud”: CB is the flats defender</td></tr><tr><td>3B</td><td>Combo (zone / man), 3 deep, 3–4 underneath; CBs keep inside leverage on #1, LBs outside leverage on #2</td></tr><tr><td>4</td><td>4 deep / 3–4 underneath; safeties are force players and help vs. run; CBs read #1 to #2</td></tr><tr><td>Bandit</td><td>True replacement, 3 deep / 3 underneath; safety replaces blitzing LB to his side</td></tr><tr><td>Zombie</td><td>Combo; can be a “Drop 8” prevent coverage; CBs man, safeties deep halves, 2–4 underneath</td></tr></table></div><h3><span class=\"c-red\">Split field coverages</span></h3><p>The call is <b>Callside / Away side</b>, e.g. “Palms // Sky”. Callside: Palms, Robber, Trap. Away side: Sky, Read, Macho, Pair. Vs. 3x1: Load, Blue, Solo, Bunch, Trio. Vs. 4x1: Square.</p><p><span class=\"c-gray\">Source: playbook p. 135–136, 166, 175–177. Every coverage has its own card in the Call Database.</span></p><h3><span class=\"c-red\">Slides</span></h3><figure><img loading=\"lazy\" src=\"img/88de332f2c96948f.jpg\" alt=\"p. 135 – field zones\"><figcaption>p. 135 – field zones</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3e47b997b22060bc.jpg\" alt=\"p. 136 – what we play\"><figcaption>p. 136 – what we play</figcaption></figure><figure><img loading=\"lazy\" src=\"img/600bfdf16205a689.jpg\" alt=\"p. 175 – split field coverages\"><figcaption>p. 175 – split field coverages</figcaption></figure><figure><img loading=\"lazy\" src=\"img/924e89f0edf20b9d.jpg\" alt=\"p. 176 – split field vs 2x2 (2x1)\"><figcaption>p. 176 – split field vs 2x2 (2x1)</figcaption></figure><figure><img loading=\"lazy\" src=\"img/924e89f0edf20b9d.jpg\" alt=\"p. 177 – split field vs 2x2\"><figcaption>p. 177 – split field vs 2x2</figcaption></figure><a class=\"pg\" data-page=\"44744ee9fcb3800889d9c9abf9cb08cc\">Cover 1/0</a><hr><h3>Calls</h3><a class=\"pg\" data-page=\"44744ee9fcb381ee9b60dfbed466504b\">3 (Match)</a><a class=\"pg\" data-page=\"44744ee9fcb381738d36e3fe3089bc19\">3R (Roll)</a><a class=\"pg\" data-page=\"44744ee9fcb3819eb1a0e65591c59989\">Bandit (6)</a><a class=\"pg\" data-page=\"44744ee9fcb381098b25f0e4a1b42191\">Z (Zombie)</a>"
   },
-  "43444ee9fcb38168af75e90c11a1e1e3": {
-   "title": "Hem",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/b20ed66c562e7c83.jpg\" alt=\"p. 102\"><figcaption>p. 102</figcaption></figure><ul><li>Very similar to “Edge”</li><li>5-man blitz incl. Bl and Sn</li><li>3 blitzers over (passing) weak side, 2 to (passing) strong side</li><li>Edge players (Sn, Bl) stunting over edge, have “Blitz Peel”</li><li>Both A gaps need to be hit (E, M), T has wsB gap</li><li>ILBs secure B gaps</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb3816b8a43d4e41161f086": {
-   "title": "Spill",
-   "icon": "",
-   "edited": "2027-01-01T13:14:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/bf8e75395afb9689.svg\" alt=\"Base · strength left · Play Maker · sync bf8e75395a.3673aa069a\"><figcaption>Base · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3673aa069affb445.svg\" alt=\"Base · strength right · Play Maker · sync bf8e75395a.3673aa069a\"><figcaption>Base · strength right · Play Maker</figcaption></figure><ul><li>Slant to left side</li><li>Each DL slants to next or nearest gap to left side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
-  "43444ee9fcb3816bb197c80ef355485f": {
-   "title": "Backfire",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/ac02865d610e5e84.jpg\" alt=\"p. 121\"><figcaption>p. 121</figcaption></figure><ul><li>Fire zone blitz</li><li>5 rushers, 3 on weak side (M, Sm [delay] and W)</li><li>*E may cheat w/ alignment</li><li>T as DL dropper</li><li>Sn and Bl: “flash and drop”</li><li>6 men left for coverage tasks</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
-  },
   "43444ee9fcb3816d88aeebf6cf99deda": {
    "title": "Shadow",
    "icon": "",
    "edited": "2027-01-01T00:00:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/ad65bd2b9fd5d2db.jpg\" alt=\"p. 82\"><figcaption>p. 82</figcaption></figure><ul><li>Blitz involving Sn and all three DL</li><li>Sn attacks next gap inside</li><li>E supports (ssB or ssC), M attacks ssA gap, T his default gap*</li><li>*E may cheat w/ alignment</li><li>*Note: Hitting the default gaps might not always be possible, some fronts or offense formations might call for adjustments</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb38170beddcc3f29625f9b": {
-   "title": "Rain",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/e31cf777d6397876.jpg\" alt=\"p. 97\"><figcaption>p. 97</figcaption></figure><ul><li>Shows 6, but brings only 4 rushers</li><li>Involves DL and pss OLB (Sn)</li><li>DL stunt through next gap towards ws</li><li>Sn rushes over the edge</li><li>Sm and Bl creep up or “flash and drop”</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb38171a240f6dbe1396825": {
-   "title": "Strangle",
-   "icon": "",
-   "edited": "2027-01-01T13:14:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/8ca5ccd90bfb4414.svg\" alt=\"Okie · strength left · Play Maker · sync 8ca5ccd90b.f2d6aacabf\"><figcaption>Okie · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f2d6aacabff607d5.svg\" alt=\"Okie · strength right · Play Maker · sync 8ca5ccd90b.f2d6aacabf\"><figcaption>Okie · strength right · Play Maker</figcaption></figure><ul><li>Slant to right side</li><li>Each DL slants to next or nearest gap to right side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb3817493ced356daa14451": {
-   "title": "Jacks",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/1bfef1d4ce45dcd3.jpg\" alt=\"p. 60\"><figcaption>p. 60</figcaption></figure><ul><li>Slant to outside</li><li>Each DL slants to nearest gap towards outside</li><li>When in doubt, M will attack ssA gap and E attacks ssC gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb38174b850f9334803c2e9": {
-   "title": "3C (Cloud)",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/d5c8fe886973c783.jpg\" alt=\"p. 157\"><figcaption>p. 157</figcaption></figure><p>Adjustment for our 3-deep coverages</p><ul><li>Zone and man principles</li><li>3 deep zones</li><li>5 underneath zones</li><li>“Cloud”: CB is the flats defender</li></ul>"
-  },
-  "43444ee9fcb38176826bf81dc675aea9": {
-   "title": "Wipe",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/c71bac63b648c542.jpg\" alt=\"p. 73\"><figcaption>p. 73</figcaption></figure><ul><li>3-man twist w/ T looping through strong side A gap, while E and M attack the ssB and wsA gaps</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Over” tag</p></div></aside>"
   },
   "43444ee9fcb38177857ee349b7abfc3d": {
    "title": "Blood",
@@ -356,35 +122,11 @@
    "edited": "2027-01-01T00:01:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/c3e08b22e40577c8.jpg\" alt=\"p. 68\"><figcaption>p. 68</figcaption></figure><ul><li>Double line twist</li><li>C gaps 1st, B gaps 2nd</li><li>“Penetrators” (M, T) attack C gaps</li><li>“Loopers” (E, Bl) will then attack B gaps</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li><li>Best out of 4-man fronts (Base, Over, 22)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
   },
-  "43444ee9fcb3817a8dacf6d15db07a57": {
-   "title": "405",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/2fe8f8437da6534f.jpg\" alt=\"p. 43\"><figcaption>p. 43</figcaption></figure><p>move to a 4-0-5 alignment, shortly before the snap (LB gives the call)</p>"
-  },
-  "43444ee9fcb3817da908f36cb5e6e7df": {
-   "title": "Mate",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/402ac40becf6e82c.jpg\" alt=\"p. 66\"><figcaption>p. 66</figcaption></figure><ul><li>Twist involving MT and T (plus remaining DL[s] on a slant [“Charge”])</li><li>“Penetrator” (M) attacks closest A gap to T</li><li>“Looper” (T) will then exchange gap w/ “Penetrator”</li><li>Remaining DL(s) will slant (“Charge”) through gap</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li><li>Best out of 4-man fronts (Base, Over, 22, …)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
   "43444ee9fcb3817e827df998eb8dbdff": {
    "title": "Slam",
    "icon": "",
    "edited": "2027-01-01T00:00:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/7608ac4e92ac4938.jpg\" alt=\"p. 87\"><figcaption>p. 87</figcaption></figure><ul><li>DL tries to “pull OL towards the strong side”</li><li>Sm blitzes wsB gap</li><li>Bl can support using “Flash ‘n’ Drop” technique (optional); blitz will then become an “Illusion” blitz</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb3817f808ccd2d0eb71558": {
-   "title": "Anarchy",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/f1c5119b63e3027d.jpg\" alt=\"p. 39\"><figcaption>p. 39</figcaption></figure><p>no real alignment, except for E and T: 4i; Everyone else can move freely, must be able to play assignment at snap</p><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Only to be used in 3rd down situations</p></div></aside>"
-  },
-  "43444ee9fcb3817f8623f47380f626af": {
-   "title": "Bunch/",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/b5b78550724e7175.jpg\" alt=\"p. 227\"><figcaption>p. 227</figcaption></figure><figure><img loading=\"lazy\" src=\"img/c7e2df0ad58eea3b.jpg\" alt=\"p. 228\"><figcaption>p. 228</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a9e414409f755331.jpg\" alt=\"p. 234\"><figcaption>p. 234</figcaption></figure><p>3x1 bunch coverage. The offense’s potential 5 receivers are covered by 7 defenders.</p><ul><li><b>CB</b> – 5-8 x 2 yds, ability alignment: plays receiver w/ vertical outside release man to man; weave inside, stay inside over the top</li><li><b>Sn</b> – ½-3 yds deep, head up #2: flats defender; “press” or “jam” #2</li><li><b>$</b> – 5-8 x -2 yds to #3 (inside of #3): plays receiver w/ vertical inside release man to man</li><li><b>Sm</b> – front / adjustment alignment: watch for underneath crossers from call side; support Sn against screen</li></ul>"
   },
   "43444ee9fcb3817f98c0f269654a55fd": {
    "title": "White",
@@ -392,41 +134,11 @@
    "edited": "2027-01-01T00:01:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/2c6844b88dca94cd.jpg\" alt=\"p. 79\"><figcaption>p. 79</figcaption></figure><ul><li>Double A blitz w/ W and M</li><li>W must not reveal his commitment to blitz</li><li>T has to “pull wsG towards outside”</li><li>E has to subtly make OL / QB believe he is part of blitz scheme</li></ul><p>*Note: It might be – from some fronts – better / easier to have the T (not M) blitz through the wsA gap …</p><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of Base and “Okie” alignment</p></div></aside>"
   },
-  "43444ee9fcb38181be4ee5c2404403ac": {
-   "title": "FIT",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/4fdc0823c600bd3f.jpg\" alt=\"p. 246\"><figcaption>p. 246</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d33fc011ba4989e9.jpg\" alt=\"p. 247\"><figcaption>p. 247</figcaption></figure><figure><img loading=\"lazy\" src=\"img/26dfa6680d4d84cf.jpg\" alt=\"p. 248\"><figcaption>p. 248</figcaption></figure><figure><img loading=\"lazy\" src=\"img/24bba75e8de03dd9.jpg\" alt=\"p. 249\"><figcaption>p. 249</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d67b03adf3f87273.jpg\" alt=\"p. 250\"><figcaption>p. 250</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0d3ea681dbd6f610.jpg\" alt=\"p. 251\"><figcaption>p. 251</figcaption></figure><p>Used when running 5-6-man blitzes which involve any kinds of personnel (“Fire Zone Blitzes”). This is also a hybrid pattern match coverage. Since any kind of player might be involved in the called fire zone blitz, we refer to:</p><ul><li><b>C</b> = vertical outside route defenders, sink to deep 1/3</li><li><b>LD</b> = left dropper, read #1 to #2, protect the seam</li><li><b>RD</b> = right dropper, read #1 to #2, protect the seam</li><li><b>MD</b> = middle dropper, read #2 to #3, protect the middle (SCIF defender)</li><li><b>F</b> = deep middle route defender, protect the deep middle (Post)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples show the defense vs. 2 common route combinations out of a 2x2 set and a 3x2 set</p></div></aside>"
-  },
   "43444ee9fcb381839325fe5cfefa9414": {
    "title": "Slash",
    "icon": "",
    "edited": "2027-01-01T00:01:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/e281fdccf2dc04d0.jpg\" alt=\"p. 77\"><figcaption>p. 77</figcaption></figure><ul><li>Double A blitz w/ Sn and M</li><li>Sn must not reveal his commitment to blitz</li><li>T has to “pull wsG towards outside”</li><li>E has to subtly make OL / QB believe he is part of blitz scheme, open up the A gap for Sn</li></ul><p>*Note: It might be – from some fronts – better / easier to have the T (not M) blitz through the wsA gap … vs. ssTE: $ should – if possible – help defend the edge</p><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of Base and “Okie” alignment</p></div></aside>"
-  },
-  "43444ee9fcb38183b3acd3f8e33eab6c": {
-   "title": "3B (Bracket)",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/5880a90579758fb2.jpg\" alt=\"p. 158\"><figcaption>p. 158</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e94ecf237567086a.jpg\" alt=\"p. 159\"><figcaption>p. 159</figcaption></figure><p>Adjustment for our 3-deep coverages</p><ul><li>Zone and man principles</li><li>3 deep zones, 3–4 underneath zones</li><li>Bracket coverage vs. slots</li><li>CB: zone inside out</li><li>LBs / safety and single safety play “Bracket” vs slot</li><li>Gives us the possibility of a 6-man rush</li></ul>"
-  },
-  "43444ee9fcb38185a9f1f9bc699b754e": {
-   "title": "Pinch",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/57f75a969e86e321.jpg\" alt=\"p. 59\"><figcaption>p. 59</figcaption></figure><ul><li>Slant to inside</li><li>Each DL slants to nearest gap towards inside</li><li>When in doubt, M will attack ssA gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
-  "43444ee9fcb3818fb625faaf8984a1d9": {
-   "title": "/Pair",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/67e53296c688fc7d.jpg\" alt=\"p. 208\"><figcaption>p. 208</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e1bd75d7872a4c72.jpg\" alt=\"p. 209\"><figcaption>p. 209</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0642ff7e0aa7d39a.jpg\" alt=\"p. 210\"><figcaption>p. 210</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1c5fd68f57816a43.jpg\" alt=\"p. 211\"><figcaption>p. 211</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1d73e3c77242d70a.jpg\" alt=\"p. 212\"><figcaption>p. 212</figcaption></figure><figure><img loading=\"lazy\" src=\"img/7d1230cad1941cfb.jpg\" alt=\"p. 213\"><figcaption>p. 213</figcaption></figure><figure><img loading=\"lazy\" src=\"img/cd1b3a602a59fa1b.jpg\" alt=\"p. 235\"><figcaption>p. 235</figcaption></figure><p>Away side coverage (“Palms // Pair”), also used vs. 3x1 (“Load // Pair”).</p><h4>CB – ability alignment, 5-8 x -1 yds to #1 (inside of #1)</h4><ul><li>Flats defender</li></ul><h4>wS – 8-10 yds deep, 3-4 yds outside of OT</h4><ul><li>responsible for deep 1/2</li><li>help against deep crosser from callside</li><li>help CB</li></ul><h4>Bl – ability alignment, 4x2 yds or 2x4 yds</h4><ul><li>vs. RB: play swing zone, watch out for “Bubble” / Screen route</li><li>Screen pass responsibility</li><li>if blitz assignment / edge rusher: blitz peel / spy</li><li>underneath inside 1/4 defender; attack “Bubble”, “Swing”, Screen when QB locked eyes</li></ul><h4>W – front / adjustment alignment</h4><ul><li>responsible for inner underneath 1/4 or 1/5</li><li>If cs #3 blocks or no back at all: watch out for crosser from callside</li><li>alternative assignments: Drop, Spy, watch for Screen or Draw, Blitz</li></ul>"
-  },
-  "43444ee9fcb381909580df5c74951f0b": {
-   "title": "Square",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/924e89f0edf20b9d.jpg\" alt=\"p. 241\"><figcaption>p. 241</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3efc2c07007ef55f.jpg\" alt=\"p. 242\"><figcaption>p. 242</figcaption></figure><figure><img loading=\"lazy\" src=\"img/cbc3f59c09f2f9c4.jpg\" alt=\"p. 243\"><figcaption>p. 243</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d47dca6b33e0c685.jpg\" alt=\"p. 244\"><figcaption>p. 244</figcaption></figure><figure><img loading=\"lazy\" src=\"img/605b52f00b63fa31.jpg\" alt=\"p. 245\"><figcaption>p. 245</figcaption></figure><p>Coverage vs. 4x1. The offense’s potential 5 receivers are covered by 7 defenders.</p><h4>Callside</h4><ul><li><b>CB</b> – ability alignment, may play “off”, “press”, “jam”: flats defender; “carry” #1 through zone; make an “In!” call if #1 runs Shallow</li><li><b>Sn</b> – 4-5 yds deep, inside shade of #2: underneath inside 1/4 defender; responsible for “Bubble” screen</li><li><b>$</b> – 5-8 yds deep, head up #3: deep outside 1/4 defender, sink slowly</li><li><b>wS</b> – 8-10 yds deep, in the MOF: sink to deep inside 1/4 to call side</li><li><b>Sm</b> – front / adjustment alignment: responsible for underneath crosser (man), jam crosser; responsible for “Tunnel” screens</li><li><b>W</b> – front / adjustment alignment: middle hole dropper; responsible for any deep crosser</li></ul><h4>Away side</h4><ul><li><b>CB</b> – ability alignment, inside leverage: play #1 man to man; may play “press”, “jam” or “off”</li><li><b>Bl</b> – ability alignment, 4x2 yds or 2x4 yds: given assignment, slow play, CBR</li></ul>"
   },
   "43444ee9fcb381919e66eac6160df2b4": {
    "title": "Crimson",
@@ -434,35 +146,11 @@
    "edited": "2027-01-01T00:00:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/4173ef68f78c7db3.jpg\" alt=\"p. 105\"><figcaption>p. 105</figcaption></figure><ul><li>5-man blitz incl. Sn and Sm</li><li>Attacks strong side (Sn and Sm) and both A gaps (E, M)</li><li>E must attack inside shoulder of OG (*E may cheat w/ alignment)</li><li>Sn must not “bail”, has to play RUN first</li><li>Sm: delay, give E enough time to come across</li><li>W has to scrape and secure edge</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
   },
-  "43444ee9fcb38191a045d96896750e15": {
-   "title": "Hammer / Nail",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/0f7713fb0715f042.jpg\" alt=\"p. 33\"><figcaption>p. 33</figcaption></figure><ul><li>DT, -Sn; 5-1-1-5; Covers 1, GL vs. run and pass</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>We use „Hammer“ or „Nail“ in GL, short yardage situations or against unbalanced, overbalanced or multiple TE formations</p></div></aside>"
-  },
-  "43444ee9fcb381949babd337229225ce": {
-   "title": "Typhoon",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/ce6c039405cdedf8.jpg\" alt=\"p. 76\"><figcaption>p. 76</figcaption></figure><ul><li>3-man twist w/ MT looping through weak side C gap, while Bl and T attack the ws A and B gaps</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Over” tag and Base alignment</p></div></aside>"
-  },
-  "43444ee9fcb381968abee21e95655e2c": {
-   "title": "Bite",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/d47d6198d1c2e6f2.jpg\" alt=\"p. 111\"><figcaption>p. 111</figcaption></figure><ul><li>5-man blitz incl. Bl and Sm</li><li>DL and edge player stunting through weak side A, B; Sm and M twist through ssA, B gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
-  },
   "43444ee9fcb381999341e0649e7e1000": {
    "title": "0",
    "icon": "",
    "edited": "2027-01-01T13:15:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/62e7174e8f7ce734.svg\" alt=\"Base · King · Empty 3x2 · strength left · Play Maker · sync 62e7174e8f\"><figcaption>Base · King · Empty 3x2 · strength left · Play Maker</figcaption></figure><p>Man coverage: 6 defenders could be involved in blitz scheme vs. a 1-back set. Even 7 rushers could be sent if the edge rushers had blitz peel / spy assignment.</p><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>The Offense‘s potential 5 receivers need to be covered by 5 defenders</p></div></aside>"
-  },
-  "43444ee9fcb3819baf9acc8c15c074e3": {
-   "title": "Veil",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/2795d84881751c5e.jpg\" alt=\"p. 96\"><figcaption>p. 96</figcaption></figure><ul><li>Shows weak side blitz, just to attack strong side</li><li>Sm shows wsA gap rush, to ultimately rush ssB gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
   },
   "43444ee9fcb3819d8eb4f17adfc6d6de": {
    "title": "Crash",
@@ -476,12 +164,6 @@
    "edited": "2027-01-01T12:27:00.000Z",
    "html": "<h3><span class=\"c-red\">vs. RUN</span> (if no stunt, dog or blitz is called)</h3><div class=\"tb\"><table><tr><th>Position</th><th>Assignment</th></tr><tr><td>E (End)</td><td>secure designated gap; neutralize blocker; read play on heel of OL, find ballcarrier and stop him (“through” blocker, if necessary)</td></tr><tr><td>M (Monster)</td><td>see End</td></tr><tr><td>T (Tackle)</td><td>see End</td></tr><tr><td>Playside ILB Sm (Sam)</td><td>secure designated gap; neutralize blocker; find ballcarrier and stop him; attack “in front of the ball”</td></tr><tr><td>Backside ILB W (Will)</td><td>secure designated gap; neutralize blocker; find ballcarrier and stop him; attack “behind the ball”</td></tr><tr><td>Sn (Sniper)</td><td>(force) contain, CBR responsibilities, secure edge (“through” blocker if necessary)</td></tr><tr><td>Bl (Blood)</td><td>see Sniper</td></tr><tr><td>FC (Field Corner)</td><td>play pass 1st; check inside to outside to inside; contain</td></tr><tr><td>BC (Boundary Corner)</td><td>play pass 1st; check inside to outside to inside; contain</td></tr><tr><td>$ ($ting)</td><td>play pass 1st; check inside to outside to inside; play “Alley”</td></tr><tr><td>wS (weak Safety)</td><td>play pass 1st; check inside to outside to inside; play “Alley”</td></tr></table></div><h3><span class=\"c-red\">Gap integrity &amp; gap exchange</span></h3><ul><li><b>Gap integrity:</b> we need to cover every single gap – every “box player” has a gap assigned</li><li><b>Gap exchange:</b> if we stunt, LBs need to know which gap they will have to defend. If a DL cannot play his assigned gap, the closest LB has to take over that gap</li><li>If W has to line up outside Bl, he has edge responsibility and Bl has inside responsibility</li></ul><h3><span class=\"c-red\">Slide</span></h3><figure><img loading=\"lazy\" src=\"img/44f9998e0c7b7516.jpg\" alt=\"p. 51 – gap integrity and gap exchange\"><figcaption>p. 51 – gap integrity and gap exchange</figcaption></figure>"
   },
-  "43444ee9fcb381a48ab2c960d00f66fd": {
-   "title": "/Macho",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/6519d62724a1c707.jpg\" alt=\"p. 206\"><figcaption>p. 206</figcaption></figure><figure><img loading=\"lazy\" src=\"img/d0c0137d284d1db9.jpg\" alt=\"p. 207\"><figcaption>p. 207</figcaption></figure><p>Away side coverage vs. 2x2 sets (“Palms // Macho”).</p><ul><li><b>CB</b> – ability alignment, inside leverage: play #1 man to man</li><li><b>wS</b> – 6-8 yds deep, 2 yds inside #2: #2 man to man; or 8 yds deep, head up #2: #2 man to man, “catch man” technique</li><li><b>Bl</b> – ability alignment, 4x2 yds or 2x4 yds: vs no back: rush, slow play, CBR</li><li><b>W</b> – front / adjustment alignment: vs back: play #3 man to man; if #3 blocks: watch out for crosser from callside or alternative assignments (Drop, Spy, watch for Screen or Draw, Blitz); vs no back: watch out for underneath crosser, spy on QB</li></ul>"
-  },
   "43444ee9fcb381a68c88cab594213520": {
    "title": "Echo",
    "icon": "",
@@ -494,18 +176,6 @@
    "edited": "2027-01-01T00:00:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/8e65f82a7badde00.jpg\" alt=\"p. 132\"><figcaption>p. 132</figcaption></figure><p>Blitz concept which leaves the offense insecure as to whether or not both A gaps are “blitzed” and which underneath zones / receivers are “covered” how and by whom.</p><ul><li><b>Double Go:</b> both LBs blitz straight or as a twist</li><li><b>Single Go:</b> one LB blitzes; they decide which one goes where, and which one stays and drops</li><li><b>Fox:</b> both LBs drop shortly before the snap (need to be ready to plug the gap)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>„Double A“ is a 3rd down or passing situation concept</p></div></aside>"
   },
-  "43444ee9fcb381a988d9e9d80fd7429c": {
-   "title": "Surge",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/05bbb41cc8ad6b77.jpg\" alt=\"p. 108\"><figcaption>p. 108</figcaption></figure><ul><li>5-man blitz incl. Sm and Bl</li><li>Sm attacks ssB gap w/ delay</li><li>E, Bl attack C gaps</li><li>M and T attack neighboring gaps</li><li>W secures wsA gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb381acaab0d64dbb6769fa": {
-   "title": "Fly",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/6d124fc5026d601d.jpg\" alt=\"p. 49\"><figcaption>p. 49</figcaption></figure><p>move to a 4i-0-4i (“Tite”) alignment, w/ Sn becoming 3rd deep safety, shortly before the snap (LB gives the call)</p><p>Sn’s and wS’s alignment: 6 – 17 yds depth, between ToN and hashes</p><p>*LB needs to check if sensible vs. given formation before making the tag call</p>"
-  },
   "43444ee9fcb381afb35cfea944cf5d7e": {
    "title": "$ting",
    "icon": "",
@@ -517,12 +187,6 @@
    "icon": "",
    "edited": "2027-01-01T13:15:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/a782f89daf3d5fff.jpg\" alt=\"p. 162\"><figcaption>p. 162</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ad42913028242b00.jpg\" alt=\"p. 163\"><figcaption>p. 163</figcaption></figure><figure><img loading=\"lazy\" src=\"img/81f0c89218bff9aa.svg\" alt=\"Base · 2x2 · strength left · Play Maker · sync 81f0c89218.a8426f1ce9\"><figcaption>Base · 2x2 · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/a8426f1ce9919877.svg\" alt=\"Base · 3x1 · strength left · Play Maker · sync 81f0c89218.a8426f1ce9\"><figcaption>Base · 3x1 · strength left · Play Maker</figcaption></figure><p>Mix of zone and man</p><ul><li>CBs are playing man</li><li>Rest plays zone</li></ul><h4>w/ 2 LBs gone</h4><ul><li>Pros: high pressure on QB, most dangerous receivers vs. man/man, safeties can give run support</li><li>Cons: we are giving up the quick pass to RB or to Flats</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>”Zombie“ is primarily a so called “Drop 8“ coverage, but not necessarily or exclusively</p></div></aside>"
-  },
-  "43444ee9fcb381b4b363f36d1d2d11ed": {
-   "title": "Wave",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/0049290dd5004b7b.jpg\" alt=\"p. 109\"><figcaption>p. 109</figcaption></figure><ul><li>5-man blitz incl. W and Bl</li><li>W attacks wsB gap w/ delay</li><li>E, Bl attack C gaps</li><li>M and T attack neighboring gaps</li><li>Sm secures ssB gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
   },
   "43444ee9fcb381b69d36dc037186c561": {
    "title": "Book",
@@ -560,42 +224,6 @@
    "edited": "2026-12-31T23:58:00.000Z",
    "html": "<h3><span class=\"c-red\">After the whistle</span></h3><p>Since we avoid huddling, everybody looks over to the sideline immediately after the play is called dead and checks with the coaches for the hand signals.</p><h3><span class=\"c-red\">A play call consists of</span></h3><ol><li>(Front – base alignment will not be called)</li><li>(Front tag – adjustment / stem)</li><li>(Stunt / Dog / Blitz)</li><li>Coverage</li></ol><aside class=\"c-gray_background\"><span class=\"ic\">💡</span><div><p>Example: <b>(Base /) Over · Edge · Bandit</b></p></div></aside><h3><span class=\"c-red\">Adjusting or “Icing” a call</span></h3><p>If a call can’t be executed (e.g. “Palms” was called vs. an expected 2x1 / 2x2, but the offense shifts or motions into 3x1) we can:</p><ul><li><b>Audible</b> another call – “Check” by safety, hand signal to 3, 3R, 4, Blue, Solo, Load … (needs to fit the stunt / blitz)</li><li><b>“Ice”</b> the complete call and execute a basic call such as “BASE (or a tag that still works), 4” – or a game-specific call</li><li><b>“Fire”</b> changes the call to a game-specific call (simple blitz w/ fitting coverage)</li></ul><h3><span class=\"c-red\">Calling the strong side</span></h3><p><b>Formation’s strong side</b> – in the middle of the field and vs 2x2 sets:</p><ul><li>to side w/ TE, or</li><li>to side w/ most potential blockers, or</li><li>away from RB</li></ul><p><b>Passing strong side</b> – side w/ most potential receivers, no matter whether that’s the field or the boundary.</p><h3><span class=\"c-red\">Alignments / techniques</span></h3><ul><li>Head-up alignments have even numbers (0, 2, 4, 6, 8)</li><li>Inside shades are even numbers with an “i” (2i, 4i, 6i, 8i)</li><li>Outside shades have odd numbers (1, 3, 5, 7, 9)</li><li>Gaps: A (center–guard), B (guard–tackle), C (tackle–TE), D (outside TE)</li><li>Hybrids (Sniper, Blood) align in an apex, ~3–4 yds</li></ul><p><span class=\"c-gray\">Source: playbook p. 12–21. Alignment diagrams for DL, hybrids, LBs and DBs are below.</span></p><h3><span class=\"c-red\">Slides</span></h3><figure><img loading=\"lazy\" src=\"img/8b0cad2b6dd08a2e.jpg\" alt=\"p. 13 – play call\"><figcaption>p. 13 – play call</figcaption></figure><figure><img loading=\"lazy\" src=\"img/24ca2e9a7d7c5177.jpg\" alt=\"p. 15 – strong side\"><figcaption>p. 15 – strong side</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ba43bf2779fbe7fe.jpg\" alt=\"p. 12 – gaps and techniques\"><figcaption>p. 12 – gaps and techniques</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f45c360b1d438a39.jpg\" alt=\"p. 16 – alignments: DL\"><figcaption>p. 16 – alignments: DL</figcaption></figure><figure><img loading=\"lazy\" src=\"img/0e3105607cf45483.jpg\" alt=\"p. 17 – alignments: hybrids (apex)\"><figcaption>p. 17 – alignments: hybrids (apex)</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1a44d28944825141.jpg\" alt=\"p. 18 – alignments: hybrids\"><figcaption>p. 18 – alignments: hybrids</figcaption></figure><figure><img loading=\"lazy\" src=\"img/56c49df762bbf146.jpg\" alt=\"p. 19 – alignments: linebackers\"><figcaption>p. 19 – alignments: linebackers</figcaption></figure><figure><img loading=\"lazy\" src=\"img/64f039d0aa9e6197.jpg\" alt=\"p. 20 – alignments: defensive backs\"><figcaption>p. 20 – alignments: defensive backs</figcaption></figure><figure><img loading=\"lazy\" src=\"img/dfda881ea2cef689.jpg\" alt=\"p. 21 – the 8 of the 8-3 Psycho Attack\"><figcaption>p. 21 – the 8 of the 8-3 Psycho Attack</figcaption></figure>"
   },
-  "43444ee9fcb381bea252ea6f3f564e33": {
-   "title": "Outlaw",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/cdd0a4f9568b33d1.jpg\" alt=\"p. 100\"><figcaption>p. 100</figcaption></figure><ul><li>“Read” blitz for E and Bl</li><li>Both read action of their respective T:</li><li>if they see a down block, they get in the hip pocket, run by his heels and close the B gap, or</li><li>if they face a block, they step uphill and then cross face the T, closing the B gap</li><li>Both actions free Sm and W to scrape to the outside (or chase a pull to the other side)</li><li>Sm and W act accordingly</li><li>M and T shoot / close the A gaps</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples from Base and after acting out “Brains” tag</p></div></aside>"
-  },
-  "43444ee9fcb381bf909ecb88a6f5e220": {
-   "title": "Lightning",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/d122b43f49bbfe36.jpg\" alt=\"p. 131\"><figcaption>p. 131</figcaption></figure><ul><li>5-man blitz including both CBs</li><li>DL slants through strong side A and C gaps and ws B gap</li><li>(Sn and Bl: “flash &amp; drop”)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>DBs are shown in no specific alignment! Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb381bfb832c133e3144f5c": {
-   "title": "/Read",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/cde9601b0c7a56d9.jpg\" alt=\"p. 200\"><figcaption>p. 200</figcaption></figure><figure><img loading=\"lazy\" src=\"img/112e9ec356e018eb.jpg\" alt=\"p. 201\"><figcaption>p. 201</figcaption></figure><figure><img loading=\"lazy\" src=\"img/48b335d988401f5e.jpg\" alt=\"p. 202\"><figcaption>p. 202</figcaption></figure><figure><img loading=\"lazy\" src=\"img/15d789d33fe897a5.jpg\" alt=\"p. 203\"><figcaption>p. 203</figcaption></figure><figure><img loading=\"lazy\" src=\"img/c5e60f79c2681bb4.jpg\" alt=\"p. 204\"><figcaption>p. 204</figcaption></figure><figure><img loading=\"lazy\" src=\"img/42a47d76fd5a0cf0.jpg\" alt=\"p. 205\"><figcaption>p. 205</figcaption></figure><p>Away side coverage vs. 2x2 sets (“Palms // Read”). Almost identical to callside “Palms”; played exclusively to the away side.</p><h4>CB – 5-8 x -1 yds to #1 (inside of #1)</h4><ul><li>read #1 to #2</li><li>play #1 man to man, unless #1 goes shallow inside (“In!”)</li><li>play #1 inside and over the top</li><li>push down towards short routes</li><li>call for help by W</li><li>If “Out!” is made by wS, play #2</li><li>“Blue” has the same assignments for the backside CB as the CB on callside w/ “Palms”</li></ul><h4>wS – 8-10 x -1 yds to #2, inside of #2</h4><ul><li>read #2 to #1</li><li>play #2 man to man on vertical release (anything deeper than 5-6 yds, past LB)</li><li>if #2 runs out (within 5-6 yds, past LB) give “Out!” call for CB, and take over #1 (over top)</li><li>If #2 releases inside move to deep 1/3, help CB underneath, continuing to check on #2 in case route turns vertical</li><li>Watch out for deep crosser from callside</li></ul><h4>Bl – ability alignment, 4x2 yds or 2x4 yds</h4><ul><li>Blitz peel / spy if blitz assignment</li><li>Screen pass responsibility</li></ul><h4>W – front / adjustment alignment</h4><ul><li>Watch out for crosser from callside</li><li>alternative assignments: Drop, Spy, watch for Screen or Draw, Blitz</li></ul>"
-  },
-  "43444ee9fcb381bfbba4d4b31712d850": {
-   "title": "Pitch",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/c1d85b05c5369eba.jpg\" alt=\"p. 90\"><figcaption>p. 90</figcaption></figure><ul><li>Similar to “Bat”, blitz involving Bl and all three DL</li><li>M and E attack next / nearest gaps towards weak side, while T and Bl twist through wsC and B gap</li><li>T and Bl can decide on their own who will be “Penetrator”, “Looper”</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
-  "43444ee9fcb381bfbd09d70f41332f8d": {
-   "title": "Brawn",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/b846aab1fe12a83a.jpg\" alt=\"p. 37\"><figcaption>p. 37</figcaption></figure><p>E and BL change sides, M shifts to a ws1 alignment (5 [-7]-1-3-5 [-7]), S moves down towards line on strongside (preferable 2-point stance) shortly before the snap (if and when used as stem, LB gives the call)</p>"
-  },
-  "43444ee9fcb381c18056df2a0dd2b693": {
-   "title": "Shroud",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/1b1c36355ef32111.jpg\" alt=\"p. 95\"><figcaption>p. 95</figcaption></figure><ul><li>Shows strong side blitz, just to attack weak side</li><li>W shows ssA gap, then hits wsB gap</li><li>T attacks wsA gap</li><li>Bl delays his rush (delayed blitz)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
   "43444ee9fcb381c1938bda43716d99f5": {
    "title": "Base Front Adjustments",
    "icon": "",
@@ -608,29 +236,11 @@
    "edited": "2027-01-01T00:01:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/53e54cf7f576fb00.jpg\" alt=\"p. 44\"><figcaption>p. 44</figcaption></figure><p>move to a 5-3-1-5 (Bl) alignment, shortly before the snap (LB gives the call)</p><p>*as in our BASE alignment, vs. a true TE, our E moves to a 6i alignment (in BASE and OVER only!)</p>"
   },
-  "43444ee9fcb381c58ce1ea866f3b2ac6": {
-   "title": "Tomb",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/1b9efec70e576b50.jpg\" alt=\"p. 115\"><figcaption>p. 115</figcaption></figure><ul><li>Blitz especially but not exclusively for 3rd down situations</li><li>6-man blitz, run only from 22 or 22i, w/ a twist “Read” through A gaps:</li><li>M and T read the C: whoever is blocked will loop into opposite A gap, while his counterpart attacks opposite A gap through the C’s near hip</li><li>E, Bl attack edge</li><li>ILBs attack B gaps, w/ W showing (creep) and Sm delaying his blitz</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of “22” and “22i” alignment</p></div></aside>"
-  },
-  "43444ee9fcb381c98538e9a815d1ca0b": {
-   "title": "Bear",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/6ae24d23afa8a6aa.jpg\" alt=\"p. 34\"><figcaption>p. 34</figcaption></figure><figure><img loading=\"lazy\" src=\"img/761e00aa2f72a56c.jpg\" alt=\"p. 35\"><figcaption>p. 35</figcaption></figure><h4>Slide 1 (p. 34)</h4><p>5-3-0-3-5; Covers 1, 2, 23, 3, 3R, … vs. run (+ pass)</p><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>We use „Bear“ as a variation in GL, short yardage situations when we don‘t have the time to change personnel</p></div></aside><h4>Slide 2 (p. 35)</h4><p>vs. RR’s Diamond</p><ul><li>Sn becomes ILB</li><li>$ moves to ws, helps protect against the Slant route by #1</li><li>wS moves over to the middle</li></ul>"
-  },
   "43444ee9fcb381ca83dae2894ec574d0": {
    "title": "Lingo",
    "icon": "",
    "edited": "2027-01-01T12:43:00.000Z",
    "html": "<details open><summary><h4>General lingo</h4></summary><div class=\"tb\"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>LoS</td><td>Line of Scrimmage</td></tr><tr><td>PoA</td><td>Point of Attack</td></tr><tr><td>On</td><td>on the LoS</td></tr><tr><td>Off</td><td>not on the LoS</td></tr><tr><td>FB</td><td>FullBack – RB,<br>often a blocker usually in front of another RB</td></tr><tr><td>TB</td><td>TailBack – RB,<br>usually deepest offensive player (not QB)</td></tr><tr><td>HB</td><td>HalfBack – RB,<br>to either side of QB</td></tr><tr><td>TE</td><td>Tight End – Receiver or Blocker,<br>aligned On<br>Next to outmost OL or another TE</td></tr><tr><td>WB</td><td>WingBack – RB or Receiver,<br>aligned Off;<br>Next to OT or TE<br>We treat those like TEs</td></tr><tr><td>UB</td><td>UpBack – RB or Receiver (counted as RB) behind O-line; also called “Sniffer”</td></tr><tr><td>Slot</td><td>Slot Receiver – usually off receiver, between two players of the O</td></tr><tr><td>WR</td><td>Wide Receiver – outmost receiver, on or off (“wide out”)</td></tr></table></div></details><details open><summary><h4>Describing the offense</h4></summary><div class=\"tb\"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Sets</td><td>Number of receivers to either side, e.g. 2x2 or 3x1</td></tr><tr><td>Personnel</td><td>Combination of RBs and TEs, e.g. “21” = 2 RBs, 1 TE (every player with a line split next to the OL, not deeper than 1½ yds, counts as TE, e.g. WB – but not an UB)</td></tr><tr><td>Ace</td><td>11 personnel, 1 RB and 1 TE</td></tr><tr><td>Deuce</td><td>2 TEs (or 1 TE and 1 WB)</td></tr><tr><td>Double Wing</td><td>2 “true” WBs, each next to a “true” TE</td></tr><tr><td>Flush</td><td>2 Wide Receivers and Slots to each side</td></tr><tr><td>Twins</td><td>2 receivers directly next to each other</td></tr><tr><td>Stack</td><td>2 or more receivers behind each other</td></tr><tr><td>Trips / Trio</td><td>3 receivers on one side; with or without TE on opposite side</td></tr><tr><td>Trey / Trey Open</td><td>3 receivers on one side, one of them a TE / WB</td></tr><tr><td>Bunch</td><td>3 receivers close to each other</td></tr><tr><td>Quads</td><td>4 receivers to one side</td></tr><tr><td>Empty</td><td>no RB in the (deep) backfield</td></tr><tr><td>King</td><td>RB on passing side (side w/ most receivers)</td></tr><tr><td>Queen</td><td>RB away from passing side</td></tr></table></div><p>Receivers are numbered from the outside in: #1, #2, #3 …</p></details><details open><summary><h4>Calls &amp; assignments</h4></summary><div class=\"tb\"><table><tr><th>Term</th><th>Meaning</th></tr><tr><td>Technique</td><td>1) alignment, or 2) actual technique – how to do what</td></tr><tr><td>Alley</td><td>area between outside shoulder of Sniper / Blood and inside shoulder of same side CB; run support zone for safeties ($ and wS)</td></tr><tr><td>Perimeter</td><td>general area outside of OTs</td></tr><tr><td>Underneath</td><td>area between LoS and about 12 yds depth</td></tr><tr><td>Spill / Wrong Shoulder</td><td>attack inside shoulder of opponent</td></tr><tr><td>Frame / Box</td><td>attack outside shoulder of opponent</td></tr><tr><td>Contain</td><td>keep play inside, keep outside shoulder free</td></tr><tr><td>Force</td><td>force play to inside</td></tr><tr><td>Spy</td><td>OLB / E: man-to-man pass coverage of RB; ILB: guard QB’s / designated RB’s action</td></tr><tr><td>Blitz Peel</td><td>Edge rusher: break up rush and cover same side RB if releasing for pass</td></tr><tr><td>SCIF (Bronco)</td><td>Defender protecting areas in progression:<br>Seam, Curl into Flats</td></tr><tr><td>Shift</td><td>any form of formation / front change-up</td></tr><tr><td>Motion</td><td>any one-way continuous movement by a player “off”</td></tr><tr><td>Liz / Rip</td><td>strength call: formation</td></tr><tr><td>Call side</td><td>side to which stunt / dog / blitz is called</td></tr></table></div></details><details open><summary><h4>On-field calls</h4></summary><div class=\"tb\"><table><tr><th>Call</th><th>Meaning</th></tr><tr><td>Pass / Run</td><td>opponent throws a pass / runs the ball</td></tr><tr><td>Screen</td><td>quick pass in offensive backfield, mostly on the perimeters</td></tr><tr><td>Me / You</td><td>I’ll do it / You do it</td></tr><tr><td>Bingo</td><td>I have the ball, block for me</td></tr><tr><td>Gone / I’m back</td><td>I’m moving outside / I’m moving back inside</td></tr><tr><td>Crack</td><td>heads up, block from the outside</td></tr><tr><td>In / Out</td><td>pre-designated receiver moving inside / out (safety / LB covers underneath outside receiver)</td></tr><tr><td>Crosser / Under</td><td>receiver coming across formation underneath</td></tr><tr><td>China</td><td>zone trade between two underneath defenders, to shorten ways</td></tr><tr><td>Sky</td><td>(normally) $ and FC swap assignments; “Cloud” reverses back. In e.g. “23 Sky” both safeties play the Flats</td></tr><tr><td>Ice</td><td>call off stem and / or blitz, stay in “Base”, play default assignments</td></tr><tr><td>Lucky / Ringo</td><td>left / right safety comes down, substitutes outside for blitzing LB</td></tr><tr><td>Lasso / Rodeo</td><td>left / right safety comes down, substitutes inside for blitzing LB</td></tr></table></div></details><h3><span class=\"c-red\">Slides</span></h3><figure><img loading=\"lazy\" src=\"img/299b7dcee44063c9.jpg\" alt=\"p. 8 – general lingo\"><figcaption>p. 8 – general lingo</figcaption></figure><figure><img loading=\"lazy\" src=\"img/479200f60ef81ef1.jpg\" alt=\"p. 9 – describing the offense, receiver numbering\"><figcaption>p. 9 – describing the offense, receiver numbering</figcaption></figure>"
-  },
-  "43444ee9fcb381cba56fde610b8a0117": {
-   "title": "Robber/",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/b86222de6178fa65.jpg\" alt=\"p. 183\"><figcaption>p. 183</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e98bf318904123c9.jpg\" alt=\"p. 184\"><figcaption>p. 184</figcaption></figure><figure><img loading=\"lazy\" src=\"img/36543901f09d5a9b.jpg\" alt=\"p. 185\"><figcaption>p. 185</figcaption></figure><figure><img loading=\"lazy\" src=\"img/8cb234fe38b253cc.jpg\" alt=\"p. 186\"><figcaption>p. 186</figcaption></figure><figure><img loading=\"lazy\" src=\"img/ff2d6a095556b0ea.jpg\" alt=\"p. 187\"><figcaption>p. 187</figcaption></figure><p>Callside coverage vs. 2x2 sets (can also be played on away side).</p><h4>CB – 5-8 x -1 yds to #1, inside of #1</h4><ul><li>play #1 man to man, unless #1 runs Shallow (“In!”)</li><li>play #1 inside and over the top</li><li>call for help by Sn on “Hitch”</li><li>play under #2 if running a “Corner”</li><li>Difference to “Palms”: there are no triangle reads; “Out!” call is made by OLB. OLB is responsible for flats (out routes), hence the $ can help the CB</li></ul><h4>$ – 8 yds depth, STD between #2 and EMOL</h4><ul><li>play #2 man to man; on vertical release stay inside</li><li>if #2 releases outside stay over top, watch for Post, Dig, Curl from #1 and “rob” it</li><li>If #2 releases inside move to deep 1/3, checking on #3 in case of vertical route and #2 on Post. If both are not the case, “rob” #1</li></ul><h4>Sn – ability alignment, 3-5 x 1 yds to #2</h4><ul><li>#2 vertical or Flats; stay outside #2 (maintain leverage)</li><li>if #2 runs out go to flats, check for Wheel (responsible for flats)</li><li>otherwise stays w/ #2 until he gets either an “In!” or a “Hitch” call from CB</li><li>If #3 moves out on “Bubble” or “Swing”, do not attack him until QB has locked eyes on him</li></ul><h4>Sm – front / adjustment alignment</h4><ul><li>same as in “Palms”: plays #3, keep him from going inside, stay w/ him on vertical</li><li>if #3 runs out, watch for #2 coming inside</li><li>If #3 blocks assume given alternative assignment: Drop, Spy, watch for Screen or Draw, Blitz</li></ul>"
   },
   "43444ee9fcb381d0a3f7e180766b6d9b": {
    "title": "Swirl",
@@ -650,48 +260,6 @@
    "edited": "2027-01-01T13:14:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/2cdc7ce4690c0f15.svg\" alt=\"Strength left · Play Maker · sync 2cdc7ce469.e5b82ea976\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e5b82ea97698412e.svg\" alt=\"Strength right · Play Maker · sync 2cdc7ce469.e5b82ea976\"><figcaption>Strength right · Play Maker</figcaption></figure><p>move to a 4i-0-4i alignment, shortly before the snap (LB gives the call)</p>"
   },
-  "43444ee9fcb381d48b26d91af6507c8e": {
-   "title": "Eat",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/8574cb63684edcb2.jpg\" alt=\"p. 63\"><figcaption>p. 63</figcaption></figure><ul><li>Twist involving E and MT (plus remaining DL[s] on a slant [“Charge”])</li><li>“Penetrator” (E) attacks inside hip of OG</li><li>“Looper” steps towards ws A gap, will then attack B gap</li><li>Remaining DL(s) will slant (“Charge”) through gap</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
-  "43444ee9fcb381d79bd4eb576c7d1a20": {
-   "title": "Light",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/389bf2f120f458b1.jpg\" alt=\"p. 47\"><figcaption>p. 47</figcaption></figure><p>Light = Tite + 7: move to a 4i-0-4i-(ghost) 7 alignment, shortly before the snap (if and when used as stem, LB gives the call)</p>"
-  },
-  "43444ee9fcb381dc8ea6ec37f6d77564": {
-   "title": "House",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/44f7d7742effdae3.jpg\" alt=\"p. 113\"><figcaption>p. 113</figcaption></figure><ul><li>6-man blitz incl. DL, Bl and both ILBs</li><li>Both pairs (E, Sm and Bl, W) execute a twist through B, C gaps; either one could be looper or penetrator, w/ looper having the choice to delay his attack</li><li>*E may cheat w/ alignment</li><li>Both pairs need to coordinate their attack</li><li>M and T attack A gaps</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb381df9d92f09521187777": {
-   "title": "Six",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/fd44446a7d31495d.jpg\" alt=\"p. 112\"><figcaption>p. 112</figcaption></figure><ul><li>6-man blitz incl. DL, Sm and both OLBs</li><li>MT and Sm execute a twist (through ssA and B gaps): either one could be looper or penetrator</li><li>(both examples show MT as the penetrator; if Sm is going to be the penetrator, cheat up)</li><li>Edge players (Sn / Bl) rush the edge, while E stunts through ssC and T through wsB gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb381e09359d77de27ccffe": {
-   "title": "Pack",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/7337380abfaea1e3.jpg\" alt=\"p. 99\"><figcaption>p. 99</figcaption></figure><ul><li>Shows 6, brings 5</li><li>Sm and W shall influence / force RB to help wsOG</li><li>This action should open wsA gap for W</li><li>Bl and W will then “bracket” QB</li><li>M, T force possible run to the inside, E secures cutback lane vs run by either QB or RB</li><li>Best from “Brains / Brawn”</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “22i” and “Brains” tags</p></div></aside>"
-  },
-  "43444ee9fcb381e0b3eee4a461cbad04": {
-   "title": "Tea",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/7f4fefd5ab2cfd1e.jpg\" alt=\"p. 64\"><figcaption>p. 64</figcaption></figure><ul><li>Twist involving MT and E (plus, remaining DL[s] on a slant)</li><li>“Penetrator” (M) attacks outside hip of OG towards E</li><li>“Looper” (E) takes step outside, will then attack A gap</li><li>Remaining DL(s) will slant through gap closest to strong side</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb381e199fec644fee42066": {
-   "title": "Jet",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/e9be3aba26c2e47c.jpg\" alt=\"p. 48\"><figcaption>p. 48</figcaption></figure><p>move to a 4-0-4 (“Okie”) alignment, w/ Sn becoming 3rd deep safety, shortly before the snap (LB gives the call)</p><p>Sn’s and wS’s alignment: 6 – 17 yds depth, between ToN and hashes</p><p>*LB needs to check if sensible vs. given formation before making the tag call</p>"
-  },
   "43444ee9fcb381e38e89fdd7123aa6c9": {
    "title": "3R (Roll)",
    "icon": "",
@@ -704,95 +272,17 @@
    "edited": "2027-01-01T00:00:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/f2a8d38947d91c06.jpg\" alt=\"p. 85\"><figcaption>p. 85</figcaption></figure><ul><li>Blitz involving W and all three DL</li><li>MT and W cross to get to A gaps</li><li>T slants to wsB gap</li><li>E slants through C gap</li><li>*To make the blitz even more effective, E and Sm could trade gap responsibilities</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
   },
-  "43444ee9fcb381eaa09cd63fcc0663c2": {
-   "title": "Pick",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/ba9deb7e58e6734f.jpg\" alt=\"p. 98\"><figcaption>p. 98</figcaption></figure><ul><li>Shows 6, brings 5</li><li>Sm and W shall influence / force RB to help ssOG</li><li>This action should open ssA gap for Sm</li><li>E and Sm will then “bracket” QB</li><li>M, T force possible run to the inside, Bl secures cutback lane vs run by either QB or RB</li><li>Best from “Brains / Brawn”</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Brawn” tag</p></div></aside>"
-  },
-  "43444ee9fcb381ebbf16e48da9c563d5": {
-   "title": "23",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/6e5b912ba64094da.jpg\" alt=\"p. 141\"><figcaption>p. 141</figcaption></figure><p>Inverted “2”</p><ul><li>no middle hole dropper</li><li>instead middle safety ($) as “low middle” robber</li><li>Sm and Bl are seam droppers</li><li>ssCB uses funnel technique and traps #2</li><li>wsCB uses funnel (and sink) technique</li><li>W has spy vs. RB (RB blocks: Green Dog)</li><li>Sn, $ need to move pre- or post-snap</li><li>Best from “Fly” or “Jet” alignments</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>3rd deep defender becomes robber! ssCB can trap #2 receiver</p></div></aside>"
-  },
-  "43444ee9fcb381ed9cc8c7b3e8096f7f": {
-   "title": "Hurricane",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/c930ae088816ba30.jpg\" alt=\"p. 75\"><figcaption>p. 75</figcaption></figure><ul><li>3-man twist w/ MT looping through strong side C gap, while Sn and E attack the ss B and A gaps</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li><li>*E may cheat w/ alignment</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb381eea8c7e76550d99f50": {
-   "title": "Palms/",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/0e04965d051a7277.jpg\" alt=\"p. 178\"><figcaption>p. 178</figcaption></figure><figure><img loading=\"lazy\" src=\"img/4547ded4b502a11c.jpg\" alt=\"p. 179\"><figcaption>p. 179</figcaption></figure><figure><img loading=\"lazy\" src=\"img/1958eedacf578e70.jpg\" alt=\"p. 180\"><figcaption>p. 180</figcaption></figure><figure><img loading=\"lazy\" src=\"img/5d06265ea52027d7.jpg\" alt=\"p. 181\"><figcaption>p. 181</figcaption></figure><figure><img loading=\"lazy\" src=\"img/bb5b1d4524980b73.jpg\" alt=\"p. 182\"><figcaption>p. 182</figcaption></figure><p>Callside coverage vs. 2x2 sets. The offense’s potential 5 receivers need to be covered by 5 defenders.</p><h4>CB – 5-8 x -1 yds to #1 (inside of #1)</h4><ul><li>read #1 to #2</li><li>play #1 man to man, unless #1 goes shallow inside (“In!”)</li><li>play #1 inside and over the top</li><li>push down towards short routes</li><li>call for help by Sn on “Hitch”</li><li>If “Out!” is made by $, play #2</li></ul><h4>$ – 8-10 x -1 yds to #2, inside of #2</h4><ul><li>read #2 to #1</li><li>play #2 man to man on vertical release (anything deeper than 5-6 yds, past LB)</li><li>if #2 runs out (within 5-6 yds, past LB) give “Out!” call for CB, and take over #1 (over top)</li><li>If #2 releases inside move to deep 1/3, continuing to check on #2 in case route turns vertical (“Post”, “Corner”, Vertical, “Dig”, etc.)</li></ul><h4>Sn – ability alignment, 3x3 yds from EMOL</h4><ul><li>read #2 to #3</li><li>play #2, keep him from bending vertical inside, stay w/ him up to depth of about 10 yds</li><li>if #2 runs out (within 6-7 yds, past LB) stay w/ him, underneath</li><li>If #2 releases inside, stay w/ him until Sm can take over (“Cross”), keeping an eye on #3</li><li>If #3 moves out on “Bubble” or “Swing”, do not attack him until QB has locked eyes on him</li></ul><h4>Sm – front / adjustment alignment</h4><ul><li>play #3, keep him from going inside, stay w/ him on vertical</li><li>if #3 runs out, watch for #2 coming inside</li><li>If #3 blocks assume given alternative assignment: Drop, Spy, watch for Screen or Draw, Blitz</li></ul>"
-  },
-  "43444ee9fcb381f096f1ccce27691c0f": {
-   "title": "Thrust",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/ab74855c631c5da4.jpg\" alt=\"p. 40\"><figcaption>p. 40</figcaption></figure><p>move to a 5-0-5 alignment, shortly before the snap (LB gives the call)</p>"
-  },
-  "43444ee9fcb381f1b377e9711f9e43e9": {
-   "title": "Heavy",
-   "icon": "",
-   "edited": "2027-01-01T00:01:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/42b8a00253fc09d7.jpg\" alt=\"p. 46\"><figcaption>p. 46</figcaption></figure><p>Heavy = 7 + Tite: move to a (ghost) 7-4i-0-4i alignment, shortly before the snap (if and when used as stem, LB gives the call)</p>"
-  },
-  "43444ee9fcb381f5a923d24faa43ec6a": {
-   "title": "Psycho",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/53323ae807a35402.jpg\" alt=\"p. 119\"><figcaption>p. 119</figcaption></figure><ul><li>Shows 8, brings 6 rushers</li><li>Involves DL, both edges, both ILBs, and pss safety ($ or wS)</li><li>E, T stunt through B gaps, M through pws A gap</li><li>OLBs rush the edge, pws OLB delays his blitz, pss flash-drops</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Over” tag</p></div></aside>"
-  },
-  "43444ee9fcb381f7a39dcf9692687c61": {
-   "title": "Thunder",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/c6222de5433759dd.jpg\" alt=\"p. 130\"><figcaption>p. 130</figcaption></figure><ul><li>6-man zone blitz including both safeties</li><li>Sn, Bl are droppers</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>DBs are shown in no specific alignment! Examples out of base alignment and after acting out “Tite” tag</p></div></aside>"
-  },
   "43444ee9fcb381f8807decd1f89498e5": {
    "title": "Vortex",
    "icon": "",
    "edited": "2027-01-01T00:01:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/8e25d1953793858c.jpg\" alt=\"p. 72\"><figcaption>p. 72</figcaption></figure><ul><li>Double line twist w/ “Penetrators” towards strong side, and “Loopers” to weak side</li><li>“Penetrators” (M, Bl) attack B gaps</li><li>“Loopers” (E, T) will then attack ssA, wsC gaps</li><li>If run is recognized “Looper” will break up stunt and resume gap responsibility -&gt; LBs have to make sure to make the DL right: fill the actual open gap!</li><li>Best out of 4-man fronts (Base, Over, 22, …)</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
   },
-  "43444ee9fcb381f8a8fff9e964f80be9": {
-   "title": "Wham",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/a1bde9368411cf67.jpg\" alt=\"p. 88\"><figcaption>p. 88</figcaption></figure><ul><li>Here DL tries to “pull OL towards the weak side”</li><li>W blitzes ssB gap</li><li>Sn can support using (optional) “Flash ‘n’ Drop” technique; blitz will then become an “Illusion” blitz</li><li>*E may cheat w/ alignment</li><li>Note: due to the normally wider alignment of E not completely analogue to “Slam”</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “Okie” tag</p></div></aside>"
-  },
-  "43444ee9fcb381f8acf5ea52faf85d34": {
-   "title": "Trap/",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/9316d5c0ee066e48.jpg\" alt=\"p. 188\"><figcaption>p. 188</figcaption></figure><figure><img loading=\"lazy\" src=\"img/32ca9c2be2703d58.jpg\" alt=\"p. 189\"><figcaption>p. 189</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f59b856b23acf661.jpg\" alt=\"p. 190\"><figcaption>p. 190</figcaption></figure><figure><img loading=\"lazy\" src=\"img/80bbbadc1ba5d83b.jpg\" alt=\"p. 191\"><figcaption>p. 191</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f7e179bd6a232488.jpg\" alt=\"p. 192\"><figcaption>p. 192</figcaption></figure><p>Callside coverage vs. 2x2 sets (can also be played on away side).</p><h4>CB – 2-5 x 1 yds to #1, outside of #1</h4><ul><li>Force #1 to release inside, funnel technique, squeeze #1 to inside as long as possible or until the flats need to be defended</li><li>if and when flats are “threatened” keep on sinking slowly and play 2nd receiver in / through flats man to man</li></ul><h4>$ – 8-10 x -2 yds to #2, inside of #2</h4><ul><li>weave back after snap of ball, widen if and when #2 runs out towards flats</li><li>responsible for deep 1/2</li></ul><h4>Sn – ability alignment, 3 x 3 yds from EMOL</h4><ul><li>stay inside #2, keeping him between CB and himself, similar to being a “SCIF” defender</li><li>watch out for “In!” call by CB</li></ul><h4>Sm – front / adjustment alignment</h4><ul><li>same as in “Palms” and “Robber”: plays #3, keep him from going inside, stay w/ him on vertical</li><li>if #3 runs out, watch for #2 coming inside</li><li>If #3 blocks assume given alternative assignment: Drop, Spy, watch for Screen or Draw, Blitz</li></ul>"
-  },
-  "43444ee9fcb381f9b106e9a20ec71557": {
-   "title": "X-Plug",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/55eaff731305a035.jpg\" alt=\"p. 118\"><figcaption>p. 118</figcaption></figure><ul><li>Very similar to “Plug”:</li><li>M and Sm as well as W and T exchange their gaps</li><li>Rest rush their default gaps</li><li>vs TE: becomes a 7-man blitz</li><li>Edge rushers must play blitz peel</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “22” tag</p></div></aside>"
-  },
-  "43444ee9fcb381fb9a53c902d3207901": {
-   "title": "Mesh",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/9210414efe4a77c1.jpg\" alt=\"p. 114\"><figcaption>p. 114</figcaption></figure><ul><li>6-man blitz incl. DL, Bl and both ILBs</li><li>MT and E execute a twist (ssA and B gap), while on the weak side T, Bl and W execute a three-way twist</li><li>*E may cheat w/ alignment</li><li>Good timing and coordination on weak side is very important; Bl or W can delay their blitz</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment and after acting out “33” tag</p></div></aside>"
-  },
   "43444ee9fcb381fc8979c6fa7d1c1913": {
    "title": "String",
    "icon": "",
    "edited": "2027-01-01T13:14:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/5f207428faa2a3fc.svg\" alt=\"22i · strength left · Play Maker · sync 5f207428fa.51b827702a\"><figcaption>22i · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/51b827702a12e569.svg\" alt=\"22i · strength right · Play Maker · sync 5f207428fa.51b827702a\"><figcaption>22i · strength right · Play Maker</figcaption></figure><ul><li>Slant to “strong” side</li><li>Each DL slants to next or nearest strong side gap</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “22i” tag</p></div></aside>"
-  },
-  "43444ee9fcb381fd8554cf371f174419": {
-   "title": "Trio/",
-   "icon": "",
-   "edited": "2027-01-01T00:00:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/9828e29ff4da870a.jpg\" alt=\"p. 229\"><figcaption>p. 229</figcaption></figure><figure><img loading=\"lazy\" src=\"img/6b1d6d5293288f6c.jpg\" alt=\"p. 230\"><figcaption>p. 230</figcaption></figure><figure><img loading=\"lazy\" src=\"img/80ccc270f85d2b33.jpg\" alt=\"p. 231\"><figcaption>p. 231</figcaption></figure><figure><img loading=\"lazy\" src=\"img/00f9dbb19441c9e8.jpg\" alt=\"p. 232\"><figcaption>p. 232</figcaption></figure><figure><img loading=\"lazy\" src=\"img/84ec14de777f1354.jpg\" alt=\"p. 233\"><figcaption>p. 233</figcaption></figure><p>Default call for any 3x1. The offense’s potential 5 receivers are covered by 7 defenders.</p><h4>Callside</h4><ul><li><b>CB</b> – ability alignment: responsible for deep 1/3</li><li><b>Sn</b> – 3-5 x -2 yds to #2 (inside of #2): read #1 to #2; give “In!” call if either #1 or #2 run shallow inside; sink under “Curl”; play flats</li><li><b>$</b> – 5-8 x 2 yds to #3 (outside of #3): read #2 to #3; play #2 man to man on vertical release; if #2 runs out (within 5-6 yds, past LB) give “Out!” call for Sn and take over #3 (over top); if #2 releases inside look for #3 going vertical</li><li><b>Sm</b> – front / adjustment alignment: read (#4 to) #3; give “Out!” call to Sn if #3 releases towards the flats; keep any player from crossing the front</li></ul><h4>Away side</h4><ul><li><b>Bl</b> – ability alignment: vs no back: rush or slow play, CBR; vs back: watch out for “Bubble” and “Swing”; if edge rusher: blitz peel / spy</li><li><b>W</b> – front / adjustment alignment: #2 man to man; if #2 as back blocks: watch out for crosser or alternative assignments; vs no #2: watch out for underneath crosser, spy on QB</li><li><b>CB</b> – ability alignment, inside leverage: play #1 man to man</li><li><b>wS</b> – 8-10 yds deep, between C and away side OT: read from callside #3 to away side #1; play deep middle 1/3, “rob” “Post”, “Dig” from callside; watch for any deep crosser from call side; help CB on inside release of #1</li></ul>"
   },
   "43544ee9fcb380ac9ce5ca1f06ee1b08": {
    "title": "Playmaker",
@@ -824,12 +314,6 @@
    "edited": "2027-01-01T13:16:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/2cdc7ce4690c0f15.svg\" alt=\"Strength left · Play Maker · sync f29a8c3c27\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/e5b82ea97698412e.svg\" alt=\"Strength right · Play Maker · sync f29a8c3c27\"><figcaption>Strength right · Play Maker</figcaption></figure><p>move to a 4i-0-4i alignment, shortly before the snap (LB gives the call)</p>"
   },
-  "44744ee9fcb3814793d0c7bbd0ad8253": {
-   "title": "Spill",
-   "icon": "",
-   "edited": "2027-01-01T13:16:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/bf8e75395afb9689.svg\" alt=\"Base · strength left · Play Maker · sync dc55cd06c0\"><figcaption>Base · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/3673aa069affb445.svg\" alt=\"Base · strength right · Play Maker · sync dc55cd06c0\"><figcaption>Base · strength right · Play Maker</figcaption></figure><ul><li>Slant to left side</li><li>Each DL slants to next or nearest gap to left side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples out of base alignment</p></div></aside>"
-  },
   "44744ee9fcb381738d36e3fe3089bc19": {
    "title": "3R (Roll)",
    "icon": "",
@@ -859,12 +343,6 @@
    "icon": "",
    "edited": "2027-01-01T13:15:00.000Z",
    "html": "<figure><img loading=\"lazy\" src=\"img/ca75559bd8d7efe2.svg\" alt=\"Strength left · Play Maker · sync 47ea6ebce9\"><figcaption>Strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/bb443a8fc4c5c60c.svg\" alt=\"Strength right · Play Maker · sync 47ea6ebce9\"><figcaption>Strength right · Play Maker</figcaption></figure><ul><li>“22i” (illustrated): move to a 5-2i-2i-5 (Bl) alignment, shortly before the snap (LB gives the call)</li><li>“22” (not illustrated): move to 5-2-2-5</li><li>“33” (not illustrated): move to 5-3-3-5</li></ul>"
-  },
-  "44744ee9fcb381e99193f3670d919b7b": {
-   "title": "Strangle",
-   "icon": "",
-   "edited": "2027-01-01T13:16:00.000Z",
-   "html": "<figure><img loading=\"lazy\" src=\"img/8ca5ccd90bfb4414.svg\" alt=\"Okie · strength left · Play Maker · sync 3c5ba5ee3c\"><figcaption>Okie · strength left · Play Maker</figcaption></figure><figure><img loading=\"lazy\" src=\"img/f2d6aacabff607d5.svg\" alt=\"Okie · strength right · Play Maker · sync 3c5ba5ee3c\"><figcaption>Okie · strength right · Play Maker</figcaption></figure><ul><li>Slant to right side</li><li>Each DL slants to next or nearest gap to right side</li></ul><aside class=\"c-yellow_background\"><span class=\"ic\">📝</span><div><p>Examples after acting out “Okie” tag</p></div></aside>"
   },
   "44744ee9fcb381ee9b60dfbed466504b": {
    "title": "3 (Match)",
@@ -896,90 +374,6 @@
      }
     },
     {
-     "id": "43444ee9fcb38191a045d96896750e15",
-     "props": {
-      "Package": "Base",
-      "Order": 2,
-      "Group": "Goal line / short yardage",
-      "Type": "Front",
-      "Pages": "p. 33",
-      "Install": "III",
-      "Call": "Hammer / Nail"
-     }
-    },
-    {
-     "id": "43444ee9fcb381c98538e9a815d1ca0b",
-     "props": {
-      "Package": "Advanced",
-      "Order": 3,
-      "Group": "Goal line / short yardage",
-      "Type": "Front",
-      "Pages": "p. 34, 35",
-      "Install": "VII",
-      "Call": "Bear"
-     }
-    },
-    {
-     "id": "43444ee9fcb381418df6d200005e9f5a",
-     "props": {
-      "Package": "Advanced",
-      "Order": 4,
-      "Group": "Alternate front",
-      "Type": "Front",
-      "Pages": "p. 38",
-      "Install": "IX",
-      "Call": "Flex"
-     }
-    },
-    {
-     "id": "43444ee9fcb3817f808ccd2d0eb71558",
-     "props": {
-      "Package": "Advanced",
-      "Order": 5,
-      "Group": "3rd down",
-      "Type": "Front",
-      "Pages": "p. 39",
-      "Install": "IX",
-      "Call": "Anarchy"
-     }
-    },
-    {
-     "id": "43444ee9fcb3814bb9bcc47c75cb33f4",
-     "props": {
-      "Package": "Advanced",
-      "Order": 6,
-      "Group": "Boss front",
-      "Type": "Tag",
-      "Pages": "p. 36",
-      "Install": "X",
-      "Call": "Brains"
-     }
-    },
-    {
-     "id": "43444ee9fcb381bfbd09d70f41332f8d",
-     "props": {
-      "Package": "Advanced",
-      "Order": 7,
-      "Group": "Boss front",
-      "Type": "Tag",
-      "Pages": "p. 37",
-      "Install": "X",
-      "Call": "Brawn"
-     }
-    },
-    {
-     "id": "43444ee9fcb381f096f1ccce27691c0f",
-     "props": {
-      "Package": "Advanced",
-      "Order": 8,
-      "Group": "Stem",
-      "Type": "Tag",
-      "Pages": "p. 40",
-      "Install": "VIII",
-      "Call": "Thrust"
-     }
-    },
-    {
      "id": "43444ee9fcb381d2a77fcf5602c2cad6",
      "props": {
       "Package": "Base",
@@ -1001,18 +395,6 @@
       "Pages": "p. 42",
       "Install": "II",
       "Call": "Tite"
-     }
-    },
-    {
-     "id": "43444ee9fcb3817a8dacf6d15db07a57",
-     "props": {
-      "Package": "Base",
-      "Order": 11,
-      "Group": "Stem",
-      "Type": "Tag",
-      "Pages": "p. 43",
-      "Install": "IV",
-      "Call": "405"
      }
     },
     {
@@ -1040,78 +422,6 @@
      }
     },
     {
-     "id": "43444ee9fcb381f1b377e9711f9e43e9",
-     "props": {
-      "Package": "Advanced",
-      "Order": 14,
-      "Group": "Stem",
-      "Type": "Tag",
-      "Pages": "p. 46",
-      "Install": "VII",
-      "Call": "Heavy"
-     }
-    },
-    {
-     "id": "43444ee9fcb381d79bd4eb576c7d1a20",
-     "props": {
-      "Package": "Advanced",
-      "Order": 15,
-      "Group": "Stem",
-      "Type": "Tag",
-      "Pages": "p. 47",
-      "Install": "VII",
-      "Call": "Light"
-     }
-    },
-    {
-     "id": "43444ee9fcb381e199fec644fee42066",
-     "props": {
-      "Package": "Advanced",
-      "Order": 16,
-      "Group": "Stem",
-      "Type": "Tag",
-      "Pages": "p. 48",
-      "Install": "VII",
-      "Call": "Jet"
-     }
-    },
-    {
-     "id": "43444ee9fcb381acaab0d64dbb6769fa",
-     "props": {
-      "Package": "Advanced",
-      "Order": 17,
-      "Group": "Stem",
-      "Type": "Tag",
-      "Pages": "p. 49",
-      "Install": "VII",
-      "Call": "Fly"
-     }
-    },
-    {
-     "id": "43444ee9fcb3816b8a43d4e41161f086",
-     "props": {
-      "Package": "Base",
-      "Order": 18,
-      "Group": "Slant",
-      "Type": "Stunt",
-      "Pages": "p. 55",
-      "Install": "II",
-      "Call": "Spill"
-     }
-    },
-    {
-     "id": "43444ee9fcb38171a240f6dbe1396825",
-     "props": {
-      "Package": "Base",
-      "Order": 19,
-      "Group": "Slant",
-      "Type": "Stunt",
-      "Pages": "p. 56",
-      "Install": "II",
-      "Call": "Strangle"
-     }
-    },
-    {
      "id": "43444ee9fcb381fc8979c6fa7d1c1913",
      "props": {
       "Package": "Base",
@@ -1133,102 +443,6 @@
       "Pages": "p. 58",
       "Install": "IV",
       "Call": "Sleak"
-     }
-    },
-    {
-     "id": "43444ee9fcb38185a9f1f9bc699b754e",
-     "props": {
-      "Package": "Base",
-      "Order": 22,
-      "Group": "Slant",
-      "Type": "Stunt",
-      "Pages": "p. 59",
-      "Install": "II",
-      "Call": "Pinch"
-     }
-    },
-    {
-     "id": "43444ee9fcb3817493ced356daa14451",
-     "props": {
-      "Package": "Base",
-      "Order": 23,
-      "Group": "Slant",
-      "Type": "Stunt",
-      "Pages": "p. 60",
-      "Install": "II",
-      "Call": "Jacks"
-     }
-    },
-    {
-     "id": "43444ee9fcb3815e902ae6358c613add",
-     "props": {
-      "Package": "Base",
-      "Order": 24,
-      "Group": "Line twist (2-man)",
-      "Type": "Stunt",
-      "Pages": "p. 61",
-      "Install": "II",
-      "Call": "Extra"
-     }
-    },
-    {
-     "id": "43444ee9fcb3814e9dc9f36b0696fcfb",
-     "props": {
-      "Package": "Base",
-      "Order": 25,
-      "Group": "Line twist (2-man)",
-      "Type": "Stunt",
-      "Pages": "p. 62",
-      "Install": "II",
-      "Call": "Texas"
-     }
-    },
-    {
-     "id": "43444ee9fcb381d48b26d91af6507c8e",
-     "props": {
-      "Package": "Base",
-      "Order": 26,
-      "Group": "Line twist (2-man)",
-      "Type": "Stunt",
-      "Pages": "p. 63",
-      "Install": "III",
-      "Call": "Eat"
-     }
-    },
-    {
-     "id": "43444ee9fcb381e0b3eee4a461cbad04",
-     "props": {
-      "Package": "Base",
-      "Order": 27,
-      "Group": "Line twist (2-man)",
-      "Type": "Stunt",
-      "Pages": "p. 64",
-      "Install": "III",
-      "Call": "Tea"
-     }
-    },
-    {
-     "id": "43444ee9fcb38104afc9c6bbcd49fc36",
-     "props": {
-      "Package": "Base",
-      "Order": 28,
-      "Group": "Line twist (2-man)",
-      "Type": "Stunt",
-      "Pages": "p. 65",
-      "Install": "IV",
-      "Call": "Team"
-     }
-    },
-    {
-     "id": "43444ee9fcb3817da908f36cb5e6e7df",
-     "props": {
-      "Package": "Base",
-      "Order": 29,
-      "Group": "Line twist (2-man)",
-      "Type": "Stunt",
-      "Pages": "p. 66",
-      "Install": "IV",
-      "Call": "Mate"
      }
     },
     {
@@ -1301,67 +515,6 @@
       "Pages": "p. 72",
       "Install": "VIII",
       "Call": "Vortex"
-     }
-    },
-    {
-     "id": "43444ee9fcb38176826bf81dc675aea9",
-     "props": {
-      "Package": "Advanced",
-      "Order": 36,
-      "Group": "Twist (3-man)",
-      "Type": "Stunt",
-      "Pages": "p. 73",
-      "Install": "IX",
-      "Call": "Wipe"
-     }
-    },
-    {
-     "id": "43444ee9fcb3813881e3e6d9000abdc0",
-     "props": {
-      "Package": "Advanced",
-      "Order": 37,
-      "Group": "Twist (3-man)",
-      "Type": "Stunt",
-      "Pages": "p. 74",
-      "Install": "IX",
-      "Call": "Sweep"
-     }
-    },
-    {
-     "id": "43444ee9fcb381ed9cc8c7b3e8096f7f",
-     "props": {
-      "Package": "Advanced",
-      "Order": 38,
-      "Group": "Twist (3-man)",
-      "Type": "Stunt",
-      "Pages": "p. 75",
-      "Install": "X",
-      "Call": "Hurricane"
-     }
-    },
-    {
-     "id": "43444ee9fcb381949babd337229225ce",
-     "props": {
-      "Package": "Advanced",
-      "Order": 39,
-      "Group": "Twist (3-man)",
-      "Type": "Stunt",
-      "Pages": "p. 76",
-      "Install": "X",
-      "Call": "Typhoon"
-     }
-    },
-    {
-     "id": "43444ee9fcb38170beddcc3f29625f9b",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 4,
-      "Order": 40,
-      "Group": "Illusion stunt",
-      "Type": "Stunt",
-      "Pages": "p. 97",
-      "Install": "X",
-      "Call": "Rain"
      }
     },
     {
@@ -1508,45 +661,6 @@
      }
     },
     {
-     "id": "43444ee9fcb381f8a8fff9e964f80be9",
-     "props": {
-      "Package": "Base",
-      "Rushers": 4,
-      "Order": 52,
-      "Group": "4-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 88",
-      "Install": "V",
-      "Call": "Wham"
-     }
-    },
-    {
-     "id": "43444ee9fcb381068412d76de17874de",
-     "props": {
-      "Package": "Base",
-      "Rushers": 4,
-      "Order": 53,
-      "Group": "4-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 89",
-      "Install": "IV",
-      "Call": "Bat"
-     }
-    },
-    {
-     "id": "43444ee9fcb381bfbba4d4b31712d850",
-     "props": {
-      "Package": "Base",
-      "Rushers": 4,
-      "Order": 54,
-      "Group": "4-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 90",
-      "Install": "IV",
-      "Call": "Pitch"
-     }
-    },
-    {
      "id": "43444ee9fcb381bc8f74c28cfb332df4",
      "props": {
       "Package": "Advanced",
@@ -1570,136 +684,6 @@
       "Pages": "p. 92",
       "Install": "VII",
       "Call": "Plow"
-     }
-    },
-    {
-     "id": "43444ee9fcb381418ca1caf1f1f35c2f",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 4,
-      "Order": 57,
-      "Group": "Illusion blitz",
-      "Type": "Blitz",
-      "Pages": "p. 93",
-      "Install": "X",
-      "Call": "Blast"
-     }
-    },
-    {
-     "id": "43444ee9fcb38136be45f2cf9151dca8",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 4,
-      "Order": 58,
-      "Group": "Illusion blitz",
-      "Type": "Blitz",
-      "Pages": "p. 94",
-      "Install": "X",
-      "Call": "Salvo"
-     }
-    },
-    {
-     "id": "43444ee9fcb381c18056df2a0dd2b693",
-     "props": {
-      "Package": "Base",
-      "Rushers": 4,
-      "Order": 59,
-      "Group": "Illusion blitz",
-      "Type": "Blitz",
-      "Pages": "p. 95",
-      "Install": "V",
-      "Call": "Shroud"
-     }
-    },
-    {
-     "id": "43444ee9fcb3819baf9acc8c15c074e3",
-     "props": {
-      "Package": "Base",
-      "Rushers": 4,
-      "Order": 60,
-      "Group": "Illusion blitz",
-      "Type": "Blitz",
-      "Pages": "p. 96",
-      "Install": "V",
-      "Call": "Veil"
-     }
-    },
-    {
-     "id": "43444ee9fcb381eaa09cd63fcc0663c2",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 4,
-      "Order": 61,
-      "Group": "Illusion / influence blitz",
-      "Type": "Blitz",
-      "Pages": "p. 98",
-      "Install": "X",
-      "Call": "Pick"
-     }
-    },
-    {
-     "id": "43444ee9fcb381e09359d77de27ccffe",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 4,
-      "Order": 62,
-      "Group": "Illusion / influence blitz",
-      "Type": "Blitz",
-      "Pages": "p. 99",
-      "Install": "X",
-      "Call": "Pack"
-     }
-    },
-    {
-     "id": "43444ee9fcb381bea252ea6f3f564e33",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 4,
-      "Order": 63,
-      "Group": "Illusion / influence blitz",
-      "Type": "Blitz",
-      "Pages": "p. 100",
-      "Install": "X",
-      "Call": "Outlaw"
-     }
-    },
-    {
-     "id": "43444ee9fcb381018599d29e62416788",
-     "props": {
-      "Package": "Base",
-      "Rushers": 5,
-      "Order": 64,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 101",
-      "Install": "III",
-      "Call": "Edge"
-     }
-    },
-    {
-     "id": "43444ee9fcb38168af75e90c11a1e1e3",
-     "props": {
-      "Package": "Base",
-      "Rushers": 5,
-      "Order": 65,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 102",
-      "Install": "III",
-      "Call": "Hem"
-     }
-    },
-    {
-     "id": "43444ee9fcb3811680d6ed39a0ee6181",
-     "props": {
-      "Package": "Base",
-      "Rushers": 5,
-      "Order": 66,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 103",
-      "Install": "III",
-      "Call": "Razor / Blade"
      }
     },
     {
@@ -1729,214 +713,6 @@
      }
     },
     {
-     "id": "43444ee9fcb38100b33ff4e9ade5b1c3",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 69,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 106",
-      "Install": "IX",
-      "Call": "Smash"
-     }
-    },
-    {
-     "id": "43444ee9fcb3810fa147e48cce97613d",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 70,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 107",
-      "Install": "IX",
-      "Call": "Storm"
-     }
-    },
-    {
-     "id": "43444ee9fcb381a988d9e9d80fd7429c",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 71,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 108",
-      "Install": "VIII",
-      "Call": "Surge"
-     }
-    },
-    {
-     "id": "43444ee9fcb381b4b363f36d1d2d11ed",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 72,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 109",
-      "Install": "VIII",
-      "Call": "Wave"
-     }
-    },
-    {
-     "id": "43444ee9fcb3815395ccc388a1bc8905",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 73,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 110",
-      "Install": "VIII",
-      "Call": "Snake"
-     }
-    },
-    {
-     "id": "43444ee9fcb381968abee21e95655e2c",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 74,
-      "Group": "5-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 111",
-      "Install": "VIII",
-      "Call": "Bite"
-     }
-    },
-    {
-     "id": "43444ee9fcb381df9d92f09521187777",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 75,
-      "Group": "6-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 112",
-      "Install": "IX",
-      "Call": "Six"
-     }
-    },
-    {
-     "id": "43444ee9fcb381dc8ea6ec37f6d77564",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 76,
-      "Group": "6-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 113",
-      "Install": "IX",
-      "Call": "House"
-     }
-    },
-    {
-     "id": "43444ee9fcb381fb9a53c902d3207901",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 77,
-      "Group": "6-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 114",
-      "Install": "X",
-      "Call": "Mesh"
-     }
-    },
-    {
-     "id": "43444ee9fcb381c58ce1ea866f3b2ac6",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 78,
-      "Group": "6-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 115",
-      "Install": "X",
-      "Call": "Tomb"
-     }
-    },
-    {
-     "id": "43444ee9fcb3811fb628fd7e6de07771",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 79,
-      "Group": "6-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 116",
-      "Install": "X",
-      "Call": "Stone"
-     }
-    },
-    {
-     "id": "43444ee9fcb38106bbcff98d6cd05bf1",
-     "props": {
-      "Package": "Base",
-      "Rushers": 6,
-      "Order": 80,
-      "Group": "6/7-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 117",
-      "Install": "IV",
-      "Call": "Plug"
-     }
-    },
-    {
-     "id": "43444ee9fcb381f9b106e9a20ec71557",
-     "props": {
-      "Package": "Base",
-      "Rushers": 7,
-      "Order": 81,
-      "Group": "6/7-man blitz",
-      "Type": "Blitz",
-      "Pages": "p. 118",
-      "Install": "IV",
-      "Call": "X-Plug"
-     }
-    },
-    {
-     "id": "43444ee9fcb381f5a923d24faa43ec6a",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 82,
-      "Group": "Illusion blitz",
-      "Type": "Blitz",
-      "Pages": "p. 119",
-      "Install": "IX",
-      "Call": "Psycho"
-     }
-    },
-    {
-     "id": "43444ee9fcb3813ba49ffcf639679d70",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 83,
-      "Group": "Fire zone",
-      "Type": "Blitz",
-      "Pages": "p. 120",
-      "Install": "IX",
-      "Call": "Frontfire"
-     }
-    },
-    {
-     "id": "43444ee9fcb3816bb197c80ef355485f",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 84,
-      "Group": "Fire zone",
-      "Type": "Blitz",
-      "Pages": "p. 121",
-      "Install": "IX",
-      "Call": "Backfire"
-     }
-    },
-    {
      "id": "43444ee9fcb3819d8eb4f17adfc6d6de",
      "props": {
       "Package": "Base",
@@ -1962,19 +738,6 @@
      }
     },
     {
-     "id": "43444ee9fcb38106a0affcec25bc0beb",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 4,
-      "Order": 87,
-      "Group": "DB blitz",
-      "Type": "DB Blitz",
-      "Pages": "p. 125",
-      "Install": "VII",
-      "Call": "Wing"
-     }
-    },
-    {
      "id": "43444ee9fcb381afb35cfea944cf5d7e",
      "props": {
       "Package": "Base",
@@ -1988,70 +751,6 @@
      }
     },
     {
-     "id": "43444ee9fcb38151938bf79ca79c41e0",
-     "props": {
-      "Package": "Advanced",
-      "Order": 89,
-      "Group": "DB blitz",
-      "Type": "DB Blitz",
-      "Pages": "p. 127",
-      "Install": "VII",
-      "Call": "$lide"
-     }
-    },
-    {
-     "id": "43444ee9fcb3813eb0aaef6a08c2fd8f",
-     "props": {
-      "Package": "Base",
-      "Rushers": 4,
-      "Order": 90,
-      "Group": "DB blitz",
-      "Type": "DB Blitz",
-      "Pages": "p. 128",
-      "Install": "III",
-      "Call": "Fling"
-     }
-    },
-    {
-     "id": "43444ee9fcb3814bb3f0dac17a450998",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 91,
-      "Group": "DB blitz",
-      "Type": "DB Blitz",
-      "Pages": "p. 129",
-      "Install": "VII",
-      "Call": "Fury"
-     }
-    },
-    {
-     "id": "43444ee9fcb381f7a39dcf9692687c61",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 92,
-      "Group": "DB blitz",
-      "Type": "DB Blitz",
-      "Pages": "p. 130",
-      "Install": "VII",
-      "Call": "Thunder"
-     }
-    },
-    {
-     "id": "43444ee9fcb381bf909ecb88a6f5e220",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 5,
-      "Order": 93,
-      "Group": "DB blitz",
-      "Type": "DB Blitz",
-      "Pages": "p. 131",
-      "Install": "VII",
-      "Call": "Lightning"
-     }
-    },
-    {
      "id": "43444ee9fcb381a899b2c11ae4d68a43",
      "props": {
       "Package": "Base",
@@ -2061,31 +760,6 @@
       "Pages": "p. 132",
       "Install": "II",
       "Call": "Double A"
-     }
-    },
-    {
-     "id": "43444ee9fcb3816588a5f87639544ec9",
-     "props": {
-      "Package": "Advanced",
-      "Rushers": 6,
-      "Order": 95,
-      "Group": "Blitz / coverage concept",
-      "Type": "Concept",
-      "Pages": "p. 133",
-      "Install": "X",
-      "Call": "Sticks"
-     }
-    },
-    {
-     "id": "43444ee9fcb3810da88dc9b8515927d5",
-     "props": {
-      "Package": "Base",
-      "Order": 96,
-      "Group": "Blitz / coverage concept",
-      "Type": "Concept",
-      "Pages": "p. 134",
-      "Install": "V",
-      "Call": "Zero Flash"
      }
     },
     {
@@ -2113,30 +787,6 @@
      }
     },
     {
-     "id": "43444ee9fcb38155addada729b1a5c08",
-     "props": {
-      "Package": "Base",
-      "Order": 99,
-      "Group": "Zone",
-      "Type": "Coverage",
-      "Pages": "p. 139, 140",
-      "Install": "II",
-      "Call": "2 (Tampa 2)"
-     }
-    },
-    {
-     "id": "43444ee9fcb381ebbf16e48da9c563d5",
-     "props": {
-      "Package": "Advanced",
-      "Order": 100,
-      "Group": "Zone",
-      "Type": "Coverage",
-      "Pages": "p. 141",
-      "Install": "VII",
-      "Call": "23"
-     }
-    },
-    {
      "id": "43444ee9fcb381baa433cc9428ba2e50",
      "props": {
       "Package": "Advanced",
@@ -2158,54 +808,6 @@
       "Pages": "p. 147–154",
       "Install": "II",
       "Call": "3R (Roll)"
-     }
-    },
-    {
-     "id": "43444ee9fcb38107aa4bd91c399a4d77",
-     "props": {
-      "Package": "Advanced",
-      "Order": 103,
-      "Group": "Match",
-      "Type": "Coverage",
-      "Pages": "p. 155, 156",
-      "Install": "X",
-      "Call": "3S / 3W (Sky / Wind)"
-     }
-    },
-    {
-     "id": "43444ee9fcb38174b850f9334803c2e9",
-     "props": {
-      "Package": "Advanced",
-      "Order": 104,
-      "Group": "Match",
-      "Type": "Coverage",
-      "Pages": "p. 157",
-      "Install": "X",
-      "Call": "3C (Cloud)"
-     }
-    },
-    {
-     "id": "43444ee9fcb38183b3acd3f8e33eab6c",
-     "props": {
-      "Package": "Advanced",
-      "Order": 105,
-      "Group": "Zone / man combo",
-      "Type": "Coverage",
-      "Pages": "p. 158, 159",
-      "Install": "X",
-      "Call": "3B (Bracket)"
-     }
-    },
-    {
-     "id": "43444ee9fcb3811bb24cd4d71b1839b0",
-     "props": {
-      "Package": "Advanced",
-      "Order": 106,
-      "Group": "Combo",
-      "Type": "Coverage",
-      "Pages": "p. 160, 161",
-      "Install": "VIII",
-      "Call": "4 (Force)"
      }
     },
     {
@@ -2233,18 +835,6 @@
      }
     },
     {
-     "id": "43444ee9fcb38111b7ccc863e2b48d1a",
-     "props": {
-      "Package": "Base",
-      "Order": 109,
-      "Group": "Red zone bracket",
-      "Type": "Coverage",
-      "Pages": "p. 167–172",
-      "Install": "III",
-      "Call": "Red"
-     }
-    },
-    {
      "id": "43444ee9fcb3811facc4ed177b9668a4",
      "props": {
       "Package": "Base",
@@ -2254,150 +844,6 @@
       "Pages": "p. 173, 174",
       "Install": "III",
       "Call": "Gold"
-     }
-    },
-    {
-     "id": "43444ee9fcb381eea8c7e76550d99f50",
-     "props": {
-      "Package": "Base",
-      "Order": 111,
-      "Group": "Split field (callside)",
-      "Type": "Coverage",
-      "Pages": "p. 178–182",
-      "Install": "IV",
-      "Call": "Palms/"
-     }
-    },
-    {
-     "id": "43444ee9fcb381cba56fde610b8a0117",
-     "props": {
-      "Package": "Advanced",
-      "Order": 112,
-      "Group": "Split field (callside)",
-      "Type": "Coverage",
-      "Pages": "p. 183–187",
-      "Install": "IX",
-      "Call": "Robber/"
-     }
-    },
-    {
-     "id": "43444ee9fcb381f8acf5ea52faf85d34",
-     "props": {
-      "Package": "Advanced",
-      "Order": 113,
-      "Group": "Split field (callside)",
-      "Type": "Coverage",
-      "Pages": "p. 188–192",
-      "Install": "IX",
-      "Call": "Trap/"
-     }
-    },
-    {
-     "id": "43444ee9fcb3810f9533e69b3b9141cc",
-     "props": {
-      "Package": "Base",
-      "Order": 114,
-      "Group": "Split field (away side)",
-      "Type": "Coverage",
-      "Pages": "p. 194–199",
-      "Install": "V",
-      "Call": "/Sky"
-     }
-    },
-    {
-     "id": "43444ee9fcb381bfb832c133e3144f5c",
-     "props": {
-      "Package": "Base",
-      "Order": 115,
-      "Group": "Split field (away side)",
-      "Type": "Coverage",
-      "Pages": "p. 200–205",
-      "Install": "V",
-      "Call": "/Read"
-     }
-    },
-    {
-     "id": "43444ee9fcb381a48ab2c960d00f66fd",
-     "props": {
-      "Package": "Base",
-      "Order": 116,
-      "Group": "Split field (away side)",
-      "Type": "Coverage",
-      "Pages": "p. 206, 207",
-      "Install": "IV",
-      "Call": "/Macho"
-     }
-    },
-    {
-     "id": "43444ee9fcb3818fb625faaf8984a1d9",
-     "props": {
-      "Package": "Advanced",
-      "Order": 117,
-      "Group": "Split field (away side)",
-      "Type": "Coverage",
-      "Pages": "p. 208–213, 235",
-      "Install": "VII",
-      "Call": "/Pair"
-     }
-    },
-    {
-     "id": "43444ee9fcb3815c8709fd20eabdf4af",
-     "props": {
-      "Package": "Advanced",
-      "Order": 118,
-      "Group": "Split field (3x1)",
-      "Type": "Coverage",
-      "Pages": "p. 214–217, 240",
-      "Install": "VII",
-      "Call": "Load (vs 3x1)"
-     }
-    },
-    {
-     "id": "43444ee9fcb3811cbb6bdc95adb7b4f8",
-     "props": {
-      "Package": "Base",
-      "Order": 119,
-      "Group": "Split field (3x1)",
-      "Type": "Coverage",
-      "Pages": "p. 218–222",
-      "Install": "IV",
-      "Call": "Blue/"
-     }
-    },
-    {
-     "id": "43444ee9fcb3813dbdf8d82e28706828",
-     "props": {
-      "Package": "Base",
-      "Order": 120,
-      "Group": "Split field (3x1)",
-      "Type": "Coverage",
-      "Pages": "p. 223–226",
-      "Install": "V",
-      "Call": "Solo/"
-     }
-    },
-    {
-     "id": "43444ee9fcb3817f8623f47380f626af",
-     "props": {
-      "Package": "Base",
-      "Order": 121,
-      "Group": "Split field (3x1)",
-      "Type": "Coverage",
-      "Pages": "p. 227, 228, 234",
-      "Install": "V",
-      "Call": "Bunch/"
-     }
-    },
-    {
-     "id": "43444ee9fcb381fd8554cf371f174419",
-     "props": {
-      "Package": "Advanced",
-      "Order": 122,
-      "Group": "Split field (3x1)",
-      "Type": "Coverage",
-      "Pages": "p. 229–233",
-      "Install": "VIII",
-      "Call": "Trio/"
      }
     },
     {
@@ -2411,51 +857,11 @@
       "Install": "VII",
       "Call": "Load (vs 3x2)"
      }
-    },
-    {
-     "id": "43444ee9fcb381909580df5c74951f0b",
-     "props": {
-      "Package": "Advanced",
-      "Order": 124,
-      "Group": "Split field (4x1)",
-      "Type": "Coverage",
-      "Pages": "p. 241–245",
-      "Install": "VIII",
-      "Call": "Square"
-     }
-    },
-    {
-     "id": "43444ee9fcb38181be4ee5c2404403ac",
-     "props": {
-      "Package": "Advanced",
-      "Order": 125,
-      "Group": "Pattern match fit",
-      "Type": "Coverage",
-      "Pages": "p. 246–251",
-      "Install": "IX",
-      "Call": "FIT"
-     }
     }
    ]
   }
  },
  "files": [
-  [
-   "0049290dd5004b7b.jpg",
-   130126
-  ],
-  [
-   "00aca25dc27762a6.jpg",
-   149343
-  ],
-  [
-   "00f9dbb19441c9e8.jpg",
-   67197
-  ],
-  [
-   "01f25067040ad61d.jpg",
-   63956
-  ],
   [
    "03a81c96c857d74c.jpg",
    58452
@@ -2463,14 +869,6 @@
   [
    "05375816d1698b1a.jpg",
    62573
-  ],
-  [
-   "05bbb41cc8ad6b77.jpg",
-   128586
-  ],
-  [
-   "0642ff7e0aa7d39a.jpg",
-   69627
   ],
   [
    "075931bcf60f6c03.svg",
@@ -2485,18 +883,6 @@
    19021
   ],
   [
-   "0d11c425bda08827.jpg",
-   63803
-  ],
-  [
-   "0d3ea681dbd6f610.jpg",
-   72753
-  ],
-  [
-   "0e04965d051a7277.jpg",
-   71179
-  ],
-  [
    "0e3105607cf45483.jpg",
    76767
   ],
@@ -2505,32 +891,8 @@
    116269
   ],
   [
-   "0f7713fb0715f042.jpg",
-   101675
-  ],
-  [
-   "10cf63dc6f29961b.jpg",
-   128917
-  ],
-  [
-   "112e9ec356e018eb.jpg",
-   67438
-  ],
-  [
-   "12e6e03c19f92f3b.jpg",
-   98490
-  ],
-  [
-   "156dcfbda00720af.jpg",
-   132904
-  ],
-  [
    "15d7255bc1aef9da.jpg",
    72410
-  ],
-  [
-   "15d789d33fe897a5.jpg",
-   71706
   ],
   [
    "169b8603c3dd0fc3.jpg",
@@ -2545,14 +907,6 @@
    86261
   ],
   [
-   "179044e8bc576c72.jpg",
-   86622
-  ],
-  [
-   "1958eedacf578e70.jpg",
-   72861
-  ],
-  [
    "19d8188212ed5333.jpg",
    112295
   ],
@@ -2561,40 +915,8 @@
    88895
   ],
   [
-   "1a4db70dd73af638.jpg",
-   74125
-  ],
-  [
-   "1b1c36355ef32111.jpg",
-   134608
-  ],
-  [
-   "1b9efec70e576b50.jpg",
-   133132
-  ],
-  [
-   "1bfef1d4ce45dcd3.jpg",
-   115967
-  ],
-  [
-   "1c4417e6c2c2ba18.jpg",
-   132780
-  ],
-  [
-   "1c5fd68f57816a43.jpg",
-   79422
-  ],
-  [
    "1d58f6b3ce236dcd.jpg",
    73285
-  ],
-  [
-   "1d73e3c77242d70a.jpg",
-   66116
-  ],
-  [
-   "1db6dc328cc94428.jpg",
-   72419
   ],
   [
    "1e78376b2ec70cf5.jpg",
@@ -2617,24 +939,8 @@
    108729
   ],
   [
-   "243b32e74e218f8b.jpg",
-   79400
-  ],
-  [
-   "24bba75e8de03dd9.jpg",
-   75286
-  ],
-  [
    "24ca2e9a7d7c5177.jpg",
    51110
-  ],
-  [
-   "26dfa6680d4d84cf.jpg",
-   77123
-  ],
-  [
-   "2795d84881751c5e.jpg",
-   132218
   ],
   [
    "299b7dcee44063c9.jpg",
@@ -2653,36 +959,8 @@
    18140
   ],
   [
-   "2ec282f40b87d4a1.jpg",
-   72875
-  ],
-  [
    "2f0c4a043c53d809.jpg",
    120276
-  ],
-  [
-   "2fe8f8437da6534f.jpg",
-   88815
-  ],
-  [
-   "32ca9c2be2703d58.jpg",
-   71195
-  ],
-  [
-   "36543901f09d5a9b.jpg",
-   67691
-  ],
-  [
-   "3673aa069affb445.svg",
-   18455
-  ],
-  [
-   "389bf2f120f458b1.jpg",
-   92242
-  ],
-  [
-   "3ac2d82e64df0ebe.jpg",
-   155358
   ],
   [
    "3b1cf17108f0a1be.jpg",
@@ -2705,76 +983,24 @@
    92523
   ],
   [
-   "3efc2c07007ef55f.jpg",
-   105759
-  ],
-  [
-   "402ac40becf6e82c.jpg",
-   116040
-  ],
-  [
    "4173ef68f78c7db3.jpg",
    133181
-  ],
-  [
-   "42a47d76fd5a0cf0.jpg",
-   75526
-  ],
-  [
-   "42b8a00253fc09d7.jpg",
-   92238
-  ],
-  [
-   "441d959d7f9f4f13.jpg",
-   105577
-  ],
-  [
-   "44f7d7742effdae3.jpg",
-   138009
   ],
   [
    "44f9998e0c7b7516.jpg",
    84994
   ],
   [
-   "4547ded4b502a11c.jpg",
-   72179
-  ],
-  [
-   "46f117148797d1f6.jpg",
-   136939
-  ],
-  [
    "479200f60ef81ef1.jpg",
    13455
-  ],
-  [
-   "48b335d988401f5e.jpg",
-   73330
   ],
   [
    "49ba497c077741aa.jpg",
    86671
   ],
   [
-   "4ac1dcb5bcfe2306.jpg",
-   85632
-  ],
-  [
    "4bf265e2fe32ef72.jpg",
    145201
-  ],
-  [
-   "4d41985fd9ee3152.jpg",
-   73440
-  ],
-  [
-   "4fdc0823c600bd3f.jpg",
-   84488
-  ],
-  [
-   "4fe5c300dd7e5d57.jpg",
-   72832
   ],
   [
    "5190bfc44f523788.jpg",
@@ -2789,40 +1015,12 @@
    24182
   ],
   [
-   "53195d11d09db2ac.jpg",
-   75102
-  ],
-  [
-   "53323ae807a35402.jpg",
-   148435
-  ],
-  [
    "53e54cf7f576fb00.jpg",
    95220
   ],
   [
-   "55eaff731305a035.jpg",
-   138139
-  ],
-  [
    "56c49df762bbf146.jpg",
    71365
-  ],
-  [
-   "57f75a969e86e321.jpg",
-   118884
-  ],
-  [
-   "5880a90579758fb2.jpg",
-   94432
-  ],
-  [
-   "5ad80cc081ef9096.jpg",
-   120577
-  ],
-  [
-   "5d06265ea52027d7.jpg",
-   71586
   ],
   [
    "5d305852384018aa.jpg",
@@ -2837,10 +1035,6 @@
    78478
   ],
   [
-   "605b52f00b63fa31.jpg",
-   61985
-  ],
-  [
    "62e7174e8f7ce734.svg",
    20480
   ],
@@ -2853,14 +1047,6 @@
    79358
   ],
   [
-   "6519d62724a1c707.jpg",
-   72917
-  ],
-  [
-   "67e53296c688fc7d.jpg",
-   85538
-  ],
-  [
    "67f0acd0e27e2f8d.jpg",
    122437
   ],
@@ -2869,32 +1055,8 @@
    135674
   ],
   [
-   "68d6262fd3ab9de8.jpg",
-   72651
-  ],
-  [
    "6a4624ba6762529c.svg",
    18156
-  ],
-  [
-   "6ae24d23afa8a6aa.jpg",
-   107473
-  ],
-  [
-   "6b1d6d5293288f6c.jpg",
-   89135
-  ],
-  [
-   "6c4af87fc0ded0a4.jpg",
-   155800
-  ],
-  [
-   "6d124fc5026d601d.jpg",
-   130443
-  ],
-  [
-   "6e5b912ba64094da.jpg",
-   97821
   ],
   [
    "6f69698e8a4b41cb.jpg",
@@ -2905,20 +1067,8 @@
    78483
   ],
   [
-   "7337380abfaea1e3.jpg",
-   135216
-  ],
-  [
    "7608ac4e92ac4938.jpg",
    133131
-  ],
-  [
-   "761e00aa2f72a56c.jpg",
-   113162
-  ],
-  [
-   "774814ee2f8e52ca.jpg",
-   83864
   ],
   [
    "78f5121e8ed89829.svg",
@@ -2929,56 +1079,12 @@
    118937
   ],
   [
-   "7a8b94cb5c536270.jpg",
-   71892
-  ],
-  [
-   "7d1230cad1941cfb.jpg",
-   70035
-  ],
-  [
    "7e0f0ecd464cfbd4.jpg",
    88459
   ],
   [
-   "7f0d3850513b09b6.jpg",
-   69071
-  ],
-  [
-   "7f4fefd5ab2cfd1e.jpg",
-   115610
-  ],
-  [
-   "7fdf3c5dde46caf1.jpg",
-   81743
-  ],
-  [
-   "8059c18db0ba0b09.jpg",
-   97580
-  ],
-  [
-   "80bbbadc1ba5d83b.jpg",
-   67219
-  ],
-  [
-   "80ccc270f85d2b33.jpg",
-   78970
-  ],
-  [
    "81f0c89218bff9aa.svg",
    23554
-  ],
-  [
-   "82e409d24460c08c.jpg",
-   74171
-  ],
-  [
-   "84ec14de777f1354.jpg",
-   70121
-  ],
-  [
-   "8574cb63684edcb2.jpg",
-   114905
   ],
   [
    "88de332f2c96948f.jpg",
@@ -3001,14 +1107,6 @@
    131597
   ],
   [
-   "8ca5ccd90bfb4414.svg",
-   18509
-  ],
-  [
-   "8cb234fe38b253cc.jpg",
-   66317
-  ],
-  [
    "8e25d1953793858c.jpg",
    137744
   ],
@@ -3021,32 +1119,12 @@
    19121
   ],
   [
-   "8f8c64fd7f40c055.jpg",
-   73033
-  ],
-  [
-   "9210414efe4a77c1.jpg",
-   136025
-  ],
-  [
    "924e89f0edf20b9d.jpg",
    73566
   ],
   [
-   "9316d5c0ee066e48.jpg",
-   75153
-  ],
-  [
    "96a3a66492aaa0a1.jpg",
    63063
-  ],
-  [
-   "9799d523295379f6.jpg",
-   148610
-  ],
-  [
-   "9828e29ff4da870a.jpg",
-   83765
   ],
   [
    "9954d7c079095889.svg",
@@ -3069,10 +1147,6 @@
    23247
   ],
   [
-   "a1bde9368411cf67.jpg",
-   135707
-  ],
-  [
    "a7338cfc84285743.jpg",
    85612
   ],
@@ -3083,26 +1157,6 @@
   [
    "a8426f1ce9919877.svg",
    23556
-  ],
-  [
-   "a914ae0513290cfd.jpg",
-   117341
-  ],
-  [
-   "a9e414409f755331.jpg",
-   65545
-  ],
-  [
-   "ab74855c631c5da4.jpg",
-   85475
-  ],
-  [
-   "ac02865d610e5e84.jpg",
-   160591
-  ],
-  [
-   "acfde786864d8ca8.jpg",
-   117330
   ],
   [
    "acfe978770e431ee.jpg",
@@ -3125,172 +1179,28 @@
    79172
   ],
   [
-   "b20ed66c562e7c83.jpg",
-   117619
-  ],
-  [
    "b259d4823b926e07.jpg",
    107274
-  ],
-  [
-   "b27fb0e70d457a54.jpg",
-   94537
-  ],
-  [
-   "b5b78550724e7175.jpg",
-   93506
-  ],
-  [
-   "b846aab1fe12a83a.jpg",
-   94360
-  ],
-  [
-   "b86222de6178fa65.jpg",
-   75052
-  ],
-  [
-   "b98cc28ca682b6cf.jpg",
-   119301
   ],
   [
    "ba43bf2779fbe7fe.jpg",
    63563
   ],
   [
-   "ba9deb7e58e6734f.jpg",
-   131510
-  ],
-  [
    "bb443a8fc4c5c60c.svg",
    18153
-  ],
-  [
-   "bb5b1d4524980b73.jpg",
-   72852
-  ],
-  [
-   "bda33a8e1c8c7831.jpg",
-   80107
-  ],
-  [
-   "bf8e75395afb9689.svg",
-   18533
-  ],
-  [
-   "c00177b5fd38376c.jpg",
-   86269
-  ],
-  [
-   "c1d85b05c5369eba.jpg",
-   114466
   ],
   [
    "c3e08b22e40577c8.jpg",
    137386
   ],
   [
-   "c5e60f79c2681bb4.jpg",
-   66996
-  ],
-  [
-   "c6222de5433759dd.jpg",
-   168514
-  ],
-  [
-   "c6396cc52e4bcba9.jpg",
-   85073
-  ],
-  [
-   "c71bac63b648c542.jpg",
-   130008
-  ],
-  [
-   "c7e2df0ad58eea3b.jpg",
-   83995
-  ],
-  [
-   "c930ae088816ba30.jpg",
-   132710
-  ],
-  [
-   "c946097342cb4be4.jpg",
-   115853
-  ],
-  [
    "ca75559bd8d7efe2.svg",
    18186
   ],
   [
-   "cbc3f59c09f2f9c4.jpg",
-   111625
-  ],
-  [
-   "ccf9c71bea308b69.jpg",
-   135509
-  ],
-  [
-   "cd1b3a602a59fa1b.jpg",
-   97647
-  ],
-  [
    "cd7e1c2a113afd7a.svg",
    23411
-  ],
-  [
-   "cdd0a4f9568b33d1.jpg",
-   121858
-  ],
-  [
-   "cde9601b0c7a56d9.jpg",
-   74150
-  ],
-  [
-   "ce6aaedeb0e6eea6.jpg",
-   71630
-  ],
-  [
-   "ce6c039405cdedf8.jpg",
-   139443
-  ],
-  [
-   "d0c0137d284d1db9.jpg",
-   69729
-  ],
-  [
-   "d0d207f2e0c2e202.jpg",
-   73223
-  ],
-  [
-   "d122b43f49bbfe36.jpg",
-   153086
-  ],
-  [
-   "d33fc011ba4989e9.jpg",
-   79156
-  ],
-  [
-   "d45b9b8b54a4da5a.jpg",
-   141825
-  ],
-  [
-   "d47d6198d1c2e6f2.jpg",
-   128533
-  ],
-  [
-   "d47dca6b33e0c685.jpg",
-   108605
-  ],
-  [
-   "d5c8fe886973c783.jpg",
-   73457
-  ],
-  [
-   "d61062d9d42dfbe8.jpg",
-   87642
-  ],
-  [
-   "d67b03adf3f87273.jpg",
-   76751
   ],
   [
    "d6a64106747478c8.jpg",
@@ -3301,10 +1211,6 @@
    82519
   ],
   [
-   "de3663f12450a50a.jpg",
-   83976
-  ],
-  [
    "debd852919a378c5.jpg",
    135654
   ],
@@ -3313,24 +1219,12 @@
    71070
   ],
   [
-   "e18eda50e50221ea.jpg",
-   75150
-  ],
-  [
-   "e1bd75d7872a4c72.jpg",
-   78687
-  ],
-  [
    "e26568e80b49533e.jpg",
    73597
   ],
   [
    "e281fdccf2dc04d0.jpg",
    121660
-  ],
-  [
-   "e31cf777d6397876.jpg",
-   122028
   ],
   [
    "e542eeb38fe0375a.jpg",
@@ -3353,52 +1247,12 @@
    118639
   ],
   [
-   "e8d69a803ca4914e.jpg",
-   78379
-  ],
-  [
-   "e90dceb8d29a0167.jpg",
-   122117
-  ],
-  [
-   "e94ecf237567086a.jpg",
-   94538
-  ],
-  [
-   "e98bf318904123c9.jpg",
-   65533
-  ],
-  [
-   "e9be3aba26c2e47c.jpg",
-   130496
-  ],
-  [
    "e9c393ae4556ea20.jpg",
    87506
   ],
   [
-   "ef2ac15637e6f7c0.jpg",
-   130684
-  ],
-  [
-   "f1c5119b63e3027d.jpg",
-   95892
-  ],
-  [
    "f2a8d38947d91c06.jpg",
    110762
-  ],
-  [
-   "f2d6aacabff607d5.svg",
-   18447
-  ],
-  [
-   "f2e0c0292a23e46f.jpg",
-   122403
-  ],
-  [
-   "f3e4ab8684362073.jpg",
-   132662
   ],
   [
    "f45c360b1d438a39.jpg",
@@ -3409,36 +1263,8 @@
    102226
   ],
   [
-   "f59b856b23acf661.jpg",
-   79103
-  ],
-  [
    "f703f5ec1d9c255f.jpg",
    109580
-  ],
-  [
-   "f7e179bd6a232488.jpg",
-   70617
-  ],
-  [
-   "f84131a96cd887fe.jpg",
-   104686
-  ],
-  [
-   "fa03a6a6be35c8bc.jpg",
-   103702
-  ],
-  [
-   "fb8c453c499e7bac.jpg",
-   101960
-  ],
-  [
-   "fd44446a7d31495d.jpg",
-   133985
-  ],
-  [
-   "ff2d6a095556b0ea.jpg",
-   66665
   ]
  ]
 }
